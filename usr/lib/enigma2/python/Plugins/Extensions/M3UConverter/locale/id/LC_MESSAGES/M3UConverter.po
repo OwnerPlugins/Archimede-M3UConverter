@@ -1,22 +1,23 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: M 3UConverter\n"
 "PO-Revision-Date: 2026-08-23 08:57+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Last-Translator: <EMAIL@ADDRESS>\n"
 "Language-Team: Indonesian <translation-team-id@lists.sourceforge.net>\n"
 "Language: id\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "(Based on selected database mode: {})"
-msgstr "(Berdasarkan mode database yang dipilih: {})"
+msgid "   (Based on selected database mode: {})"
+msgstr ""
 
-msgid "(Reused previous manual corrections)"
-msgstr "(Menggunakan kembali koreksi manual sebelumnya)"
+msgid "   (Reused previous manual corrections)"
+msgstr ""
 
-msgid "- {} duplicate groups"
-msgstr "- {} grup duplikat"
+msgid " - {} duplicate groups"
+msgstr ""
 
 msgid "-- Auto-open Editor"
 msgstr "-- Editor Buka Otomatis"
@@ -190,7 +191,7 @@ msgid "Converting: {name} ({percent}%)"
 msgstr "Mengonversi: {name} ({percent}%)"
 
 msgid "Converting: {title} ({percent}%)"
-msgstr "Mengonversi: {name} ({percent}%)"
+msgstr "Mengonversi: {title} ({percent}%)"
 
 msgid "Converting: {} ({}%)"
 msgstr "Mengonversi: {} ({}%)"
@@ -216,6 +217,14 @@ msgstr "DVB + Rytec + DTT (Penuh)"
 msgid "Database Directory"
 msgstr "Direktori Basis Data"
 
+msgid ""
+"Database import successful!\n"
+"\n"
+"{} mappings {}.\n"
+"Total mappings now: {}\n"
+"Mode: {}"
+msgstr ""
+
 msgid "Debug Mode"
 msgstr "Modus Debug"
 
@@ -227,6 +236,28 @@ msgstr "Folder default untuk membuka dan menyimpan file M3U"
 
 msgid "Delete"
 msgstr "Menghapus"
+
+msgid ""
+"Delete manual correction for:\n"
+"{}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+
+msgid ""
+"Delete manual mapping?\n"
+"\n"
+"Channel: {}\n"
+"Type: {}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+
+msgid ""
+"Delete {} selected items?\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
 
 msgid "Deleted {} items"
 msgstr "Menghapus {} item"
@@ -285,13 +316,11 @@ msgstr "Konversi Buket Enigma2 ke Buket Enigma2"
 msgid "Enigma2 Bouquet to M3U Conversion"
 msgstr "Konversi Buket Enigma2 ke M3U"
 
-#, fuzzy
-msgid "Enigma2 Bouquets to  Enigma2 Bouquets"
-msgstr "Karangan Bunga Enigma2 ke Karangan Bunga Enigma2"
+msgid "Enigma2 Bouquets to ➔ Enigma2 Bouquets"
+msgstr ""
 
-#, fuzzy
-msgid "Enigma2 Bouquets to  M3U"
-msgstr "Karangan Bunga Enigma2 ke M3U"
+msgid "Enigma2 Bouquets to ➔ M3U"
+msgstr ""
 
 msgid "Error clearing EPG cache"
 msgstr "Terjadi kesalahan saat membersihkan cache EPG"
@@ -323,8 +352,24 @@ msgstr "Terjadi kesalahan saat memulai pemuatan ulang layanan"
 msgid "Error loading database"
 msgstr "Terjadi kesalahan saat memuat basis data"
 
+msgid ""
+"Error opening file browser:\n"
+"%s"
+msgstr ""
+
 msgid "Error opening plugin information: %s"
 msgstr "Kesalahan saat membuka informasi plugin: %s"
+
+msgid ""
+"Error parsing JSON file. Please check the format.\n"
+"\n"
+"Error: %s"
+msgstr ""
+
+msgid ""
+"Error parsing TV bouquet file:\n"
+"%s"
+msgstr ""
 
 msgid "Error processing conversion result"
 msgstr "Terjadi kesalahan saat memproses hasil konversi"
@@ -383,6 +428,11 @@ msgstr "Drive HDD"
 msgid "Ignore DVB-T services on conversion"
 msgstr "Abaikan layanan DVB-T pada konversi"
 
+msgid ""
+"Import file not found:\n"
+"{}"
+msgstr ""
+
 msgid "Import {} mappings from {}"
 msgstr "Impor pemetaan {} dari {}"
 
@@ -407,13 +457,11 @@ msgstr "Konversi Buket JSON ke Enigma2"
 msgid "JSON to M3U Conversion"
 msgstr "Konversi JSON ke M3U"
 
-#, fuzzy
-msgid "JSON to  Enigma2 Bouquets"
-msgstr "Karangan Bunga JSON ke Enigma2"
+msgid "JSON to ➔ Enigma2 Bouquets"
+msgstr ""
 
-#, fuzzy
-msgid "JSON to  M3U"
-msgstr "JSON ke M3U"
+msgid "JSON to ➔ M3U"
+msgstr ""
 
 msgid "Language for EPG sources"
 msgstr "Bahasa untuk sumber EPG"
@@ -439,13 +487,11 @@ msgstr "Konversi Buket M3U ke Enigma2"
 msgid "M3U to JSON Conversion"
 msgstr "Konversi M3U ke JSON"
 
-#, fuzzy
-msgid "M3U to  Enigma2 Bouquets"
-msgstr "Karangan Bunga M3U hingga Enigma2"
+msgid "M3U to ➔ Enigma2 Bouquets"
+msgstr ""
 
-#, fuzzy
-msgid "M3U to  JSON"
-msgstr "M3U ke JSON"
+msgid "M3U to ➔ JSON"
+msgstr ""
 
 msgid "Manual Corrections ({} total)"
 msgstr "Koreksi Manual (total {})"
@@ -458,6 +504,15 @@ msgstr "Editor Pencocokan EPG Manual"
 
 msgid "Manual database cleared"
 msgstr "Basis data manual dihapus"
+
+msgid ""
+"Manual database exported successfully!\n"
+"\n"
+"File: {}\n"
+"Location: {}\n"
+"Corrections: {}\n"
+"Size: {} bytes"
+msgstr ""
 
 msgid "Manual database not available"
 msgstr "Basis data manual tidak tersedia"
@@ -527,6 +582,16 @@ msgstr "Tidak ada data konversi yang tersedia. Silakan jalankan konversi terlebi
 
 msgid "No conversion statistics available."
 msgstr "Tidak ada statistik konversi yang tersedia."
+
+msgid ""
+"No conversion statistics available.\n"
+"Run a conversion first to see statistics."
+msgstr ""
+
+msgid ""
+"No database files found in:\n"
+"{}"
+msgstr ""
 
 msgid "No duplicates available for selection"
 msgstr "Tidak ada duplikat yang tersedia untuk dipilih"
@@ -636,6 +701,11 @@ msgstr "Hapus Karangan Bunga"
 msgid "Remove M3U Bouquets"
 msgstr "Hapus Karangan Bunga M3U"
 
+msgid ""
+"Removed {count} bouquet(s):\n"
+"{files}"
+msgstr ""
+
 msgid "Reset"
 msgstr "Mengatur ulang"
 
@@ -687,6 +757,11 @@ msgstr "Mode pemilihan mati"
 msgid "Selection mode: Select items with OK"
 msgstr "Mode pemilihan: Pilih item dengan OK"
 
+msgid ""
+"Service reload command sent successfully.\n"
+"Bouquets should appear shortly."
+msgstr ""
+
 msgid "Service reload initiated"
 msgstr "Pemuatan ulang layanan dimulai"
 
@@ -710,6 +785,15 @@ msgstr "Sementara"
 
 msgid "Temporary Files"
 msgstr "File Sementara"
+
+msgid ""
+"This will delete ALL manual corrections.\n"
+"\n"
+"Total corrections: {}\n"
+"This action cannot be undone.\n"
+"\n"
+"Are you sure?"
+msgstr ""
 
 msgid "Tools"
 msgstr "Peralatan"
@@ -747,9 +831,20 @@ msgstr "Kesalahan konversi XSPF: %s"
 msgid "XSPF to M3U Playlist Conversion"
 msgstr "Konversi Daftar Putar XSPF ke M3U"
 
-#, fuzzy
-msgid "XSPF to  M3U Playlist"
-msgstr "Daftar Putar XSPF ke M3U"
+msgid "XSPF to ➔ M3U Playlist"
+msgstr ""
+
+msgid ""
+"You have unsaved changes in the database.\n"
+"\n"
+"Do you want to save before closing?"
+msgstr ""
+
+msgid ""
+"You have unsaved manual changes.\n"
+"\n"
+"Do you want to save before closing?"
+msgstr ""
 
 msgid "merged"
 msgstr "digabungkan"
@@ -760,286 +855,546 @@ msgstr "diganti"
 msgid "tv_to_m3u Conversion error: %s"
 msgstr "tv_to_m3u Kesalahan konversi: %s"
 
+msgid "• Current total: {}"
+msgstr ""
+
+msgid "• DVB: {} channels"
+msgstr ""
+
+msgid "• Duplicate mappings: {}"
+msgstr ""
+
+msgid "• Hit: {} ({:.1f}%)"
+msgstr ""
+
+msgid "• Miss: {}"
+msgstr ""
+
+msgid "• Mode: {}"
+msgstr ""
+
+msgid "• New mappings: {}"
+msgstr ""
+
+msgid "• Rytec: {} channels"
+msgstr ""
+
+msgid "• Size: {} entries"
+msgstr ""
+
+msgid "• Total in import file: {}"
+msgstr ""
+
+msgid "• 💾 Manual DB: {} ({:.1f}%)"
+msgstr ""
+
+msgid "• 📡 DVB-S: {} ({:.1f}%)"
+msgstr ""
+
+msgid "• 📺 DVB-T: {} ({:.1f}%)"
+msgstr ""
+
+msgid "• 🔌 IPTV Fallback: {} ({:.1f}%)"
+msgstr ""
+
+msgid "• 🛰️ Rytec: {} ({:.1f}%)"
+msgstr ""
+
+msgid "⏱️ Conversion type: {}"
+msgstr ""
+
+msgid ""
+"✅ CONVERSION COMPLETED SUCCESSFULLY\n"
+"\n"
+"📁 Bouquet: {}\n"
+"🕒 Completed at: {}\n"
+"📍 Location: /etc/enigma2/userbouquet.*.tv\n"
+"\n"
+"Press OK to continue"
+msgstr ""
+
+msgid "✅ Status: Completed successfully"
+msgstr ""
+
+msgid "✅ Valid channels processed: {}"
+msgstr ""
+
+msgid "✏️ Edit this mapping"
+msgstr ""
+
+msgid "✏️ Manual edits applied: {}"
+msgstr ""
+
+msgid "✏️ Open Database Editor"
+msgstr ""
+
+msgid "❌ Error generating statistics"
+msgstr ""
+
+msgid "➕ Merge (keep both)"
+msgstr ""
+
+msgid "🆕 New mappings ({}):"
+msgstr ""
+
+msgid "🎯 CONVERSION COMPLETE"
+msgstr ""
+
+msgid "🎯 Effective EPG matches: {}"
+msgstr ""
+
+msgid "🎯 TOTAL CHANNELS: {}"
+msgstr ""
+
+msgid "👁️ View Manual Database"
+msgstr ""
+
+msgid "💾 CACHE PERFORMANCE:"
+msgstr ""
+
+msgid "💾 Cache efficiency: {}"
+msgstr ""
+
+msgid "💾 Create Backup"
+msgstr ""
+
+msgid "💾 Manual DB matches: {}"
+msgstr ""
+
+msgid "💾 Output file: {}"
+msgstr ""
+
+msgid "📁 File size: {}"
+msgstr ""
+
+msgid "📈 EFFECTIVE EPG coverage: {}"
+msgstr ""
+
+msgid "📈 EPG COVERAGE: {:.1f}%"
+msgstr ""
+
+msgid "📈 Statistics:"
+msgstr ""
+
+msgid "📊 EPG Cache Statistics"
+msgstr ""
+
+msgid "📊 EPG STATISTICS - {}"
+msgstr ""
+
+msgid "📊 IMPORT PREVIEW"
+msgstr ""
+
+msgid "📊 Preview Changes"
+msgstr ""
+
+msgid "📊 Total channels in file: {}"
+msgstr ""
+
+msgid "📋 Plugin Info"
+msgstr ""
+
+msgid "📝 Manual Match Editing"
+msgstr ""
+
+msgid "📡 DVB channels in DB: {}"
+msgstr ""
+
+msgid "📡 DVB-T EPG matches: {}"
+msgstr ""
+
+msgid "📤 Export Manual Database"
+msgstr ""
+
+msgid "📥 Import Manual Database"
+msgstr ""
+
+msgid "📺 DVB EPG matches: {}"
+msgstr ""
+
+msgid "🔄 Duplicates ({}):"
+msgstr ""
+
+msgid "🔄 Reload EPG Database"
+msgstr ""
+
+msgid "🔄 Reload Services"
+msgstr ""
+
+msgid "🔄 Replace All ({} mappings)"
+msgstr ""
+
+msgid "🔌 Fallback (no EPG): {}"
+msgstr ""
+
+msgid "🔍 Cache size: {} entries"
+msgstr ""
+
+msgid "🔙 Back"
+msgstr ""
+
+msgid "🔙 Back to Tools"
+msgstr ""
+
+msgid "🔙 Back to locations"
+msgstr ""
+
+msgid "🔧 MATCH BREAKDOWN:"
+msgstr ""
+
+msgid "🕒 Completed at: {}"
+msgstr ""
+
+msgid "🕒 Edited at: {}"
+msgstr ""
+
+msgid "🗃️ === Manual Database Management ==="
+msgstr ""
+
+msgid "🗄️ DATABASE INFO:"
+msgstr ""
+
+msgid "🗄️ Database mode: {}"
+msgstr ""
+
+msgid "🗄️ Rytec channels in DB: {}"
+msgstr ""
+
+msgid "🗑️ Clear Log File"
+msgstr ""
+
+msgid "🗑️ Delete this mapping"
+msgstr ""
+
+msgid "🚫 Skipped channels: {}"
+msgstr ""
+
+msgid "🛰️ Rytec EPG matches: {}"
+msgstr ""
+
+msgid "🧹 Clean Manual Database"
+msgstr ""
+
+msgid "🧹 Clear EPG Cache"
+msgstr ""
+
+#~ msgid "(Based on selected database mode: {})"
+#~ msgstr "(Berdasarkan mode database yang dipilih: {})"
+
+#~ msgid "(Reused previous manual corrections)"
+#~ msgstr "(Menggunakan kembali koreksi manual sebelumnya)"
+
+#~ msgid "- {} duplicate groups"
+#~ msgstr "- {} grup duplikat"
+
+#, fuzzy
+#~ msgid "Enigma2 Bouquets to  Enigma2 Bouquets"
+#~ msgstr "Karangan Bunga Enigma2 ke Karangan Bunga Enigma2"
+
+#, fuzzy
+#~ msgid "Enigma2 Bouquets to  M3U"
+#~ msgstr "Karangan Bunga Enigma2 ke M3U"
+
+#, fuzzy
+#~ msgid "JSON to  Enigma2 Bouquets"
+#~ msgstr "Karangan Bunga JSON ke Enigma2"
+
+#, fuzzy
+#~ msgid "JSON to  M3U"
+#~ msgstr "JSON ke M3U"
+
+#, fuzzy
+#~ msgid "M3U to  Enigma2 Bouquets"
+#~ msgstr "Karangan Bunga M3U hingga Enigma2"
+
+#, fuzzy
+#~ msgid "M3U to  JSON"
+#~ msgstr "M3U ke JSON"
+
+#, fuzzy
+#~ msgid "XSPF to  M3U Playlist"
+#~ msgstr "Daftar Putar XSPF ke M3U"
+
 #, fuzzy
-msgid " Current total: {}"
-msgstr "Jumlah saat ini: {}"
+#~ msgid " Current total: {}"
+#~ msgstr "Jumlah saat ini: {}"
 
 #, fuzzy
-msgid " DVB: {} channels"
-msgstr "DVB: {} saluran"
+#~ msgid " DVB: {} channels"
+#~ msgstr "DVB: {} saluran"
 
 #, fuzzy
-msgid " Duplicate mappings: {}"
-msgstr "Pemetaan duplikat: {}"
+#~ msgid " Duplicate mappings: {}"
+#~ msgstr "Pemetaan duplikat: {}"
 
 #, fuzzy
-msgid " Hit: {} ({:.1f}%)"
-msgstr "Pukul: {} ({:.1f}%)"
+#~ msgid " Hit: {} ({:.1f}%)"
+#~ msgstr "Pukul: {} ({:.1f}%)"
 
 #, fuzzy
-msgid " Miss: {}"
-msgstr "Merindukan: {}"
+#~ msgid " Miss: {}"
+#~ msgstr "Merindukan: {}"
 
 #, fuzzy
-msgid " Mode: {}"
-msgstr "Modus: {}"
+#~ msgid " Mode: {}"
+#~ msgstr "Modus: {}"
 
 #, fuzzy
-msgid " New mappings: {}"
-msgstr "Pemetaan baru: {}"
+#~ msgid " New mappings: {}"
+#~ msgstr "Pemetaan baru: {}"
 
 #, fuzzy
-msgid " Rytec: {} channels"
-msgstr "Rytec: {} saluran"
+#~ msgid " Rytec: {} channels"
+#~ msgstr "Rytec: {} saluran"
 
 #, fuzzy
-msgid " Size: {} entries"
-msgstr "Ukuran: {} entri"
+#~ msgid " Size: {} entries"
+#~ msgstr "Ukuran: {} entri"
 
 #, fuzzy
-msgid " Total in import file: {}"
-msgstr "Total file yang diimpor: {}"
+#~ msgid " Total in import file: {}"
+#~ msgstr "Total file yang diimpor: {}"
 
 #, fuzzy
-msgid "  Manual DB: {} ({:.1f}%)"
-msgstr "DB Manual: {} ({:.1f}%)"
+#~ msgid "  Manual DB: {} ({:.1f}%)"
+#~ msgstr "DB Manual: {} ({:.1f}%)"
 
 #, fuzzy
-msgid "  DVB-S: {} ({:.1f}%)"
-msgstr "DVB-S: {} ({:.1f}%)"
+#~ msgid "  DVB-S: {} ({:.1f}%)"
+#~ msgstr "DVB-S: {} ({:.1f}%)"
 
 #, fuzzy
-msgid "  DVB-T: {} ({:.1f}%)"
-msgstr "DVB-T: {} ({:.1f}%)"
+#~ msgid "  DVB-T: {} ({:.1f}%)"
+#~ msgstr "DVB-T: {} ({:.1f}%)"
 
 #, fuzzy
-msgid "  IPTV Fallback: {} ({:.1f}%)"
-msgstr "Penggantian IPTV: {} ({:.1f}%)"
+#~ msgid "  IPTV Fallback: {} ({:.1f}%)"
+#~ msgstr "Penggantian IPTV: {} ({:.1f}%)"
 
 #, fuzzy
-msgid "  Rytec: {} ({:.1f}%)"
-msgstr "Rytec: {} ({:.1f}%)"
+#~ msgid "  Rytec: {} ({:.1f}%)"
+#~ msgstr "Rytec: {} ({:.1f}%)"
 
 #, fuzzy
-msgid " Conversion type: {}"
-msgstr "Tipe konversi: {}"
+#~ msgid " Conversion type: {}"
+#~ msgstr "Tipe konversi: {}"
 
 #, fuzzy
-msgid " Status: Completed successfully"
-msgstr "Status: Berhasil diselesaikan"
+#~ msgid " Status: Completed successfully"
+#~ msgstr "Status: Berhasil diselesaikan"
 
 #, fuzzy
-msgid " Valid channels processed: {}"
-msgstr "Saluran valid yang diproses: {}"
+#~ msgid " Valid channels processed: {}"
+#~ msgstr "Saluran valid yang diproses: {}"
 
 #, fuzzy
-msgid " Edit this mapping"
-msgstr "Edit pemetaan ini"
+#~ msgid " Edit this mapping"
+#~ msgstr "Edit pemetaan ini"
 
 #, fuzzy
-msgid " Manual edits applied: {}"
-msgstr "Pengeditan manual diterapkan: {}"
+#~ msgid " Manual edits applied: {}"
+#~ msgstr "Pengeditan manual diterapkan: {}"
 
 #, fuzzy
-msgid " Open Database Editor"
-msgstr "Buka Editor Basis Data"
+#~ msgid " Open Database Editor"
+#~ msgstr "Buka Editor Basis Data"
 
 #, fuzzy
-msgid " Error generating statistics"
-msgstr "Kesalahan saat menghasilkan statistik"
+#~ msgid " Error generating statistics"
+#~ msgstr "Kesalahan saat menghasilkan statistik"
 
 #, fuzzy
-msgid " Merge (keep both)"
-msgstr "Gabungkan (pertahankan keduanya)"
+#~ msgid " Merge (keep both)"
+#~ msgstr "Gabungkan (pertahankan keduanya)"
 
 #, fuzzy
-msgid " New mappings ({}):"
-msgstr "Pemetaan baru ({}):"
+#~ msgid " New mappings ({}):"
+#~ msgstr "Pemetaan baru ({}):"
 
 #, fuzzy
-msgid " CONVERSION COMPLETE"
-msgstr "KONVERSI SELESAI"
+#~ msgid " CONVERSION COMPLETE"
+#~ msgstr "KONVERSI SELESAI"
 
 #, fuzzy
-msgid " Effective EPG matches: {}"
-msgstr "Kecocokan EPG yang efektif: {}"
+#~ msgid " Effective EPG matches: {}"
+#~ msgstr "Kecocokan EPG yang efektif: {}"
 
 #, fuzzy
-msgid " TOTAL CHANNELS: {}"
-msgstr "JUMLAH SALURAN: {}"
+#~ msgid " TOTAL CHANNELS: {}"
+#~ msgstr "JUMLAH SALURAN: {}"
 
 #, fuzzy
-msgid " View Manual Database"
-msgstr "Lihat Basis Data Manual"
+#~ msgid " View Manual Database"
+#~ msgstr "Lihat Basis Data Manual"
 
 #, fuzzy
-msgid " CACHE PERFORMANCE:"
-msgstr "KINERJA CACHE:"
+#~ msgid " CACHE PERFORMANCE:"
+#~ msgstr "KINERJA CACHE:"
 
 #, fuzzy
-msgid " Cache efficiency: {}"
-msgstr "Efisiensi cache: {}"
+#~ msgid " Cache efficiency: {}"
+#~ msgstr "Efisiensi cache: {}"
 
 #, fuzzy
-msgid " Create Backup"
-msgstr "Buat Cadangan"
+#~ msgid " Create Backup"
+#~ msgstr "Buat Cadangan"
 
 #, fuzzy
-msgid " Manual DB matches: {}"
-msgstr "Pencocokan DB manual: {}"
+#~ msgid " Manual DB matches: {}"
+#~ msgstr "Pencocokan DB manual: {}"
 
 #, fuzzy
-msgid " Output file: {}"
-msgstr "Berkas keluaran: {}"
+#~ msgid " Output file: {}"
+#~ msgstr "Berkas keluaran: {}"
 
 #, fuzzy
-msgid " File size: {}"
-msgstr "Ukuran berkas: {}"
+#~ msgid " File size: {}"
+#~ msgstr "Ukuran berkas: {}"
 
 #, fuzzy
-msgid " EFFECTIVE EPG coverage: {}"
-msgstr "Cakupan EPG yang EFEKTIF: {}"
+#~ msgid " EFFECTIVE EPG coverage: {}"
+#~ msgstr "Cakupan EPG yang EFEKTIF: {}"
 
 #, fuzzy
-msgid " EPG COVERAGE: {:.1f}%"
-msgstr "CAKUPAN EPG: {:.1f}%"
+#~ msgid " EPG COVERAGE: {:.1f}%"
+#~ msgstr "CAKUPAN EPG: {:.1f}%"
 
 #, fuzzy
-msgid " Statistics:"
-msgstr "Statistik:"
+#~ msgid " Statistics:"
+#~ msgstr "Statistik:"
 
 #, fuzzy
-msgid " EPG Cache Statistics"
-msgstr "Statistik Tembolok EPG"
+#~ msgid " EPG Cache Statistics"
+#~ msgstr "Statistik Tembolok EPG"
 
 #, fuzzy
-msgid " EPG STATISTICS - {}"
-msgstr "STATISTIK EPG - {}"
+#~ msgid " EPG STATISTICS - {}"
+#~ msgstr "STATISTIK EPG - {}"
 
 #, fuzzy
-msgid " IMPORT PREVIEW"
-msgstr "PREVIEW IMPOR"
+#~ msgid " IMPORT PREVIEW"
+#~ msgstr "PREVIEW IMPOR"
 
 #, fuzzy
-msgid " Preview Changes"
-msgstr "Pratinjau Perubahan"
+#~ msgid " Preview Changes"
+#~ msgstr "Pratinjau Perubahan"
 
 #, fuzzy
-msgid " Total channels in file: {}"
-msgstr "Total saluran dalam file: {}"
+#~ msgid " Total channels in file: {}"
+#~ msgstr "Total saluran dalam file: {}"
 
 #, fuzzy
-msgid " Plugin Info"
-msgstr "Informasi Pengaya"
+#~ msgid " Plugin Info"
+#~ msgstr "Informasi Pengaya"
 
 #, fuzzy
-msgid " Manual Match Editing"
-msgstr "Pengeditan Pencocokan Manual"
+#~ msgid " Manual Match Editing"
+#~ msgstr "Pengeditan Pencocokan Manual"
 
 #, fuzzy
-msgid " DVB channels in DB: {}"
-msgstr "Saluran DVB di DB: {}"
+#~ msgid " DVB channels in DB: {}"
+#~ msgstr "Saluran DVB di DB: {}"
 
 #, fuzzy
-msgid " DVB-T EPG matches: {}"
-msgstr "Kecocokan DVB-T EPG: {}"
+#~ msgid " DVB-T EPG matches: {}"
+#~ msgstr "Kecocokan DVB-T EPG: {}"
 
 #, fuzzy
-msgid " Export Manual Database"
-msgstr "Ekspor Basis Data Manual"
+#~ msgid " Export Manual Database"
+#~ msgstr "Ekspor Basis Data Manual"
 
 #, fuzzy
-msgid " Import Manual Database"
-msgstr "Impor Basis Data Manual"
+#~ msgid " Import Manual Database"
+#~ msgstr "Impor Basis Data Manual"
 
 #, fuzzy
-msgid " DVB EPG matches: {}"
-msgstr "Kecocokan DVB EPG: {}"
+#~ msgid " DVB EPG matches: {}"
+#~ msgstr "Kecocokan DVB EPG: {}"
 
 #, fuzzy
-msgid " Duplicates ({}):"
-msgstr "Duplikat ({}):"
+#~ msgid " Duplicates ({}):"
+#~ msgstr "Duplikat ({}):"
 
 #, fuzzy
-msgid " Reload EPG Database"
-msgstr "Muat ulang Basis Data EPG"
+#~ msgid " Reload EPG Database"
+#~ msgstr "Muat ulang Basis Data EPG"
 
 #, fuzzy
-msgid " Reload Services"
-msgstr "Muat Ulang Layanan"
+#~ msgid " Reload Services"
+#~ msgstr "Muat Ulang Layanan"
 
 #, fuzzy
-msgid " Replace All ({} mappings)"
-msgstr "Ganti Semua (pemetaan {})"
+#~ msgid " Replace All ({} mappings)"
+#~ msgstr "Ganti Semua (pemetaan {})"
 
 #, fuzzy
-msgid " Fallback (no EPG): {}"
-msgstr "Penggantian (tanpa EPG): {}"
+#~ msgid " Fallback (no EPG): {}"
+#~ msgstr "Penggantian (tanpa EPG): {}"
 
 #, fuzzy
-msgid " Cache size: {} entries"
-msgstr "Ukuran cache: {} entri"
+#~ msgid " Cache size: {} entries"
+#~ msgstr "Ukuran cache: {} entri"
 
 #, fuzzy
-msgid " Back"
-msgstr "Kembali"
+#~ msgid " Back"
+#~ msgstr "Kembali"
 
 #, fuzzy
-msgid " Back to Tools"
-msgstr "Kembali ke Alat"
+#~ msgid " Back to Tools"
+#~ msgstr "Kembali ke Alat"
 
 #, fuzzy
-msgid " Back to locations"
-msgstr "Kembali ke lokasi"
+#~ msgid " Back to locations"
+#~ msgstr "Kembali ke lokasi"
 
 #, fuzzy
-msgid " MATCH BREAKDOWN:"
-msgstr "RINCIAN PERTANDINGAN:"
+#~ msgid " MATCH BREAKDOWN:"
+#~ msgstr "RINCIAN PERTANDINGAN:"
 
 #, fuzzy
-msgid " Completed at: {}"
-msgstr "Selesai pada: {}"
+#~ msgid " Completed at: {}"
+#~ msgstr "Selesai pada: {}"
 
 #, fuzzy
-msgid " Edited at: {}"
-msgstr "Diedit di: {}"
+#~ msgid " Edited at: {}"
+#~ msgstr "Diedit di: {}"
 
 #, fuzzy
-msgid " === Manual Database Management ==="
-msgstr "=== Manajemen Basis Data Manual ==="
+#~ msgid " === Manual Database Management ==="
+#~ msgstr "=== Manajemen Basis Data Manual ==="
 
 #, fuzzy
-msgid " DATABASE INFO:"
-msgstr "INFO DATABASE :"
+#~ msgid " DATABASE INFO:"
+#~ msgstr "INFO DATABASE :"
 
 #, fuzzy
-msgid " Database mode: {}"
-msgstr "Mode basis data: {}"
+#~ msgid " Database mode: {}"
+#~ msgstr "Mode basis data: {}"
 
 #, fuzzy
-msgid " Rytec channels in DB: {}"
-msgstr "Saluran Rytec di DB: {}"
+#~ msgid " Rytec channels in DB: {}"
+#~ msgstr "Saluran Rytec di DB: {}"
 
 #, fuzzy
-msgid " Clear Log File"
-msgstr "Hapus File Log"
+#~ msgid " Clear Log File"
+#~ msgstr "Hapus File Log"
 
 #, fuzzy
-msgid " Delete this mapping"
-msgstr "Hapus pemetaan ini"
+#~ msgid " Delete this mapping"
+#~ msgstr "Hapus pemetaan ini"
 
 #, fuzzy
-msgid " Skipped channels: {}"
-msgstr "Saluran yang dilewati: {}"
+#~ msgid " Skipped channels: {}"
+#~ msgstr "Saluran yang dilewati: {}"
 
 #, fuzzy
-msgid " Rytec EPG matches: {}"
-msgstr "Pertandingan Rytec EPG: {}"
+#~ msgid " Rytec EPG matches: {}"
+#~ msgstr "Pertandingan Rytec EPG: {}"
 
 #, fuzzy
-msgid " Clean Manual Database"
-msgstr "Bersihkan Basis Data Manual"
+#~ msgid " Clean Manual Database"
+#~ msgstr "Bersihkan Basis Data Manual"
 
 #, fuzzy
-msgid " Clear EPG Cache"
-msgstr "Hapus Cache EPG"
+#~ msgid " Clear EPG Cache"
+#~ msgstr "Hapus Cache EPG"

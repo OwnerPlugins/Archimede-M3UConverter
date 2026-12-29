@@ -1,22 +1,23 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: M 3UConverter\n"
 "PO-Revision-Date: 2026-08-23 07:31+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Last-Translator: <EMAIL@ADDRESS>\n"
 "Language-Team: Arabic <(nothing)>\n"
 "Language: ar\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "(Based on selected database mode: {})"
-msgstr "(استنادًا إلى وضع قاعدة البيانات المحدد: {})"
+msgid "   (Based on selected database mode: {})"
+msgstr ""
 
-msgid "(Reused previous manual corrections)"
-msgstr "(إعادة استخدام التصحيحات اليدوية السابقة)"
+msgid "   (Reused previous manual corrections)"
+msgstr ""
 
-msgid "- {} duplicate groups"
-msgstr "- {} مجموعات مكررة"
+msgid " - {} duplicate groups"
+msgstr ""
 
 msgid "-- Auto-open Editor"
 msgstr "- محرر الفتح التلقائي"
@@ -190,7 +191,7 @@ msgid "Converting: {name} ({percent}%)"
 msgstr "التحويل: {name} ({percent}%)"
 
 msgid "Converting: {title} ({percent}%)"
-msgstr "التحويل: {name} ({percent}%)"
+msgstr "التحويل: {title} ({percent}%)"
 
 msgid "Converting: {} ({}%)"
 msgstr "التحويل: {} ({}%)"
@@ -216,6 +217,14 @@ msgstr "DVB + Rytec + DTT (كامل)"
 msgid "Database Directory"
 msgstr "دليل قاعدة البيانات"
 
+msgid ""
+"Database import successful!\n"
+"\n"
+"{} mappings {}.\n"
+"Total mappings now: {}\n"
+"Mode: {}"
+msgstr ""
+
 msgid "Debug Mode"
 msgstr "وضع التصحيح"
 
@@ -227,6 +236,28 @@ msgstr "المجلد الافتراضي لفتح وحفظ ملفات M3U"
 
 msgid "Delete"
 msgstr "يمسح"
+
+msgid ""
+"Delete manual correction for:\n"
+"{}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+
+msgid ""
+"Delete manual mapping?\n"
+"\n"
+"Channel: {}\n"
+"Type: {}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+
+msgid ""
+"Delete {} selected items?\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
 
 msgid "Deleted {} items"
 msgstr "تم حذف {} عنصر"
@@ -285,11 +316,11 @@ msgstr "تحويل باقة Enigma2 إلى باقة Enigma2"
 msgid "Enigma2 Bouquet to M3U Conversion"
 msgstr "باقة Enigma2 لتحويل M3U"
 
-msgid "Enigma2 Bouquets to  Enigma2 Bouquets"
-msgstr "باقات Enigma2 إلى باقات Enigma2"
+msgid "Enigma2 Bouquets to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "Enigma2 Bouquets to  M3U"
-msgstr "باقات Enigma2 إلى M3U"
+msgid "Enigma2 Bouquets to ➔ M3U"
+msgstr ""
 
 msgid "Error clearing EPG cache"
 msgstr "حدث خطأ أثناء مسح ذاكرة التخزين المؤقت لـ EPG"
@@ -321,8 +352,24 @@ msgstr "حدث خطأ أثناء بدء إعادة تحميل الخدمة"
 msgid "Error loading database"
 msgstr "خطأ في تحميل قاعدة البيانات"
 
+msgid ""
+"Error opening file browser:\n"
+"%s"
+msgstr ""
+
 msgid "Error opening plugin information: %s"
 msgstr "خطأ في فتح معلومات البرنامج المساعد: %s"
+
+msgid ""
+"Error parsing JSON file. Please check the format.\n"
+"\n"
+"Error: %s"
+msgstr ""
+
+msgid ""
+"Error parsing TV bouquet file:\n"
+"%s"
+msgstr ""
 
 msgid "Error processing conversion result"
 msgstr "حدث خطأ أثناء معالجة نتيجة التحويل"
@@ -381,6 +428,11 @@ msgstr "محرك الأقراص الصلبة"
 msgid "Ignore DVB-T services on conversion"
 msgstr "تجاهل خدمات DVB-T عند التحويل"
 
+msgid ""
+"Import file not found:\n"
+"{}"
+msgstr ""
+
 msgid "Import {} mappings from {}"
 msgstr "استيراد {} تعيينات من {}"
 
@@ -405,11 +457,11 @@ msgstr "تحويل باقة JSON إلى Enigma2"
 msgid "JSON to M3U Conversion"
 msgstr "تحويل JSON إلى M3U"
 
-msgid "JSON to  Enigma2 Bouquets"
-msgstr "JSON إلى باقات Enigma2"
+msgid "JSON to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "JSON to  M3U"
-msgstr "JSON إلى M3U"
+msgid "JSON to ➔ M3U"
+msgstr ""
 
 msgid "Language for EPG sources"
 msgstr "لغة مصادر EPG"
@@ -435,11 +487,11 @@ msgstr "تحويل باقة M3U إلى Enigma2"
 msgid "M3U to JSON Conversion"
 msgstr "تحويل M3U إلى JSON"
 
-msgid "M3U to  Enigma2 Bouquets"
-msgstr "باقات M3U إلى Enigma2"
+msgid "M3U to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "M3U to  JSON"
-msgstr "M3U إلى JSON"
+msgid "M3U to ➔ JSON"
+msgstr ""
 
 msgid "Manual Corrections ({} total)"
 msgstr "التصحيحات اليدوية (إجمالي {})"
@@ -452,6 +504,15 @@ msgstr "محرر مطابقة EPG اليدوي"
 
 msgid "Manual database cleared"
 msgstr "تم مسح قاعدة البيانات اليدوية"
+
+msgid ""
+"Manual database exported successfully!\n"
+"\n"
+"File: {}\n"
+"Location: {}\n"
+"Corrections: {}\n"
+"Size: {} bytes"
+msgstr ""
 
 msgid "Manual database not available"
 msgstr "قاعدة البيانات اليدوية غير متوفرة"
@@ -521,6 +582,16 @@ msgstr "لا توجد بيانات تحويل متاحة. الرجاء تشغي�
 
 msgid "No conversion statistics available."
 msgstr "لا توجد إحصائيات تحويل متاحة."
+
+msgid ""
+"No conversion statistics available.\n"
+"Run a conversion first to see statistics."
+msgstr ""
+
+msgid ""
+"No database files found in:\n"
+"{}"
+msgstr ""
 
 msgid "No duplicates available for selection"
 msgstr "لا توجد تكرارات متاحة للاختيار"
@@ -630,6 +701,11 @@ msgstr "إزالة الباقات"
 msgid "Remove M3U Bouquets"
 msgstr "إزالة باقات M3U"
 
+msgid ""
+"Removed {count} bouquet(s):\n"
+"{files}"
+msgstr ""
+
 msgid "Reset"
 msgstr "إعادة ضبط"
 
@@ -681,6 +757,11 @@ msgstr "وضع التحديد معطل"
 msgid "Selection mode: Select items with OK"
 msgstr "وضع التحديد: حدد العناصر باستخدام موافق"
 
+msgid ""
+"Service reload command sent successfully.\n"
+"Bouquets should appear shortly."
+msgstr ""
+
 msgid "Service reload initiated"
 msgstr "بدأت عملية إعادة تحميل الخدمة"
 
@@ -704,6 +785,15 @@ msgstr "مؤقت"
 
 msgid "Temporary Files"
 msgstr "الملفات المؤقتة"
+
+msgid ""
+"This will delete ALL manual corrections.\n"
+"\n"
+"Total corrections: {}\n"
+"This action cannot be undone.\n"
+"\n"
+"Are you sure?"
+msgstr ""
 
 msgid "Tools"
 msgstr "أدوات"
@@ -741,8 +831,20 @@ msgstr "خطأ تحويل XSPF: %s"
 msgid "XSPF to M3U Playlist Conversion"
 msgstr "تحويل قائمة التشغيل XSPF إلى M3U"
 
-msgid "XSPF to  M3U Playlist"
-msgstr "XSPF إلى قائمة التشغيل M3U"
+msgid "XSPF to ➔ M3U Playlist"
+msgstr ""
+
+msgid ""
+"You have unsaved changes in the database.\n"
+"\n"
+"Do you want to save before closing?"
+msgstr ""
+
+msgid ""
+"You have unsaved manual changes.\n"
+"\n"
+"Do you want to save before closing?"
+msgstr ""
 
 msgid "merged"
 msgstr "اندمجت"
@@ -753,215 +855,468 @@ msgstr "استبدال"
 msgid "tv_to_m3u Conversion error: %s"
 msgstr "خطأ في التحويل tv_to_m3u: %s"
 
-msgid " Current total: {}"
-msgstr "الإجمالي الحالي: {}"
+msgid "• Current total: {}"
+msgstr ""
 
-msgid " DVB: {} channels"
-msgstr "DVB: {} قنوات"
+msgid "• DVB: {} channels"
+msgstr ""
 
-msgid " Duplicate mappings: {}"
-msgstr "تعيينات مكررة: {}"
+msgid "• Duplicate mappings: {}"
+msgstr ""
 
-msgid " Hit: {} ({:.1f}%)"
-msgstr "النتيجة: {} ({:.1f}%)"
+msgid "• Hit: {} ({:.1f}%)"
+msgstr ""
 
-msgid " Miss: {}"
-msgstr "يفتقد: {}"
+msgid "• Miss: {}"
+msgstr ""
 
-msgid " Mode: {}"
-msgstr "وضع: {}"
+msgid "• Mode: {}"
+msgstr ""
 
-msgid " New mappings: {}"
-msgstr "التعيينات الجديدة: {}"
+msgid "• New mappings: {}"
+msgstr ""
 
-msgid " Rytec: {} channels"
-msgstr "رايتيك: {} قناة"
+msgid "• Rytec: {} channels"
+msgstr ""
 
-msgid " Size: {} entries"
-msgstr "الحجم: {} إدخالات"
+msgid "• Size: {} entries"
+msgstr ""
 
-msgid " Total in import file: {}"
-msgstr "الإجمالي في ملف الاستيراد: {}"
+msgid "• Total in import file: {}"
+msgstr ""
 
-msgid "  Manual DB: {} ({:.1f}%)"
-msgstr "قاعدة البيانات اليدوية: {} ({:.1f}%)"
+msgid "• 💾 Manual DB: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  DVB-S: {} ({:.1f}%)"
-msgstr "DVB-S: {} ({:.1f}%)"
+msgid "• 📡 DVB-S: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  DVB-T: {} ({:.1f}%)"
-msgstr "DVB-T: {} ({:.1f}%)"
+msgid "• 📺 DVB-T: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  IPTV Fallback: {} ({:.1f}%)"
-msgstr "احتياطي IPTV: {} ({:.1f}%)"
+msgid "• 🔌 IPTV Fallback: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  Rytec: {} ({:.1f}%)"
-msgstr "رايتيك: {} ({:.1f}%)"
+msgid "• 🛰️ Rytec: {} ({:.1f}%)"
+msgstr ""
 
-msgid " Conversion type: {}"
-msgstr "نوع التحويل: {}"
+msgid "⏱️ Conversion type: {}"
+msgstr ""
 
-msgid " Status: Completed successfully"
-msgstr "الحالة: تم الإنتهاء بنجاح"
+msgid ""
+"✅ CONVERSION COMPLETED SUCCESSFULLY\n"
+"\n"
+"📁 Bouquet: {}\n"
+"🕒 Completed at: {}\n"
+"📍 Location: /etc/enigma2/userbouquet.*.tv\n"
+"\n"
+"Press OK to continue"
+msgstr ""
 
-msgid " Valid channels processed: {}"
-msgstr "القنوات الصالحة التي تمت معالجتها: {}"
+msgid "✅ Status: Completed successfully"
+msgstr ""
 
-msgid " Edit this mapping"
-msgstr "تحرير هذا التعيين"
+msgid "✅ Valid channels processed: {}"
+msgstr ""
 
-msgid " Manual edits applied: {}"
-msgstr "تم تطبيق التعديلات اليدوية: {}"
+msgid "✏️ Edit this mapping"
+msgstr ""
 
-msgid " Open Database Editor"
-msgstr "افتح محرر قاعدة البيانات"
+msgid "✏️ Manual edits applied: {}"
+msgstr ""
 
-msgid " Error generating statistics"
-msgstr "حدث خطأ أثناء إنشاء الإحصائيات"
+msgid "✏️ Open Database Editor"
+msgstr ""
 
-msgid " Merge (keep both)"
-msgstr "دمج (الاحتفاظ بكلاهما)"
+msgid "❌ Error generating statistics"
+msgstr ""
 
-msgid " New mappings ({}):"
-msgstr "التعيينات الجديدة ({}):"
+msgid "➕ Merge (keep both)"
+msgstr ""
 
-msgid " CONVERSION COMPLETE"
-msgstr "اكتمل التحويل"
+msgid "🆕 New mappings ({}):"
+msgstr ""
 
-msgid " Effective EPG matches: {}"
-msgstr "مطابقات دليل البرامج الإلكتروني الفعالة: {}"
+msgid "🎯 CONVERSION COMPLETE"
+msgstr ""
 
-msgid " TOTAL CHANNELS: {}"
-msgstr "إجمالي القنوات: {}"
+msgid "🎯 Effective EPG matches: {}"
+msgstr ""
 
-msgid " View Manual Database"
-msgstr "عرض قاعدة البيانات اليدوية"
+msgid "🎯 TOTAL CHANNELS: {}"
+msgstr ""
 
-msgid " CACHE PERFORMANCE:"
-msgstr "أداء ذاكرة التخزين المؤقت:"
+msgid "👁️ View Manual Database"
+msgstr ""
 
-msgid " Cache efficiency: {}"
-msgstr "كفاءة ذاكرة التخزين المؤقت: {}"
+msgid "💾 CACHE PERFORMANCE:"
+msgstr ""
 
-msgid " Create Backup"
-msgstr "إنشاء نسخة احتياطية"
+msgid "💾 Cache efficiency: {}"
+msgstr ""
 
-msgid " Manual DB matches: {}"
-msgstr "مطابقات قاعدة البيانات اليدوية: {}"
+msgid "💾 Create Backup"
+msgstr ""
 
-msgid " Output file: {}"
-msgstr "ملف الإخراج: {}"
+msgid "💾 Manual DB matches: {}"
+msgstr ""
 
-msgid " File size: {}"
-msgstr "حجم الملف: {}"
+msgid "💾 Output file: {}"
+msgstr ""
 
-msgid " EFFECTIVE EPG coverage: {}"
-msgstr "تغطية دليل البرامج الإلكتروني الفعالة: {}"
+msgid "📁 File size: {}"
+msgstr ""
 
-msgid " EPG COVERAGE: {:.1f}%"
-msgstr "تغطية دليل البرامج الإلكتروني: {:.1f}%"
+msgid "📈 EFFECTIVE EPG coverage: {}"
+msgstr ""
 
-msgid " Statistics:"
-msgstr "إحصائيات:"
+msgid "📈 EPG COVERAGE: {:.1f}%"
+msgstr ""
 
-msgid " EPG Cache Statistics"
-msgstr "إحصائيات ذاكرة التخزين المؤقت لـ EPG"
+msgid "📈 Statistics:"
+msgstr ""
 
-msgid " EPG STATISTICS - {}"
-msgstr "إحصائيات دليل البرامج الإلكتروني - {}"
+msgid "📊 EPG Cache Statistics"
+msgstr ""
 
-msgid " IMPORT PREVIEW"
-msgstr "معاينة الاستيراد"
+msgid "📊 EPG STATISTICS - {}"
+msgstr ""
 
-msgid " Preview Changes"
-msgstr "معاينة التغييرات"
+msgid "📊 IMPORT PREVIEW"
+msgstr ""
 
-msgid " Total channels in file: {}"
-msgstr "إجمالي القنوات في الملف: {}"
+msgid "📊 Preview Changes"
+msgstr ""
 
-msgid " Plugin Info"
-msgstr "معلومات البرنامج المساعد"
+msgid "📊 Total channels in file: {}"
+msgstr ""
 
-msgid " Manual Match Editing"
-msgstr "تحرير المطابقة يدويًا"
+msgid "📋 Plugin Info"
+msgstr ""
 
-msgid " DVB channels in DB: {}"
-msgstr "قنوات DVB في قاعدة البيانات: {}"
+msgid "📝 Manual Match Editing"
+msgstr ""
 
-msgid " DVB-T EPG matches: {}"
-msgstr "مباريات DVB-T EPG: {}"
+msgid "📡 DVB channels in DB: {}"
+msgstr ""
 
-msgid " Export Manual Database"
-msgstr "تصدير قاعدة البيانات اليدوية"
+msgid "📡 DVB-T EPG matches: {}"
+msgstr ""
 
-msgid " Import Manual Database"
-msgstr "استيراد قاعدة البيانات اليدوية"
+msgid "📤 Export Manual Database"
+msgstr ""
 
-msgid " DVB EPG matches: {}"
-msgstr "تطابقات DVB EPG: {}"
+msgid "📥 Import Manual Database"
+msgstr ""
 
-msgid " Duplicates ({}):"
-msgstr "التكرارات ({}):"
+msgid "📺 DVB EPG matches: {}"
+msgstr ""
 
-msgid " Reload EPG Database"
-msgstr "إعادة تحميل قاعدة بيانات EPG"
+msgid "🔄 Duplicates ({}):"
+msgstr ""
 
-msgid " Reload Services"
-msgstr "إعادة تحميل الخدمات"
+msgid "🔄 Reload EPG Database"
+msgstr ""
 
-msgid " Replace All ({} mappings)"
-msgstr "استبدال الكل ({} تعيينات)"
+msgid "🔄 Reload Services"
+msgstr ""
 
-msgid " Fallback (no EPG): {}"
-msgstr "احتياطي (بدون دليل البرامج الإلكتروني): {}"
+msgid "🔄 Replace All ({} mappings)"
+msgstr ""
 
-msgid " Cache size: {} entries"
-msgstr "حجم ذاكرة التخزين المؤقت: {} إدخالات"
+msgid "🔌 Fallback (no EPG): {}"
+msgstr ""
 
-msgid " Back"
-msgstr "خلف"
+msgid "🔍 Cache size: {} entries"
+msgstr ""
 
-msgid " Back to Tools"
-msgstr "العودة إلى الأدوات"
+msgid "🔙 Back"
+msgstr ""
 
-msgid " Back to locations"
-msgstr "العودة إلى المواقع"
+msgid "🔙 Back to Tools"
+msgstr ""
 
-msgid " MATCH BREAKDOWN:"
-msgstr "تفاصيل المباراة:"
+msgid "🔙 Back to locations"
+msgstr ""
 
-msgid " Completed at: {}"
-msgstr "اكتمل في: {}"
+msgid "🔧 MATCH BREAKDOWN:"
+msgstr ""
 
-msgid " Edited at: {}"
-msgstr "تم التعديل في: {}"
+msgid "🕒 Completed at: {}"
+msgstr ""
 
-msgid " === Manual Database Management ==="
-msgstr "=== إدارة قواعد البيانات يدويًا ==="
+msgid "🕒 Edited at: {}"
+msgstr ""
 
-msgid " DATABASE INFO:"
-msgstr "معلومات قاعدة البيانات:"
+msgid "🗃️ === Manual Database Management ==="
+msgstr ""
 
-msgid " Database mode: {}"
-msgstr "وضع قاعدة البيانات: {}"
+msgid "🗄️ DATABASE INFO:"
+msgstr ""
 
-msgid " Rytec channels in DB: {}"
-msgstr "قنوات Rytec في قاعدة البيانات: {}"
+msgid "🗄️ Database mode: {}"
+msgstr ""
 
-msgid " Clear Log File"
-msgstr "مسح ملف السجل"
+msgid "🗄️ Rytec channels in DB: {}"
+msgstr ""
 
-msgid " Delete this mapping"
-msgstr "حذف هذا التعيين"
+msgid "🗑️ Clear Log File"
+msgstr ""
 
-msgid " Skipped channels: {}"
-msgstr "القنوات التي تم تخطيها: {}"
+msgid "🗑️ Delete this mapping"
+msgstr ""
 
-msgid " Rytec EPG matches: {}"
-msgstr "تطابقات Rytec EPG: {}"
+msgid "🚫 Skipped channels: {}"
+msgstr ""
 
-msgid " Clean Manual Database"
-msgstr "تنظيف قاعدة البيانات اليدوية"
+msgid "🛰️ Rytec EPG matches: {}"
+msgstr ""
 
-msgid " Clear EPG Cache"
-msgstr "مسح ذاكرة التخزين المؤقت لـ EPG"
+msgid "🧹 Clean Manual Database"
+msgstr ""
+
+msgid "🧹 Clear EPG Cache"
+msgstr ""
+
+#~ msgid "(Based on selected database mode: {})"
+#~ msgstr "(استنادًا إلى وضع قاعدة البيانات المحدد: {})"
+
+#~ msgid "(Reused previous manual corrections)"
+#~ msgstr "(إعادة استخدام التصحيحات اليدوية السابقة)"
+
+#~ msgid "- {} duplicate groups"
+#~ msgstr "- {} مجموعات مكررة"
+
+#~ msgid "Enigma2 Bouquets to  Enigma2 Bouquets"
+#~ msgstr "باقات Enigma2 إلى باقات Enigma2"
+
+#~ msgid "Enigma2 Bouquets to  M3U"
+#~ msgstr "باقات Enigma2 إلى M3U"
+
+#~ msgid "JSON to  Enigma2 Bouquets"
+#~ msgstr "JSON إلى باقات Enigma2"
+
+#~ msgid "JSON to  M3U"
+#~ msgstr "JSON إلى M3U"
+
+#~ msgid "M3U to  Enigma2 Bouquets"
+#~ msgstr "باقات M3U إلى Enigma2"
+
+#~ msgid "M3U to  JSON"
+#~ msgstr "M3U إلى JSON"
+
+#~ msgid "XSPF to  M3U Playlist"
+#~ msgstr "XSPF إلى قائمة التشغيل M3U"
+
+#~ msgid " Current total: {}"
+#~ msgstr "الإجمالي الحالي: {}"
+
+#~ msgid " DVB: {} channels"
+#~ msgstr "DVB: {} قنوات"
+
+#~ msgid " Duplicate mappings: {}"
+#~ msgstr "تعيينات مكررة: {}"
+
+#~ msgid " Hit: {} ({:.1f}%)"
+#~ msgstr "النتيجة: {} ({:.1f}%)"
+
+#~ msgid " Miss: {}"
+#~ msgstr "يفتقد: {}"
+
+#~ msgid " Mode: {}"
+#~ msgstr "وضع: {}"
+
+#~ msgid " New mappings: {}"
+#~ msgstr "التعيينات الجديدة: {}"
+
+#~ msgid " Rytec: {} channels"
+#~ msgstr "رايتيك: {} قناة"
+
+#~ msgid " Size: {} entries"
+#~ msgstr "الحجم: {} إدخالات"
+
+#~ msgid " Total in import file: {}"
+#~ msgstr "الإجمالي في ملف الاستيراد: {}"
+
+#~ msgid "  Manual DB: {} ({:.1f}%)"
+#~ msgstr "قاعدة البيانات اليدوية: {} ({:.1f}%)"
+
+#~ msgid "  DVB-S: {} ({:.1f}%)"
+#~ msgstr "DVB-S: {} ({:.1f}%)"
+
+#~ msgid "  DVB-T: {} ({:.1f}%)"
+#~ msgstr "DVB-T: {} ({:.1f}%)"
+
+#~ msgid "  IPTV Fallback: {} ({:.1f}%)"
+#~ msgstr "احتياطي IPTV: {} ({:.1f}%)"
+
+#~ msgid "  Rytec: {} ({:.1f}%)"
+#~ msgstr "رايتيك: {} ({:.1f}%)"
+
+#~ msgid " Conversion type: {}"
+#~ msgstr "نوع التحويل: {}"
+
+#~ msgid " Status: Completed successfully"
+#~ msgstr "الحالة: تم الإنتهاء بنجاح"
+
+#~ msgid " Valid channels processed: {}"
+#~ msgstr "القنوات الصالحة التي تمت معالجتها: {}"
+
+#~ msgid " Edit this mapping"
+#~ msgstr "تحرير هذا التعيين"
+
+#~ msgid " Manual edits applied: {}"
+#~ msgstr "تم تطبيق التعديلات اليدوية: {}"
+
+#~ msgid " Open Database Editor"
+#~ msgstr "افتح محرر قاعدة البيانات"
+
+#~ msgid " Error generating statistics"
+#~ msgstr "حدث خطأ أثناء إنشاء الإحصائيات"
+
+#~ msgid " Merge (keep both)"
+#~ msgstr "دمج (الاحتفاظ بكلاهما)"
+
+#~ msgid " New mappings ({}):"
+#~ msgstr "التعيينات الجديدة ({}):"
+
+#~ msgid " CONVERSION COMPLETE"
+#~ msgstr "اكتمل التحويل"
+
+#~ msgid " Effective EPG matches: {}"
+#~ msgstr "مطابقات دليل البرامج الإلكتروني الفعالة: {}"
+
+#~ msgid " TOTAL CHANNELS: {}"
+#~ msgstr "إجمالي القنوات: {}"
+
+#~ msgid " View Manual Database"
+#~ msgstr "عرض قاعدة البيانات اليدوية"
+
+#~ msgid " CACHE PERFORMANCE:"
+#~ msgstr "أداء ذاكرة التخزين المؤقت:"
+
+#~ msgid " Cache efficiency: {}"
+#~ msgstr "كفاءة ذاكرة التخزين المؤقت: {}"
+
+#~ msgid " Create Backup"
+#~ msgstr "إنشاء نسخة احتياطية"
+
+#~ msgid " Manual DB matches: {}"
+#~ msgstr "مطابقات قاعدة البيانات اليدوية: {}"
+
+#~ msgid " Output file: {}"
+#~ msgstr "ملف الإخراج: {}"
+
+#~ msgid " File size: {}"
+#~ msgstr "حجم الملف: {}"
+
+#~ msgid " EFFECTIVE EPG coverage: {}"
+#~ msgstr "تغطية دليل البرامج الإلكتروني الفعالة: {}"
+
+#~ msgid " EPG COVERAGE: {:.1f}%"
+#~ msgstr "تغطية دليل البرامج الإلكتروني: {:.1f}%"
+
+#~ msgid " Statistics:"
+#~ msgstr "إحصائيات:"
+
+#~ msgid " EPG Cache Statistics"
+#~ msgstr "إحصائيات ذاكرة التخزين المؤقت لـ EPG"
+
+#~ msgid " EPG STATISTICS - {}"
+#~ msgstr "إحصائيات دليل البرامج الإلكتروني - {}"
+
+#~ msgid " IMPORT PREVIEW"
+#~ msgstr "معاينة الاستيراد"
+
+#~ msgid " Preview Changes"
+#~ msgstr "معاينة التغييرات"
+
+#~ msgid " Total channels in file: {}"
+#~ msgstr "إجمالي القنوات في الملف: {}"
+
+#~ msgid " Plugin Info"
+#~ msgstr "معلومات البرنامج المساعد"
+
+#~ msgid " Manual Match Editing"
+#~ msgstr "تحرير المطابقة يدويًا"
+
+#~ msgid " DVB channels in DB: {}"
+#~ msgstr "قنوات DVB في قاعدة البيانات: {}"
+
+#~ msgid " DVB-T EPG matches: {}"
+#~ msgstr "مباريات DVB-T EPG: {}"
+
+#~ msgid " Export Manual Database"
+#~ msgstr "تصدير قاعدة البيانات اليدوية"
+
+#~ msgid " Import Manual Database"
+#~ msgstr "استيراد قاعدة البيانات اليدوية"
+
+#~ msgid " DVB EPG matches: {}"
+#~ msgstr "تطابقات DVB EPG: {}"
+
+#~ msgid " Duplicates ({}):"
+#~ msgstr "التكرارات ({}):"
+
+#~ msgid " Reload EPG Database"
+#~ msgstr "إعادة تحميل قاعدة بيانات EPG"
+
+#~ msgid " Reload Services"
+#~ msgstr "إعادة تحميل الخدمات"
+
+#~ msgid " Replace All ({} mappings)"
+#~ msgstr "استبدال الكل ({} تعيينات)"
+
+#~ msgid " Fallback (no EPG): {}"
+#~ msgstr "احتياطي (بدون دليل البرامج الإلكتروني): {}"
+
+#~ msgid " Cache size: {} entries"
+#~ msgstr "حجم ذاكرة التخزين المؤقت: {} إدخالات"
+
+#~ msgid " Back"
+#~ msgstr "خلف"
+
+#~ msgid " Back to Tools"
+#~ msgstr "العودة إلى الأدوات"
+
+#~ msgid " Back to locations"
+#~ msgstr "العودة إلى المواقع"
+
+#~ msgid " MATCH BREAKDOWN:"
+#~ msgstr "تفاصيل المباراة:"
+
+#~ msgid " Completed at: {}"
+#~ msgstr "اكتمل في: {}"
+
+#~ msgid " Edited at: {}"
+#~ msgstr "تم التعديل في: {}"
+
+#~ msgid " === Manual Database Management ==="
+#~ msgstr "=== إدارة قواعد البيانات يدويًا ==="
+
+#~ msgid " DATABASE INFO:"
+#~ msgstr "معلومات قاعدة البيانات:"
+
+#~ msgid " Database mode: {}"
+#~ msgstr "وضع قاعدة البيانات: {}"
+
+#~ msgid " Rytec channels in DB: {}"
+#~ msgstr "قنوات Rytec في قاعدة البيانات: {}"
+
+#~ msgid " Clear Log File"
+#~ msgstr "مسح ملف السجل"
+
+#~ msgid " Delete this mapping"
+#~ msgstr "حذف هذا التعيين"
+
+#~ msgid " Skipped channels: {}"
+#~ msgstr "القنوات التي تم تخطيها: {}"
+
+#~ msgid " Rytec EPG matches: {}"
+#~ msgstr "تطابقات Rytec EPG: {}"
+
+#~ msgid " Clean Manual Database"
+#~ msgstr "تنظيف قاعدة البيانات اليدوية"
+
+#~ msgid " Clear EPG Cache"
+#~ msgstr "مسح ذاكرة التخزين المؤقت لـ EPG"

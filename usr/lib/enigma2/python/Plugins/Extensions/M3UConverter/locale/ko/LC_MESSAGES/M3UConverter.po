@@ -1,23 +1,24 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: M 3UConverter\n"
 "PO-Revision-Date: 2026-08-23 09:12+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Last-Translator: <EMAIL@ADDRESS>\n"
 "Language-Team: Korean <translation-team-ko@googlegroups.com>\n"
 "Language: ko\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-msgid "(Based on selected database mode: {})"
-msgstr "(선택한 데이터베이스 모드 기준: {})"
+msgid "   (Based on selected database mode: {})"
+msgstr ""
 
-msgid "(Reused previous manual corrections)"
-msgstr "(이전 수동 수정 재사용)"
+msgid "   (Reused previous manual corrections)"
+msgstr ""
 
-msgid "- {} duplicate groups"
-msgstr "- {}개의 중복 그룹"
+msgid " - {} duplicate groups"
+msgstr ""
 
 msgid "-- Auto-open Editor"
 msgstr "-- 자동 열기 편집기"
@@ -191,7 +192,7 @@ msgid "Converting: {name} ({percent}%)"
 msgstr "변환 중: {name} ({percent}%)"
 
 msgid "Converting: {title} ({percent}%)"
-msgstr "변환 중: {name} ({percent}%)"
+msgstr "변환 중: {title} ({percent}%)"
 
 msgid "Converting: {} ({}%)"
 msgstr "변환 중: {}({}%)"
@@ -217,6 +218,14 @@ msgstr "DVB + Rytec + DTT(전체)"
 msgid "Database Directory"
 msgstr "데이터베이스 디렉토리"
 
+msgid ""
+"Database import successful!\n"
+"\n"
+"{} mappings {}.\n"
+"Total mappings now: {}\n"
+"Mode: {}"
+msgstr ""
+
 msgid "Debug Mode"
 msgstr "디버그 모드"
 
@@ -228,6 +237,28 @@ msgstr "M3U 파일을 열고 저장하기 위한 기본 폴더"
 
 msgid "Delete"
 msgstr "삭제"
+
+msgid ""
+"Delete manual correction for:\n"
+"{}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+
+msgid ""
+"Delete manual mapping?\n"
+"\n"
+"Channel: {}\n"
+"Type: {}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+
+msgid ""
+"Delete {} selected items?\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
 
 msgid "Deleted {} items"
 msgstr "{}개 항목을 삭제했습니다."
@@ -286,11 +317,11 @@ msgstr "Enigma2 꽃다발을 Enigma2 꽃다발로 변환"
 msgid "Enigma2 Bouquet to M3U Conversion"
 msgstr "Enigma2 꽃다발을 M3U로 변환"
 
-msgid "Enigma2 Bouquets to  Enigma2 Bouquets"
-msgstr "Enigma2 꽃다발에서 Enigma2 꽃다발로"
+msgid "Enigma2 Bouquets to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "Enigma2 Bouquets to  M3U"
-msgstr "M3U에 대한 Enigma2 꽃다발"
+msgid "Enigma2 Bouquets to ➔ M3U"
+msgstr ""
 
 msgid "Error clearing EPG cache"
 msgstr "EPG 캐시를 지우는 중에 오류가 발생했습니다."
@@ -322,8 +353,24 @@ msgstr "서비스 다시 로드를 시작하는 중 오류가 발생했습니다
 msgid "Error loading database"
 msgstr "데이터베이스를 로드하는 중 오류가 발생했습니다."
 
+msgid ""
+"Error opening file browser:\n"
+"%s"
+msgstr ""
+
 msgid "Error opening plugin information: %s"
 msgstr "플러그인 정보를 여는 중 오류 발생: %s"
+
+msgid ""
+"Error parsing JSON file. Please check the format.\n"
+"\n"
+"Error: %s"
+msgstr ""
+
+msgid ""
+"Error parsing TV bouquet file:\n"
+"%s"
+msgstr ""
 
 msgid "Error processing conversion result"
 msgstr "변환 결과 처리 중 오류가 발생했습니다."
@@ -382,6 +429,11 @@ msgstr "HDD 드라이브"
 msgid "Ignore DVB-T services on conversion"
 msgstr "변환 시 DVB-T 서비스 무시"
 
+msgid ""
+"Import file not found:\n"
+"{}"
+msgstr ""
+
 msgid "Import {} mappings from {}"
 msgstr "{}에서 {} 매핑 가져오기"
 
@@ -406,11 +458,11 @@ msgstr "JSON을 Enigma2 꽃다발로 변환"
 msgid "JSON to M3U Conversion"
 msgstr "JSON을 M3U로 변환"
 
-msgid "JSON to  Enigma2 Bouquets"
-msgstr "JSON에서 Enigma2 부케로"
+msgid "JSON to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "JSON to  M3U"
-msgstr "JSON에서 M3U로"
+msgid "JSON to ➔ M3U"
+msgstr ""
 
 msgid "Language for EPG sources"
 msgstr "EPG 소스용 언어"
@@ -436,11 +488,11 @@ msgstr "M3U에서 Enigma2 꽃다발로 변환"
 msgid "M3U to JSON Conversion"
 msgstr "M3U에서 JSON으로 변환"
 
-msgid "M3U to  Enigma2 Bouquets"
-msgstr "M3U에서 Enigma2 부케로"
+msgid "M3U to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "M3U to  JSON"
-msgstr "M3U에서 JSON으로"
+msgid "M3U to ➔ JSON"
+msgstr ""
 
 msgid "Manual Corrections ({} total)"
 msgstr "수동 수정(총 {}개)"
@@ -453,6 +505,15 @@ msgstr "수동 EPG 매치 편집기"
 
 msgid "Manual database cleared"
 msgstr "수동 데이터베이스가 삭제되었습니다."
+
+msgid ""
+"Manual database exported successfully!\n"
+"\n"
+"File: {}\n"
+"Location: {}\n"
+"Corrections: {}\n"
+"Size: {} bytes"
+msgstr ""
 
 msgid "Manual database not available"
 msgstr "수동 데이터베이스를 사용할 수 없습니다."
@@ -522,6 +583,16 @@ msgstr "사용 가능한 전환 데이터가 없습니다. 먼저 변환을 실�
 
 msgid "No conversion statistics available."
 msgstr "사용 가능한 전환 통계가 없습니다."
+
+msgid ""
+"No conversion statistics available.\n"
+"Run a conversion first to see statistics."
+msgstr ""
+
+msgid ""
+"No database files found in:\n"
+"{}"
+msgstr ""
 
 msgid "No duplicates available for selection"
 msgstr "선택할 수 있는 중복 항목이 없습니다."
@@ -631,6 +702,11 @@ msgstr "꽃다발 제거"
 msgid "Remove M3U Bouquets"
 msgstr "M3U 부케 제거"
 
+msgid ""
+"Removed {count} bouquet(s):\n"
+"{files}"
+msgstr ""
+
 msgid "Reset"
 msgstr "다시 놓기"
 
@@ -682,6 +758,11 @@ msgstr "선택 모드 꺼짐"
 msgid "Selection mode: Select items with OK"
 msgstr "선택 모드: OK로 항목 선택"
 
+msgid ""
+"Service reload command sent successfully.\n"
+"Bouquets should appear shortly."
+msgstr ""
+
 msgid "Service reload initiated"
 msgstr "서비스 다시 로드가 시작되었습니다."
 
@@ -705,6 +786,15 @@ msgstr "일시적인"
 
 msgid "Temporary Files"
 msgstr "임시 파일"
+
+msgid ""
+"This will delete ALL manual corrections.\n"
+"\n"
+"Total corrections: {}\n"
+"This action cannot be undone.\n"
+"\n"
+"Are you sure?"
+msgstr ""
 
 msgid "Tools"
 msgstr "도구"
@@ -742,8 +832,20 @@ msgstr "XSPF 변환 오류: %s"
 msgid "XSPF to M3U Playlist Conversion"
 msgstr "XSPF에서 M3U 재생 목록으로 변환"
 
-msgid "XSPF to  M3U Playlist"
-msgstr "XSPF - M3U 재생 목록"
+msgid "XSPF to ➔ M3U Playlist"
+msgstr ""
+
+msgid ""
+"You have unsaved changes in the database.\n"
+"\n"
+"Do you want to save before closing?"
+msgstr ""
+
+msgid ""
+"You have unsaved manual changes.\n"
+"\n"
+"Do you want to save before closing?"
+msgstr ""
 
 msgid "merged"
 msgstr "병합된"
@@ -754,215 +856,468 @@ msgstr "교체됨"
 msgid "tv_to_m3u Conversion error: %s"
 msgstr "tv_to_m3u 변환 오류: %s"
 
-msgid " Current total: {}"
-msgstr "현재 합계: {}"
+msgid "• Current total: {}"
+msgstr ""
 
-msgid " DVB: {} channels"
-msgstr "DVB: {} 채널"
+msgid "• DVB: {} channels"
+msgstr ""
 
-msgid " Duplicate mappings: {}"
-msgstr "중복 매핑: {}"
+msgid "• Duplicate mappings: {}"
+msgstr ""
 
-msgid " Hit: {} ({:.1f}%)"
-msgstr "조회수: {}({:.1f}%)"
+msgid "• Hit: {} ({:.1f}%)"
+msgstr ""
 
-msgid " Miss: {}"
-msgstr "놓치다: {}"
+msgid "• Miss: {}"
+msgstr ""
 
-msgid " Mode: {}"
-msgstr "모드: {}"
+msgid "• Mode: {}"
+msgstr ""
 
-msgid " New mappings: {}"
-msgstr "새 매핑: {}"
+msgid "• New mappings: {}"
+msgstr ""
 
-msgid " Rytec: {} channels"
-msgstr "Rytec: {} 채널"
+msgid "• Rytec: {} channels"
+msgstr ""
 
-msgid " Size: {} entries"
-msgstr "크기: {}개 항목"
+msgid "• Size: {} entries"
+msgstr ""
 
-msgid " Total in import file: {}"
-msgstr "가져오기 파일의 총계: {}"
+msgid "• Total in import file: {}"
+msgstr ""
 
-msgid "  Manual DB: {} ({:.1f}%)"
-msgstr "수동 DB: {}({:.1f}%)"
+msgid "• 💾 Manual DB: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  DVB-S: {} ({:.1f}%)"
-msgstr "DVB-S: {}({:.1f}%)"
+msgid "• 📡 DVB-S: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  DVB-T: {} ({:.1f}%)"
-msgstr "DVB-T: {}({:.1f}%)"
+msgid "• 📺 DVB-T: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  IPTV Fallback: {} ({:.1f}%)"
-msgstr "IPTV 대체: {}({:.1f}%)"
+msgid "• 🔌 IPTV Fallback: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  Rytec: {} ({:.1f}%)"
-msgstr "Rytec: {} ({:.1f}%)"
+msgid "• 🛰️ Rytec: {} ({:.1f}%)"
+msgstr ""
 
-msgid " Conversion type: {}"
-msgstr "변환 유형: {}"
+msgid "⏱️ Conversion type: {}"
+msgstr ""
 
-msgid " Status: Completed successfully"
-msgstr "상태: 성공적으로 완료됨"
+msgid ""
+"✅ CONVERSION COMPLETED SUCCESSFULLY\n"
+"\n"
+"📁 Bouquet: {}\n"
+"🕒 Completed at: {}\n"
+"📍 Location: /etc/enigma2/userbouquet.*.tv\n"
+"\n"
+"Press OK to continue"
+msgstr ""
 
-msgid " Valid channels processed: {}"
-msgstr "처리된 유효한 채널: {}"
+msgid "✅ Status: Completed successfully"
+msgstr ""
 
-msgid " Edit this mapping"
-msgstr "이 매핑 편집"
+msgid "✅ Valid channels processed: {}"
+msgstr ""
 
-msgid " Manual edits applied: {}"
-msgstr "수동 편집 적용됨: {}"
+msgid "✏️ Edit this mapping"
+msgstr ""
 
-msgid " Open Database Editor"
-msgstr "데이터베이스 편집기 열기"
+msgid "✏️ Manual edits applied: {}"
+msgstr ""
 
-msgid " Error generating statistics"
-msgstr "통계 생성 오류"
+msgid "✏️ Open Database Editor"
+msgstr ""
 
-msgid " Merge (keep both)"
-msgstr "병합(둘 다 유지)"
+msgid "❌ Error generating statistics"
+msgstr ""
 
-msgid " New mappings ({}):"
-msgstr "새 매핑({}):"
+msgid "➕ Merge (keep both)"
+msgstr ""
 
-msgid " CONVERSION COMPLETE"
-msgstr "변환 완료"
+msgid "🆕 New mappings ({}):"
+msgstr ""
 
-msgid " Effective EPG matches: {}"
-msgstr "효과적인 EPG 일치: {}"
+msgid "🎯 CONVERSION COMPLETE"
+msgstr ""
 
-msgid " TOTAL CHANNELS: {}"
-msgstr "총 채널: {}"
+msgid "🎯 Effective EPG matches: {}"
+msgstr ""
 
-msgid " View Manual Database"
-msgstr "매뉴얼 데이터베이스 보기"
+msgid "🎯 TOTAL CHANNELS: {}"
+msgstr ""
 
-msgid " CACHE PERFORMANCE:"
-msgstr "캐시 성능:"
+msgid "👁️ View Manual Database"
+msgstr ""
 
-msgid " Cache efficiency: {}"
-msgstr "캐시 효율성: {}"
+msgid "💾 CACHE PERFORMANCE:"
+msgstr ""
 
-msgid " Create Backup"
-msgstr "백업 생성"
+msgid "💾 Cache efficiency: {}"
+msgstr ""
 
-msgid " Manual DB matches: {}"
-msgstr "수동 DB 일치: {}"
+msgid "💾 Create Backup"
+msgstr ""
 
-msgid " Output file: {}"
-msgstr "출력 파일: {}"
+msgid "💾 Manual DB matches: {}"
+msgstr ""
 
-msgid " File size: {}"
-msgstr "파일 크기: {}"
+msgid "💾 Output file: {}"
+msgstr ""
 
-msgid " EFFECTIVE EPG coverage: {}"
-msgstr "효과적인 EPG 적용 범위: {}"
+msgid "📁 File size: {}"
+msgstr ""
 
-msgid " EPG COVERAGE: {:.1f}%"
-msgstr "EPG 적용 범위: {:.1f}%"
+msgid "📈 EFFECTIVE EPG coverage: {}"
+msgstr ""
 
-msgid " Statistics:"
-msgstr "통계:"
+msgid "📈 EPG COVERAGE: {:.1f}%"
+msgstr ""
 
-msgid " EPG Cache Statistics"
-msgstr "EPG 캐시 통계"
+msgid "📈 Statistics:"
+msgstr ""
 
-msgid " EPG STATISTICS - {}"
-msgstr "EPG 통계 - {}"
+msgid "📊 EPG Cache Statistics"
+msgstr ""
 
-msgid " IMPORT PREVIEW"
-msgstr "미리보기 가져오기"
+msgid "📊 EPG STATISTICS - {}"
+msgstr ""
 
-msgid " Preview Changes"
-msgstr "변경사항 미리보기"
+msgid "📊 IMPORT PREVIEW"
+msgstr ""
 
-msgid " Total channels in file: {}"
-msgstr "파일의 총 채널: {}"
+msgid "📊 Preview Changes"
+msgstr ""
 
-msgid " Plugin Info"
-msgstr "플러그인 정보"
+msgid "📊 Total channels in file: {}"
+msgstr ""
 
-msgid " Manual Match Editing"
-msgstr "수동 매치 편집"
+msgid "📋 Plugin Info"
+msgstr ""
 
-msgid " DVB channels in DB: {}"
-msgstr "DB의 DVB 채널: {}"
+msgid "📝 Manual Match Editing"
+msgstr ""
 
-msgid " DVB-T EPG matches: {}"
-msgstr "DVB-T EPG 일치: {}"
+msgid "📡 DVB channels in DB: {}"
+msgstr ""
 
-msgid " Export Manual Database"
-msgstr "수동 데이터베이스 내보내기"
+msgid "📡 DVB-T EPG matches: {}"
+msgstr ""
 
-msgid " Import Manual Database"
-msgstr "수동 데이터베이스 가져오기"
+msgid "📤 Export Manual Database"
+msgstr ""
 
-msgid " DVB EPG matches: {}"
-msgstr "DVB EPG 일치: {}"
+msgid "📥 Import Manual Database"
+msgstr ""
 
-msgid " Duplicates ({}):"
-msgstr "중복({}):"
+msgid "📺 DVB EPG matches: {}"
+msgstr ""
 
-msgid " Reload EPG Database"
-msgstr "EPG 데이터베이스 다시 로드"
+msgid "🔄 Duplicates ({}):"
+msgstr ""
 
-msgid " Reload Services"
-msgstr "서비스 다시 로드"
+msgid "🔄 Reload EPG Database"
+msgstr ""
 
-msgid " Replace All ({} mappings)"
-msgstr "모두 바꾸기({} 매핑)"
+msgid "🔄 Reload Services"
+msgstr ""
 
-msgid " Fallback (no EPG): {}"
-msgstr "대체(EPG 없음): {}"
+msgid "🔄 Replace All ({} mappings)"
+msgstr ""
 
-msgid " Cache size: {} entries"
-msgstr "캐시 크기: {}개 항목"
+msgid "🔌 Fallback (no EPG): {}"
+msgstr ""
 
-msgid " Back"
-msgstr "뒤쪽에"
+msgid "🔍 Cache size: {} entries"
+msgstr ""
 
-msgid " Back to Tools"
-msgstr "도구로 돌아가기"
+msgid "🔙 Back"
+msgstr ""
 
-msgid " Back to locations"
-msgstr "위치로 돌아가기"
+msgid "🔙 Back to Tools"
+msgstr ""
 
-msgid " MATCH BREAKDOWN:"
-msgstr "경기 분석:"
+msgid "🔙 Back to locations"
+msgstr ""
 
-msgid " Completed at: {}"
-msgstr "완료 시간: {}"
+msgid "🔧 MATCH BREAKDOWN:"
+msgstr ""
 
-msgid " Edited at: {}"
-msgstr "편집된 위치: {}"
+msgid "🕒 Completed at: {}"
+msgstr ""
 
-msgid " === Manual Database Management ==="
-msgstr "=== 수동 데이터베이스 관리 ==="
+msgid "🕒 Edited at: {}"
+msgstr ""
 
-msgid " DATABASE INFO:"
-msgstr "데이터베이스 정보:"
+msgid "🗃️ === Manual Database Management ==="
+msgstr ""
 
-msgid " Database mode: {}"
-msgstr "데이터베이스 모드: {}"
+msgid "🗄️ DATABASE INFO:"
+msgstr ""
 
-msgid " Rytec channels in DB: {}"
-msgstr "DB의 Rytec 채널: {}"
+msgid "🗄️ Database mode: {}"
+msgstr ""
 
-msgid " Clear Log File"
-msgstr "로그 파일 지우기"
+msgid "🗄️ Rytec channels in DB: {}"
+msgstr ""
 
-msgid " Delete this mapping"
-msgstr "이 매핑 삭제"
+msgid "🗑️ Clear Log File"
+msgstr ""
 
-msgid " Skipped channels: {}"
-msgstr "건너뛴 채널: {}"
+msgid "🗑️ Delete this mapping"
+msgstr ""
 
-msgid " Rytec EPG matches: {}"
-msgstr "Rytec EPG 일치: {}"
+msgid "🚫 Skipped channels: {}"
+msgstr ""
 
-msgid " Clean Manual Database"
-msgstr "수동 데이터베이스 정리"
+msgid "🛰️ Rytec EPG matches: {}"
+msgstr ""
 
-msgid " Clear EPG Cache"
-msgstr "EPG 캐시 지우기"
+msgid "🧹 Clean Manual Database"
+msgstr ""
+
+msgid "🧹 Clear EPG Cache"
+msgstr ""
+
+#~ msgid "(Based on selected database mode: {})"
+#~ msgstr "(선택한 데이터베이스 모드 기준: {})"
+
+#~ msgid "(Reused previous manual corrections)"
+#~ msgstr "(이전 수동 수정 재사용)"
+
+#~ msgid "- {} duplicate groups"
+#~ msgstr "- {}개의 중복 그룹"
+
+#~ msgid "Enigma2 Bouquets to  Enigma2 Bouquets"
+#~ msgstr "Enigma2 꽃다발에서 Enigma2 꽃다발로"
+
+#~ msgid "Enigma2 Bouquets to  M3U"
+#~ msgstr "M3U에 대한 Enigma2 꽃다발"
+
+#~ msgid "JSON to  Enigma2 Bouquets"
+#~ msgstr "JSON에서 Enigma2 부케로"
+
+#~ msgid "JSON to  M3U"
+#~ msgstr "JSON에서 M3U로"
+
+#~ msgid "M3U to  Enigma2 Bouquets"
+#~ msgstr "M3U에서 Enigma2 부케로"
+
+#~ msgid "M3U to  JSON"
+#~ msgstr "M3U에서 JSON으로"
+
+#~ msgid "XSPF to  M3U Playlist"
+#~ msgstr "XSPF - M3U 재생 목록"
+
+#~ msgid " Current total: {}"
+#~ msgstr "현재 합계: {}"
+
+#~ msgid " DVB: {} channels"
+#~ msgstr "DVB: {} 채널"
+
+#~ msgid " Duplicate mappings: {}"
+#~ msgstr "중복 매핑: {}"
+
+#~ msgid " Hit: {} ({:.1f}%)"
+#~ msgstr "조회수: {}({:.1f}%)"
+
+#~ msgid " Miss: {}"
+#~ msgstr "놓치다: {}"
+
+#~ msgid " Mode: {}"
+#~ msgstr "모드: {}"
+
+#~ msgid " New mappings: {}"
+#~ msgstr "새 매핑: {}"
+
+#~ msgid " Rytec: {} channels"
+#~ msgstr "Rytec: {} 채널"
+
+#~ msgid " Size: {} entries"
+#~ msgstr "크기: {}개 항목"
+
+#~ msgid " Total in import file: {}"
+#~ msgstr "가져오기 파일의 총계: {}"
+
+#~ msgid "  Manual DB: {} ({:.1f}%)"
+#~ msgstr "수동 DB: {}({:.1f}%)"
+
+#~ msgid "  DVB-S: {} ({:.1f}%)"
+#~ msgstr "DVB-S: {}({:.1f}%)"
+
+#~ msgid "  DVB-T: {} ({:.1f}%)"
+#~ msgstr "DVB-T: {}({:.1f}%)"
+
+#~ msgid "  IPTV Fallback: {} ({:.1f}%)"
+#~ msgstr "IPTV 대체: {}({:.1f}%)"
+
+#~ msgid "  Rytec: {} ({:.1f}%)"
+#~ msgstr "Rytec: {} ({:.1f}%)"
+
+#~ msgid " Conversion type: {}"
+#~ msgstr "변환 유형: {}"
+
+#~ msgid " Status: Completed successfully"
+#~ msgstr "상태: 성공적으로 완료됨"
+
+#~ msgid " Valid channels processed: {}"
+#~ msgstr "처리된 유효한 채널: {}"
+
+#~ msgid " Edit this mapping"
+#~ msgstr "이 매핑 편집"
+
+#~ msgid " Manual edits applied: {}"
+#~ msgstr "수동 편집 적용됨: {}"
+
+#~ msgid " Open Database Editor"
+#~ msgstr "데이터베이스 편집기 열기"
+
+#~ msgid " Error generating statistics"
+#~ msgstr "통계 생성 오류"
+
+#~ msgid " Merge (keep both)"
+#~ msgstr "병합(둘 다 유지)"
+
+#~ msgid " New mappings ({}):"
+#~ msgstr "새 매핑({}):"
+
+#~ msgid " CONVERSION COMPLETE"
+#~ msgstr "변환 완료"
+
+#~ msgid " Effective EPG matches: {}"
+#~ msgstr "효과적인 EPG 일치: {}"
+
+#~ msgid " TOTAL CHANNELS: {}"
+#~ msgstr "총 채널: {}"
+
+#~ msgid " View Manual Database"
+#~ msgstr "매뉴얼 데이터베이스 보기"
+
+#~ msgid " CACHE PERFORMANCE:"
+#~ msgstr "캐시 성능:"
+
+#~ msgid " Cache efficiency: {}"
+#~ msgstr "캐시 효율성: {}"
+
+#~ msgid " Create Backup"
+#~ msgstr "백업 생성"
+
+#~ msgid " Manual DB matches: {}"
+#~ msgstr "수동 DB 일치: {}"
+
+#~ msgid " Output file: {}"
+#~ msgstr "출력 파일: {}"
+
+#~ msgid " File size: {}"
+#~ msgstr "파일 크기: {}"
+
+#~ msgid " EFFECTIVE EPG coverage: {}"
+#~ msgstr "효과적인 EPG 적용 범위: {}"
+
+#~ msgid " EPG COVERAGE: {:.1f}%"
+#~ msgstr "EPG 적용 범위: {:.1f}%"
+
+#~ msgid " Statistics:"
+#~ msgstr "통계:"
+
+#~ msgid " EPG Cache Statistics"
+#~ msgstr "EPG 캐시 통계"
+
+#~ msgid " EPG STATISTICS - {}"
+#~ msgstr "EPG 통계 - {}"
+
+#~ msgid " IMPORT PREVIEW"
+#~ msgstr "미리보기 가져오기"
+
+#~ msgid " Preview Changes"
+#~ msgstr "변경사항 미리보기"
+
+#~ msgid " Total channels in file: {}"
+#~ msgstr "파일의 총 채널: {}"
+
+#~ msgid " Plugin Info"
+#~ msgstr "플러그인 정보"
+
+#~ msgid " Manual Match Editing"
+#~ msgstr "수동 매치 편집"
+
+#~ msgid " DVB channels in DB: {}"
+#~ msgstr "DB의 DVB 채널: {}"
+
+#~ msgid " DVB-T EPG matches: {}"
+#~ msgstr "DVB-T EPG 일치: {}"
+
+#~ msgid " Export Manual Database"
+#~ msgstr "수동 데이터베이스 내보내기"
+
+#~ msgid " Import Manual Database"
+#~ msgstr "수동 데이터베이스 가져오기"
+
+#~ msgid " DVB EPG matches: {}"
+#~ msgstr "DVB EPG 일치: {}"
+
+#~ msgid " Duplicates ({}):"
+#~ msgstr "중복({}):"
+
+#~ msgid " Reload EPG Database"
+#~ msgstr "EPG 데이터베이스 다시 로드"
+
+#~ msgid " Reload Services"
+#~ msgstr "서비스 다시 로드"
+
+#~ msgid " Replace All ({} mappings)"
+#~ msgstr "모두 바꾸기({} 매핑)"
+
+#~ msgid " Fallback (no EPG): {}"
+#~ msgstr "대체(EPG 없음): {}"
+
+#~ msgid " Cache size: {} entries"
+#~ msgstr "캐시 크기: {}개 항목"
+
+#~ msgid " Back"
+#~ msgstr "뒤쪽에"
+
+#~ msgid " Back to Tools"
+#~ msgstr "도구로 돌아가기"
+
+#~ msgid " Back to locations"
+#~ msgstr "위치로 돌아가기"
+
+#~ msgid " MATCH BREAKDOWN:"
+#~ msgstr "경기 분석:"
+
+#~ msgid " Completed at: {}"
+#~ msgstr "완료 시간: {}"
+
+#~ msgid " Edited at: {}"
+#~ msgstr "편집된 위치: {}"
+
+#~ msgid " === Manual Database Management ==="
+#~ msgstr "=== 수동 데이터베이스 관리 ==="
+
+#~ msgid " DATABASE INFO:"
+#~ msgstr "데이터베이스 정보:"
+
+#~ msgid " Database mode: {}"
+#~ msgstr "데이터베이스 모드: {}"
+
+#~ msgid " Rytec channels in DB: {}"
+#~ msgstr "DB의 Rytec 채널: {}"
+
+#~ msgid " Clear Log File"
+#~ msgstr "로그 파일 지우기"
+
+#~ msgid " Delete this mapping"
+#~ msgstr "이 매핑 삭제"
+
+#~ msgid " Skipped channels: {}"
+#~ msgstr "건너뛴 채널: {}"
+
+#~ msgid " Rytec EPG matches: {}"
+#~ msgstr "Rytec EPG 일치: {}"
+
+#~ msgid " Clean Manual Database"
+#~ msgstr "수동 데이터베이스 정리"
+
+#~ msgid " Clear EPG Cache"
+#~ msgstr "EPG 캐시 지우기"

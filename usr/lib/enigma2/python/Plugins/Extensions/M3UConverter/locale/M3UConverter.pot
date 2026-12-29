@@ -1,12 +1,20 @@
-#, fuzzy
+# M3UConverter translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the package.
+msgid ""
+msgstr ""
+"Project-Id-Version: M3UConverter\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 
-msgid "(Based on selected database mode: {})"
+msgid "   (Based on selected database mode: {})"
 msgstr ""
 
-msgid "(Reused previous manual corrections)"
+msgid "   (Reused previous manual corrections)"
 msgstr ""
 
-msgid "- {} duplicate groups"
+msgid " - {} duplicate groups"
 msgstr ""
 
 msgid "-- Auto-open Editor"
@@ -207,6 +215,9 @@ msgstr ""
 msgid "Database Directory"
 msgstr ""
 
+msgid "Database import successful!\n\n{} mappings {}.\nTotal mappings now: {}\nMode: {}"
+msgstr ""
+
 msgid "Debug Mode"
 msgstr ""
 
@@ -217,6 +228,15 @@ msgid "Default folder for opening and saving M3U files"
 msgstr ""
 
 msgid "Delete"
+msgstr ""
+
+msgid "Delete manual correction for:\n{}\n\nThis action cannot be undone."
+msgstr ""
+
+msgid "Delete manual mapping?\n\nChannel: {}\nType: {}\n\nThis action cannot be undone."
+msgstr ""
+
+msgid "Delete {} selected items?\n\nThis action cannot be undone."
 msgstr ""
 
 msgid "Deleted {} items"
@@ -312,7 +332,16 @@ msgstr ""
 msgid "Error loading database"
 msgstr ""
 
+msgid "Error opening file browser:\n%s"
+msgstr ""
+
 msgid "Error opening plugin information: %s"
+msgstr ""
+
+msgid "Error parsing JSON file. Please check the format.\n\nError: %s"
+msgstr ""
+
+msgid "Error parsing TV bouquet file:\n%s"
 msgstr ""
 
 msgid "Error processing conversion result"
@@ -370,6 +399,9 @@ msgid "HDD Drive"
 msgstr ""
 
 msgid "Ignore DVB-T services on conversion"
+msgstr ""
+
+msgid "Import file not found:\n{}"
 msgstr ""
 
 msgid "Import {} mappings from {}"
@@ -444,6 +476,9 @@ msgstr ""
 msgid "Manual database cleared"
 msgstr ""
 
+msgid "Manual database exported successfully!\n\nFile: {}\nLocation: {}\nCorrections: {}\nSize: {} bytes"
+msgstr ""
+
 msgid "Manual database not available"
 msgstr ""
 
@@ -511,6 +546,12 @@ msgid "No conversion data available. Please run a conversion first."
 msgstr ""
 
 msgid "No conversion statistics available."
+msgstr ""
+
+msgid "No conversion statistics available.\nRun a conversion first to see statistics."
+msgstr ""
+
+msgid "No database files found in:\n{}"
 msgstr ""
 
 msgid "No duplicates available for selection"
@@ -621,6 +662,9 @@ msgstr ""
 msgid "Remove M3U Bouquets"
 msgstr ""
 
+msgid "Removed {count} bouquet(s):\n{files}"
+msgstr ""
+
 msgid "Reset"
 msgstr ""
 
@@ -672,6 +716,9 @@ msgstr ""
 msgid "Selection mode: Select items with OK"
 msgstr ""
 
+msgid "Service reload command sent successfully.\nBouquets should appear shortly."
+msgstr ""
+
 msgid "Service reload initiated"
 msgstr ""
 
@@ -694,6 +741,9 @@ msgid "Temporary"
 msgstr ""
 
 msgid "Temporary Files"
+msgstr ""
+
+msgid "This will delete ALL manual corrections.\n\nTotal corrections: {}\nThis action cannot be undone.\n\nAre you sure?"
 msgstr ""
 
 msgid "Tools"
@@ -733,6 +783,12 @@ msgid "XSPF to M3U Playlist Conversion"
 msgstr ""
 
 msgid "XSPF to ➔ M3U Playlist"
+msgstr ""
+
+msgid "You have unsaved changes in the database.\n\nDo you want to save before closing?"
+msgstr ""
+
+msgid "You have unsaved manual changes.\n\nDo you want to save before closing?"
 msgstr ""
 
 msgid "merged"
@@ -790,6 +846,9 @@ msgid "• 🛰️ Rytec: {} ({:.1f}%)"
 msgstr ""
 
 msgid "⏱️ Conversion type: {}"
+msgstr ""
+
+msgid "✅ CONVERSION COMPLETED SUCCESSFULLY\n\n📁 Bouquet: {}\n🕒 Completed at: {}\n📍 Location: /etc/enigma2/userbouquet.*.tv\n\nPress OK to continue"
 msgstr ""
 
 msgid "✅ Status: Completed successfully"
@@ -956,3 +1015,4 @@ msgstr ""
 
 msgid "🧹 Clear EPG Cache"
 msgstr ""
+

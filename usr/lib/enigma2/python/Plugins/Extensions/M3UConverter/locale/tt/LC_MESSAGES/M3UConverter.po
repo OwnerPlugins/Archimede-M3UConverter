@@ -1,21 +1,22 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: M 3UConverter\n"
 "PO-Revision-Date: 2026-08-23 10:31+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Last-Translator: <EMAIL@ADDRESS>\n"
 "Language-Team: Tatar\n"
 "Language: tt\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "(Based on selected database mode: {})"
+msgid "   (Based on selected database mode: {})"
 msgstr ""
 
-msgid "(Reused previous manual corrections)"
+msgid "   (Reused previous manual corrections)"
 msgstr ""
 
-msgid "- {} duplicate groups"
+msgid " - {} duplicate groups"
 msgstr ""
 
 msgid "-- Auto-open Editor"
@@ -216,6 +217,14 @@ msgstr ""
 msgid "Database Directory"
 msgstr ""
 
+msgid ""
+"Database import successful!\n"
+"\n"
+"{} mappings {}.\n"
+"Total mappings now: {}\n"
+"Mode: {}"
+msgstr ""
+
 msgid "Debug Mode"
 msgstr ""
 
@@ -226,6 +235,28 @@ msgid "Default folder for opening and saving M3U files"
 msgstr ""
 
 msgid "Delete"
+msgstr ""
+
+msgid ""
+"Delete manual correction for:\n"
+"{}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+
+msgid ""
+"Delete manual mapping?\n"
+"\n"
+"Channel: {}\n"
+"Type: {}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+
+msgid ""
+"Delete {} selected items?\n"
+"\n"
+"This action cannot be undone."
 msgstr ""
 
 msgid "Deleted {} items"
@@ -285,10 +316,10 @@ msgstr ""
 msgid "Enigma2 Bouquet to M3U Conversion"
 msgstr ""
 
-msgid "Enigma2 Bouquets to  Enigma2 Bouquets"
+msgid "Enigma2 Bouquets to ➔ Enigma2 Bouquets"
 msgstr ""
 
-msgid "Enigma2 Bouquets to  M3U"
+msgid "Enigma2 Bouquets to ➔ M3U"
 msgstr ""
 
 msgid "Error clearing EPG cache"
@@ -321,7 +352,23 @@ msgstr ""
 msgid "Error loading database"
 msgstr ""
 
+msgid ""
+"Error opening file browser:\n"
+"%s"
+msgstr ""
+
 msgid "Error opening plugin information: %s"
+msgstr ""
+
+msgid ""
+"Error parsing JSON file. Please check the format.\n"
+"\n"
+"Error: %s"
+msgstr ""
+
+msgid ""
+"Error parsing TV bouquet file:\n"
+"%s"
 msgstr ""
 
 msgid "Error processing conversion result"
@@ -381,6 +428,11 @@ msgstr ""
 msgid "Ignore DVB-T services on conversion"
 msgstr ""
 
+msgid ""
+"Import file not found:\n"
+"{}"
+msgstr ""
+
 msgid "Import {} mappings from {}"
 msgstr ""
 
@@ -405,10 +457,10 @@ msgstr ""
 msgid "JSON to M3U Conversion"
 msgstr ""
 
-msgid "JSON to  Enigma2 Bouquets"
+msgid "JSON to ➔ Enigma2 Bouquets"
 msgstr ""
 
-msgid "JSON to  M3U"
+msgid "JSON to ➔ M3U"
 msgstr ""
 
 msgid "Language for EPG sources"
@@ -435,10 +487,10 @@ msgstr ""
 msgid "M3U to JSON Conversion"
 msgstr ""
 
-msgid "M3U to  Enigma2 Bouquets"
+msgid "M3U to ➔ Enigma2 Bouquets"
 msgstr ""
 
-msgid "M3U to  JSON"
+msgid "M3U to ➔ JSON"
 msgstr ""
 
 msgid "Manual Corrections ({} total)"
@@ -451,6 +503,15 @@ msgid "Manual EPG Match Editor"
 msgstr ""
 
 msgid "Manual database cleared"
+msgstr ""
+
+msgid ""
+"Manual database exported successfully!\n"
+"\n"
+"File: {}\n"
+"Location: {}\n"
+"Corrections: {}\n"
+"Size: {} bytes"
 msgstr ""
 
 msgid "Manual database not available"
@@ -520,6 +581,16 @@ msgid "No conversion data available. Please run a conversion first."
 msgstr ""
 
 msgid "No conversion statistics available."
+msgstr ""
+
+msgid ""
+"No conversion statistics available.\n"
+"Run a conversion first to see statistics."
+msgstr ""
+
+msgid ""
+"No database files found in:\n"
+"{}"
 msgstr ""
 
 msgid "No duplicates available for selection"
@@ -630,6 +701,11 @@ msgstr ""
 msgid "Remove M3U Bouquets"
 msgstr ""
 
+msgid ""
+"Removed {count} bouquet(s):\n"
+"{files}"
+msgstr ""
+
 msgid "Reset"
 msgstr ""
 
@@ -681,6 +757,11 @@ msgstr ""
 msgid "Selection mode: Select items with OK"
 msgstr ""
 
+msgid ""
+"Service reload command sent successfully.\n"
+"Bouquets should appear shortly."
+msgstr ""
+
 msgid "Service reload initiated"
 msgstr ""
 
@@ -703,6 +784,15 @@ msgid "Temporary"
 msgstr ""
 
 msgid "Temporary Files"
+msgstr ""
+
+msgid ""
+"This will delete ALL manual corrections.\n"
+"\n"
+"Total corrections: {}\n"
+"This action cannot be undone.\n"
+"\n"
+"Are you sure?"
 msgstr ""
 
 msgid "Tools"
@@ -741,7 +831,19 @@ msgstr ""
 msgid "XSPF to M3U Playlist Conversion"
 msgstr ""
 
-msgid "XSPF to  M3U Playlist"
+msgid "XSPF to ➔ M3U Playlist"
+msgstr ""
+
+msgid ""
+"You have unsaved changes in the database.\n"
+"\n"
+"Do you want to save before closing?"
+msgstr ""
+
+msgid ""
+"You have unsaved manual changes.\n"
+"\n"
+"Do you want to save before closing?"
 msgstr ""
 
 msgid "merged"
@@ -753,215 +855,225 @@ msgstr ""
 msgid "tv_to_m3u Conversion error: %s"
 msgstr ""
 
-msgid " Current total: {}"
+msgid "• Current total: {}"
 msgstr ""
 
-msgid " DVB: {} channels"
+msgid "• DVB: {} channels"
 msgstr ""
 
-msgid " Duplicate mappings: {}"
+msgid "• Duplicate mappings: {}"
 msgstr ""
 
-msgid " Hit: {} ({:.1f}%)"
+msgid "• Hit: {} ({:.1f}%)"
 msgstr ""
 
-msgid " Miss: {}"
+msgid "• Miss: {}"
 msgstr ""
 
-msgid " Mode: {}"
+msgid "• Mode: {}"
 msgstr ""
 
-msgid " New mappings: {}"
+msgid "• New mappings: {}"
 msgstr ""
 
-msgid " Rytec: {} channels"
+msgid "• Rytec: {} channels"
 msgstr ""
 
-msgid " Size: {} entries"
+msgid "• Size: {} entries"
 msgstr ""
 
-msgid " Total in import file: {}"
+msgid "• Total in import file: {}"
 msgstr ""
 
-msgid "  Manual DB: {} ({:.1f}%)"
+msgid "• 💾 Manual DB: {} ({:.1f}%)"
 msgstr ""
 
-msgid "  DVB-S: {} ({:.1f}%)"
+msgid "• 📡 DVB-S: {} ({:.1f}%)"
 msgstr ""
 
-msgid "  DVB-T: {} ({:.1f}%)"
+msgid "• 📺 DVB-T: {} ({:.1f}%)"
 msgstr ""
 
-msgid "  IPTV Fallback: {} ({:.1f}%)"
+msgid "• 🔌 IPTV Fallback: {} ({:.1f}%)"
 msgstr ""
 
-msgid "  Rytec: {} ({:.1f}%)"
+msgid "• 🛰️ Rytec: {} ({:.1f}%)"
 msgstr ""
 
-msgid " Conversion type: {}"
+msgid "⏱️ Conversion type: {}"
 msgstr ""
 
-msgid " Status: Completed successfully"
+msgid ""
+"✅ CONVERSION COMPLETED SUCCESSFULLY\n"
+"\n"
+"📁 Bouquet: {}\n"
+"🕒 Completed at: {}\n"
+"📍 Location: /etc/enigma2/userbouquet.*.tv\n"
+"\n"
+"Press OK to continue"
 msgstr ""
 
-msgid " Valid channels processed: {}"
+msgid "✅ Status: Completed successfully"
 msgstr ""
 
-msgid " Edit this mapping"
+msgid "✅ Valid channels processed: {}"
 msgstr ""
 
-msgid " Manual edits applied: {}"
+msgid "✏️ Edit this mapping"
 msgstr ""
 
-msgid " Open Database Editor"
+msgid "✏️ Manual edits applied: {}"
 msgstr ""
 
-msgid " Error generating statistics"
+msgid "✏️ Open Database Editor"
 msgstr ""
 
-msgid " Merge (keep both)"
+msgid "❌ Error generating statistics"
 msgstr ""
 
-msgid " New mappings ({}):"
+msgid "➕ Merge (keep both)"
 msgstr ""
 
-msgid " CONVERSION COMPLETE"
+msgid "🆕 New mappings ({}):"
 msgstr ""
 
-msgid " Effective EPG matches: {}"
+msgid "🎯 CONVERSION COMPLETE"
 msgstr ""
 
-msgid " TOTAL CHANNELS: {}"
+msgid "🎯 Effective EPG matches: {}"
 msgstr ""
 
-msgid " View Manual Database"
+msgid "🎯 TOTAL CHANNELS: {}"
 msgstr ""
 
-msgid " CACHE PERFORMANCE:"
+msgid "👁️ View Manual Database"
 msgstr ""
 
-msgid " Cache efficiency: {}"
+msgid "💾 CACHE PERFORMANCE:"
 msgstr ""
 
-msgid " Create Backup"
+msgid "💾 Cache efficiency: {}"
 msgstr ""
 
-msgid " Manual DB matches: {}"
+msgid "💾 Create Backup"
 msgstr ""
 
-msgid " Output file: {}"
+msgid "💾 Manual DB matches: {}"
 msgstr ""
 
-msgid " File size: {}"
+msgid "💾 Output file: {}"
 msgstr ""
 
-msgid " EFFECTIVE EPG coverage: {}"
+msgid "📁 File size: {}"
 msgstr ""
 
-msgid " EPG COVERAGE: {:.1f}%"
+msgid "📈 EFFECTIVE EPG coverage: {}"
 msgstr ""
 
-msgid " Statistics:"
+msgid "📈 EPG COVERAGE: {:.1f}%"
 msgstr ""
 
-msgid " EPG Cache Statistics"
+msgid "📈 Statistics:"
 msgstr ""
 
-msgid " EPG STATISTICS - {}"
+msgid "📊 EPG Cache Statistics"
 msgstr ""
 
-msgid " IMPORT PREVIEW"
+msgid "📊 EPG STATISTICS - {}"
 msgstr ""
 
-msgid " Preview Changes"
+msgid "📊 IMPORT PREVIEW"
 msgstr ""
 
-msgid " Total channels in file: {}"
+msgid "📊 Preview Changes"
 msgstr ""
 
-msgid " Plugin Info"
+msgid "📊 Total channels in file: {}"
 msgstr ""
 
-msgid " Manual Match Editing"
+msgid "📋 Plugin Info"
 msgstr ""
 
-msgid " DVB channels in DB: {}"
+msgid "📝 Manual Match Editing"
 msgstr ""
 
-msgid " DVB-T EPG matches: {}"
+msgid "📡 DVB channels in DB: {}"
 msgstr ""
 
-msgid " Export Manual Database"
+msgid "📡 DVB-T EPG matches: {}"
 msgstr ""
 
-msgid " Import Manual Database"
+msgid "📤 Export Manual Database"
 msgstr ""
 
-msgid " DVB EPG matches: {}"
+msgid "📥 Import Manual Database"
 msgstr ""
 
-msgid " Duplicates ({}):"
+msgid "📺 DVB EPG matches: {}"
 msgstr ""
 
-msgid " Reload EPG Database"
+msgid "🔄 Duplicates ({}):"
 msgstr ""
 
-msgid " Reload Services"
+msgid "🔄 Reload EPG Database"
 msgstr ""
 
-msgid " Replace All ({} mappings)"
+msgid "🔄 Reload Services"
 msgstr ""
 
-msgid " Fallback (no EPG): {}"
+msgid "🔄 Replace All ({} mappings)"
 msgstr ""
 
-msgid " Cache size: {} entries"
+msgid "🔌 Fallback (no EPG): {}"
 msgstr ""
 
-msgid " Back"
+msgid "🔍 Cache size: {} entries"
 msgstr ""
 
-msgid " Back to Tools"
+msgid "🔙 Back"
 msgstr ""
 
-msgid " Back to locations"
+msgid "🔙 Back to Tools"
 msgstr ""
 
-msgid " MATCH BREAKDOWN:"
+msgid "🔙 Back to locations"
 msgstr ""
 
-msgid " Completed at: {}"
+msgid "🔧 MATCH BREAKDOWN:"
 msgstr ""
 
-msgid " Edited at: {}"
+msgid "🕒 Completed at: {}"
 msgstr ""
 
-msgid " === Manual Database Management ==="
+msgid "🕒 Edited at: {}"
 msgstr ""
 
-msgid " DATABASE INFO:"
+msgid "🗃️ === Manual Database Management ==="
 msgstr ""
 
-msgid " Database mode: {}"
+msgid "🗄️ DATABASE INFO:"
 msgstr ""
 
-msgid " Rytec channels in DB: {}"
+msgid "🗄️ Database mode: {}"
 msgstr ""
 
-msgid " Clear Log File"
+msgid "🗄️ Rytec channels in DB: {}"
 msgstr ""
 
-msgid " Delete this mapping"
+msgid "🗑️ Clear Log File"
 msgstr ""
 
-msgid " Skipped channels: {}"
+msgid "🗑️ Delete this mapping"
 msgstr ""
 
-msgid " Rytec EPG matches: {}"
+msgid "🚫 Skipped channels: {}"
 msgstr ""
 
-msgid " Clean Manual Database"
+msgid "🛰️ Rytec EPG matches: {}"
 msgstr ""
 
-msgid " Clear EPG Cache"
+msgid "🧹 Clean Manual Database"
+msgstr ""
+
+msgid "🧹 Clear EPG Cache"
 msgstr ""

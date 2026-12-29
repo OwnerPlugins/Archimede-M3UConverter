@@ -1,22 +1,23 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: M 3UConverter\n"
 "PO-Revision-Date: 2026-08-23 07:24+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Last-Translator: <EMAIL@ADDRESS>\n"
 "Language-Team: Amharic\n"
 "Language: am\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "(Based on selected database mode: {})"
-msgstr "(በተመረጠው የውሂብ ጎታ ሁኔታ ላይ በመመስረት፡ {})"
+msgid "   (Based on selected database mode: {})"
+msgstr ""
 
-msgid "(Reused previous manual corrections)"
-msgstr "(የቀድሞው የእጅ እርማቶች እንደገና ጥቅም ላይ የዋሉ)"
+msgid "   (Reused previous manual corrections)"
+msgstr ""
 
-msgid "- {} duplicate groups"
-msgstr "- {} የተባዙ ቡድኖች"
+msgid " - {} duplicate groups"
+msgstr ""
 
 msgid "-- Auto-open Editor"
 msgstr "-- ራስ-ክፍት አርታዒ"
@@ -187,10 +188,10 @@ msgid "Converting: %d/%d (%d%%)"
 msgstr "በመለወጥ ላይ፡ %d/%d (%d%%)"
 
 msgid "Converting: {name} ({percent}%)"
-msgstr "በመቀየር ላይ፡ _CSH_0__ ({percent}%)"
+msgstr ""
 
 msgid "Converting: {title} ({percent}%)"
-msgstr "በመቀየር ላይ፡ _CSH_0__ ({percent}%)"
+msgstr ""
 
 msgid "Converting: {} ({}%)"
 msgstr "በመለወጥ ላይ፡ {} ({}%)"
@@ -216,6 +217,14 @@ msgstr "DVB + Rytec + DTT (ሙሉ)"
 msgid "Database Directory"
 msgstr "የውሂብ ጎታ ማውጫ"
 
+msgid ""
+"Database import successful!\n"
+"\n"
+"{} mappings {}.\n"
+"Total mappings now: {}\n"
+"Mode: {}"
+msgstr ""
+
 msgid "Debug Mode"
 msgstr "ማረም ሁነታ"
 
@@ -227,6 +236,28 @@ msgstr "M3U ፋይሎችን ለመክፈት እና ለማስቀመጥ ነባሪ 
 
 msgid "Delete"
 msgstr "ሰርዝ"
+
+msgid ""
+"Delete manual correction for:\n"
+"{}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+
+msgid ""
+"Delete manual mapping?\n"
+"\n"
+"Channel: {}\n"
+"Type: {}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+
+msgid ""
+"Delete {} selected items?\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
 
 msgid "Deleted {} items"
 msgstr "{} ንጥሎች ተሰርዘዋል"
@@ -285,11 +316,11 @@ msgstr "Enigma2 Bouquet ወደ Enigma2 Bouquet መቀየር"
 msgid "Enigma2 Bouquet to M3U Conversion"
 msgstr "Enigma2 Bouquet ወደ M3U ልወጣ"
 
-msgid "Enigma2 Bouquets to  Enigma2 Bouquets"
-msgstr "Enigma2 Bouquets ወደ Enigma2 Bouquets"
+msgid "Enigma2 Bouquets to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "Enigma2 Bouquets to  M3U"
-msgstr "Enigma2 Bouquets ወደ M3U"
+msgid "Enigma2 Bouquets to ➔ M3U"
+msgstr ""
 
 msgid "Error clearing EPG cache"
 msgstr "የ EPG መሸጎጫ ማጽዳት ላይ ስህተት"
@@ -321,8 +352,24 @@ msgstr "የአገልግሎት ዳግም መጫንን በማስጀመር ላይ �
 msgid "Error loading database"
 msgstr "የውሂብ ጎታ መጫን ላይ ስህተት"
 
+msgid ""
+"Error opening file browser:\n"
+"%s"
+msgstr ""
+
 msgid "Error opening plugin information: %s"
 msgstr "የተሰኪ መረጃን መክፈት ላይ ስህተት፡%s"
+
+msgid ""
+"Error parsing JSON file. Please check the format.\n"
+"\n"
+"Error: %s"
+msgstr ""
+
+msgid ""
+"Error parsing TV bouquet file:\n"
+"%s"
+msgstr ""
 
 msgid "Error processing conversion result"
 msgstr "የልወጣ ውጤትን በማስኬድ ላይ ስህተት"
@@ -381,8 +428,13 @@ msgstr ""
 msgid "Ignore DVB-T services on conversion"
 msgstr "ልወጣ ላይ የDVB-T አገልግሎቶችን ችላ በል"
 
+msgid ""
+"Import file not found:\n"
+"{}"
+msgstr ""
+
 msgid "Import {} mappings from {}"
-msgstr "ካርታዎችን ከ{} አስመጣ"
+msgstr ""
 
 msgid "Invalid .m3u item format"
 msgstr "ልክ ያልሆነ .m3u ንጥል ቅርጸት"
@@ -405,17 +457,17 @@ msgstr "JSON ወደ Enigma2 Bouquet ለውጥ"
 msgid "JSON to M3U Conversion"
 msgstr "JSON ወደ M3U ቀይር"
 
-msgid "JSON to  Enigma2 Bouquets"
-msgstr "JSON ወደ Enigma2 Bouquets"
+msgid "JSON to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "JSON to  M3U"
-msgstr "JSON ወደ M3U"
+msgid "JSON to ➔ M3U"
+msgstr ""
 
 msgid "Language for EPG sources"
 msgstr "ቋንቋ ለ EPG ምንጮች"
 
 msgid "Large file detected: {:.1f}MB. Processing first {} channels..."
-msgstr "ትልቅ ፋይል ተገኝቷል፡ _CSH_0__MB መጀመሪያ {} ቻናሎችን በመስራት ላይ..."
+msgstr ""
 
 msgid "Large file threshold (MB)"
 msgstr "ትልቅ የፋይል ገደብ (ሜባ)"
@@ -435,11 +487,11 @@ msgstr "M3U ወደ Enigma2 Bouquet ልወጣ"
 msgid "M3U to JSON Conversion"
 msgstr "M3U ወደ JSON ቀይር"
 
-msgid "M3U to  Enigma2 Bouquets"
-msgstr "M3U ወደ Enigma2 Bouquets"
+msgid "M3U to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "M3U to  JSON"
-msgstr "M3U ወደ JSON"
+msgid "M3U to ➔ JSON"
+msgstr ""
 
 msgid "Manual Corrections ({} total)"
 msgstr "የእጅ እርማቶች ({} አጠቃላይ)"
@@ -452,6 +504,15 @@ msgstr "በእጅ EPG ተዛማጅ አርታዒ"
 
 msgid "Manual database cleared"
 msgstr "በእጅ የውሂብ ጎታ ጸድቷል።"
+
+msgid ""
+"Manual database exported successfully!\n"
+"\n"
+"File: {}\n"
+"Location: {}\n"
+"Corrections: {}\n"
+"Size: {} bytes"
+msgstr ""
 
 msgid "Manual database not available"
 msgstr "በእጅ የውሂብ ጎታ አይገኝም"
@@ -521,6 +582,16 @@ msgstr "ምንም የልወጣ ውሂብ አይገኝም። እባክዎ መጀ�
 
 msgid "No conversion statistics available."
 msgstr "ምንም የልወጣ ስታቲስቲክስ አይገኝም።"
+
+msgid ""
+"No conversion statistics available.\n"
+"Run a conversion first to see statistics."
+msgstr ""
+
+msgid ""
+"No database files found in:\n"
+"{}"
+msgstr ""
 
 msgid "No duplicates available for selection"
 msgstr "ለምርጫ ምንም ብዜቶች የሉም"
@@ -630,6 +701,11 @@ msgstr "እቅፍ አበባዎችን አስወግድ"
 msgid "Remove M3U Bouquets"
 msgstr "M3U Bouquets አስወግድ"
 
+msgid ""
+"Removed {count} bouquet(s):\n"
+"{files}"
+msgstr ""
+
 msgid "Reset"
 msgstr "ዳግም አስጀምር"
 
@@ -681,6 +757,11 @@ msgstr "የምርጫ ሁነታ ጠፍቷል"
 msgid "Selection mode: Select items with OK"
 msgstr "የመምረጫ ሁነታ፡ እቃዎችን ከ OK ጋር ይምረጡ"
 
+msgid ""
+"Service reload command sent successfully.\n"
+"Bouquets should appear shortly."
+msgstr ""
+
 msgid "Service reload initiated"
 msgstr "አገልግሎት ዳግም መጫን ተጀመረ"
 
@@ -704,6 +785,15 @@ msgstr "ጊዜያዊ"
 
 msgid "Temporary Files"
 msgstr "ጊዜያዊ ፋይሎች"
+
+msgid ""
+"This will delete ALL manual corrections.\n"
+"\n"
+"Total corrections: {}\n"
+"This action cannot be undone.\n"
+"\n"
+"Are you sure?"
+msgstr ""
 
 msgid "Tools"
 msgstr "መሳሪያዎች"
@@ -741,8 +831,20 @@ msgstr "የXSPF ልወጣ ስህተት፡ %s"
 msgid "XSPF to M3U Playlist Conversion"
 msgstr "የXSPF ወደ M3U አጫዋች ዝርዝር ለውጥ"
 
-msgid "XSPF to  M3U Playlist"
-msgstr "XSPF ወደ M3U አጫዋች ዝርዝር"
+msgid "XSPF to ➔ M3U Playlist"
+msgstr ""
+
+msgid ""
+"You have unsaved changes in the database.\n"
+"\n"
+"Do you want to save before closing?"
+msgstr ""
+
+msgid ""
+"You have unsaved manual changes.\n"
+"\n"
+"Do you want to save before closing?"
+msgstr ""
 
 msgid "merged"
 msgstr "ተቀላቀለ"
@@ -753,215 +855,465 @@ msgstr "ተተካ"
 msgid "tv_to_m3u Conversion error: %s"
 msgstr "tv_to_m3u የመቀየር ስህተት፡ %s"
 
-msgid " Current total: {}"
-msgstr "የአሁኑ ጠቅላላ፡ {}"
+msgid "• Current total: {}"
+msgstr ""
 
-msgid " DVB: {} channels"
-msgstr "DVB፡ {} ቻናሎች"
+msgid "• DVB: {} channels"
+msgstr ""
 
-msgid " Duplicate mappings: {}"
-msgstr "የተባዙ ካርታዎች፡ {}"
+msgid "• Duplicate mappings: {}"
+msgstr ""
 
-msgid " Hit: {} ({:.1f}%)"
-msgstr "መምታት፡ {} ({:.1f}%)"
+msgid "• Hit: {} ({:.1f}%)"
+msgstr ""
 
-msgid " Miss: {}"
-msgstr "ሚስ፡ {}"
+msgid "• Miss: {}"
+msgstr ""
 
-msgid " Mode: {}"
-msgstr "ሁነታ፡ {}"
+msgid "• Mode: {}"
+msgstr ""
 
-msgid " New mappings: {}"
-msgstr "አዲስ ካርታዎች፡ {}"
+msgid "• New mappings: {}"
+msgstr ""
 
-msgid " Rytec: {} channels"
-msgstr "Rytec፡ {} ቻናሎች"
+msgid "• Rytec: {} channels"
+msgstr ""
 
-msgid " Size: {} entries"
-msgstr "መጠን፡ {} ግቤቶች"
+msgid "• Size: {} entries"
+msgstr ""
 
-msgid " Total in import file: {}"
-msgstr "በአጠቃላይ የማስመጣት ፋይል፡ {}"
+msgid "• Total in import file: {}"
+msgstr ""
 
-msgid "  Manual DB: {} ({:.1f}%)"
-msgstr "በእጅ ዲቢ፡ {} ({:.1f}%)"
+msgid "• 💾 Manual DB: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  DVB-S: {} ({:.1f}%)"
-msgstr "DVB-S፡ {} ({:.1f}%)"
+msgid "• 📡 DVB-S: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  DVB-T: {} ({:.1f}%)"
-msgstr "DVB-T፡ {} ({:.1f}%)"
+msgid "• 📺 DVB-T: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  IPTV Fallback: {} ({:.1f}%)"
-msgstr "IPTV ውድቀት፡ {} ({:.1f}%)"
+msgid "• 🔌 IPTV Fallback: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  Rytec: {} ({:.1f}%)"
-msgstr "Rytec፡ {} ({:.1f}%)"
+msgid "• 🛰️ Rytec: {} ({:.1f}%)"
+msgstr ""
 
-msgid " Conversion type: {}"
-msgstr "የልወጣ አይነት፡ {}"
+msgid "⏱️ Conversion type: {}"
+msgstr ""
 
-msgid " Status: Completed successfully"
-msgstr "ሁኔታ፡ በተሳካ ሁኔታ ተጠናቋል"
+msgid ""
+"✅ CONVERSION COMPLETED SUCCESSFULLY\n"
+"\n"
+"📁 Bouquet: {}\n"
+"🕒 Completed at: {}\n"
+"📍 Location: /etc/enigma2/userbouquet.*.tv\n"
+"\n"
+"Press OK to continue"
+msgstr ""
 
-msgid " Valid channels processed: {}"
-msgstr "የሚሰሩ ሰርጦች፡ {}"
+msgid "✅ Status: Completed successfully"
+msgstr ""
 
-msgid " Edit this mapping"
-msgstr "ይህን ካርታ አስተካክል።"
+msgid "✅ Valid channels processed: {}"
+msgstr ""
 
-msgid " Manual edits applied: {}"
-msgstr "በእጅ ማስተካከያዎች ተተግብረዋል፡ {}"
+msgid "✏️ Edit this mapping"
+msgstr ""
 
-msgid " Open Database Editor"
-msgstr "የውሂብ ጎታ አርታዒን ክፈት"
+msgid "✏️ Manual edits applied: {}"
+msgstr ""
 
-msgid " Error generating statistics"
-msgstr "ስታቲስቲክስን በማመንጨት ላይ ስህተት"
+msgid "✏️ Open Database Editor"
+msgstr ""
 
-msgid " Merge (keep both)"
-msgstr "አዋህድ (ሁለቱንም አስቀምጥ)"
+msgid "❌ Error generating statistics"
+msgstr ""
 
-msgid " New mappings ({}):"
-msgstr "አዲስ ካርታዎች ({})፦"
+msgid "➕ Merge (keep both)"
+msgstr ""
 
-msgid " CONVERSION COMPLETE"
-msgstr "ልወጣ ተጠናቋል"
+msgid "🆕 New mappings ({}):"
+msgstr ""
 
-msgid " Effective EPG matches: {}"
-msgstr "ውጤታማ የ EPG ግጥሚያዎች፡ {}"
+msgid "🎯 CONVERSION COMPLETE"
+msgstr ""
 
-msgid " TOTAL CHANNELS: {}"
-msgstr "ጠቅላላ ቻናሎች፡ {}"
+msgid "🎯 Effective EPG matches: {}"
+msgstr ""
 
-msgid " View Manual Database"
-msgstr "በእጅ ዳታቤዝ ይመልከቱ"
+msgid "🎯 TOTAL CHANNELS: {}"
+msgstr ""
 
-msgid " CACHE PERFORMANCE:"
-msgstr "የመሸጎጫ አፈጻጸም፡"
+msgid "👁️ View Manual Database"
+msgstr ""
 
-msgid " Cache efficiency: {}"
-msgstr "የመሸጎጫ ቅልጥፍና፡ {}"
+msgid "💾 CACHE PERFORMANCE:"
+msgstr ""
 
-msgid " Create Backup"
-msgstr "ምትኬን ይፍጠሩ"
+msgid "💾 Cache efficiency: {}"
+msgstr ""
 
-msgid " Manual DB matches: {}"
-msgstr "በእጅ ዲቢ ግጥሚያዎች፡ {}"
+msgid "💾 Create Backup"
+msgstr ""
 
-msgid " Output file: {}"
-msgstr "የውጤት ፋይል፡ {}"
+msgid "💾 Manual DB matches: {}"
+msgstr ""
 
-msgid " File size: {}"
-msgstr "የፋይል መጠን፡ {}"
+msgid "💾 Output file: {}"
+msgstr ""
 
-msgid " EFFECTIVE EPG coverage: {}"
-msgstr "ውጤታማ የ EPG ሽፋን፡ {}"
+msgid "📁 File size: {}"
+msgstr ""
 
-msgid " EPG COVERAGE: {:.1f}%"
-msgstr "የ EPG ሽፋን፡ _CSH_0__%"
+msgid "📈 EFFECTIVE EPG coverage: {}"
+msgstr ""
 
-msgid " Statistics:"
-msgstr "ስታቲስቲክስ፡"
+msgid "📈 EPG COVERAGE: {:.1f}%"
+msgstr ""
 
-msgid " EPG Cache Statistics"
-msgstr "EPG መሸጎጫ ስታቲስቲክስ"
+msgid "📈 Statistics:"
+msgstr ""
 
-msgid " EPG STATISTICS - {}"
-msgstr "EPG ስታቲስቲክስ - {}"
+msgid "📊 EPG Cache Statistics"
+msgstr ""
 
-msgid " IMPORT PREVIEW"
-msgstr "ቅድመ እይታን አስመጣ"
+msgid "📊 EPG STATISTICS - {}"
+msgstr ""
 
-msgid " Preview Changes"
-msgstr "ለውጦችን አስቀድመው ይመልከቱ"
+msgid "📊 IMPORT PREVIEW"
+msgstr ""
 
-msgid " Total channels in file: {}"
-msgstr "ጠቅላላ ቻናሎች በፋይል፡ {}"
+msgid "📊 Preview Changes"
+msgstr ""
 
-msgid " Plugin Info"
-msgstr "ተሰኪ መረጃ"
+msgid "📊 Total channels in file: {}"
+msgstr ""
 
-msgid " Manual Match Editing"
-msgstr "በእጅ ተዛማጅ አርትዖት"
+msgid "📋 Plugin Info"
+msgstr ""
 
-msgid " DVB channels in DB: {}"
-msgstr "በዲቢ ውስጥ የDVB ቻናሎች፡ {}"
+msgid "📝 Manual Match Editing"
+msgstr ""
 
-msgid " DVB-T EPG matches: {}"
-msgstr "DVB-T EPG ግጥሚያዎች፡ {}"
+msgid "📡 DVB channels in DB: {}"
+msgstr ""
 
-msgid " Export Manual Database"
-msgstr "በእጅ ዳታቤዝ ወደ ውጪ ላክ"
+msgid "📡 DVB-T EPG matches: {}"
+msgstr ""
 
-msgid " Import Manual Database"
-msgstr "በእጅ ዳታቤዝ አስመጣ"
+msgid "📤 Export Manual Database"
+msgstr ""
 
-msgid " DVB EPG matches: {}"
-msgstr "DVB EPG ግጥሚያዎች፡ {}"
+msgid "📥 Import Manual Database"
+msgstr ""
 
-msgid " Duplicates ({}):"
-msgstr "የተባዙ ({})፦"
+msgid "📺 DVB EPG matches: {}"
+msgstr ""
 
-msgid " Reload EPG Database"
-msgstr "የ EPG ዳታቤዝ ዳግም ጫን"
+msgid "🔄 Duplicates ({}):"
+msgstr ""
 
-msgid " Reload Services"
-msgstr "አገልግሎቶችን እንደገና ጫን"
+msgid "🔄 Reload EPG Database"
+msgstr ""
 
-msgid " Replace All ({} mappings)"
-msgstr "ሁሉንም ይተኩ ({} ካርታዎች)"
+msgid "🔄 Reload Services"
+msgstr ""
 
-msgid " Fallback (no EPG): {}"
-msgstr "ወደኋላ መመለስ (EPG የለም)፡ {}"
+msgid "🔄 Replace All ({} mappings)"
+msgstr ""
 
-msgid " Cache size: {} entries"
-msgstr "የመሸጎጫ መጠን፡ {} ግቤቶች"
+msgid "🔌 Fallback (no EPG): {}"
+msgstr ""
 
-msgid " Back"
-msgstr "ተመለስ"
+msgid "🔍 Cache size: {} entries"
+msgstr ""
 
-msgid " Back to Tools"
-msgstr "ወደ መሳሪያዎች ተመለስ"
+msgid "🔙 Back"
+msgstr ""
 
-msgid " Back to locations"
-msgstr "ወደ ቦታዎች ተመለስ"
+msgid "🔙 Back to Tools"
+msgstr ""
 
-msgid " MATCH BREAKDOWN:"
-msgstr "የግጥሚያ ብልሽት፡-"
+msgid "🔙 Back to locations"
+msgstr ""
 
-msgid " Completed at: {}"
-msgstr "የተጠናቀቀው በ፡ {}"
+msgid "🔧 MATCH BREAKDOWN:"
+msgstr ""
 
-msgid " Edited at: {}"
-msgstr "የተስተካከለው በ፡ {}"
+msgid "🕒 Completed at: {}"
+msgstr ""
 
-msgid " === Manual Database Management ==="
-msgstr "== በእጅ የውሂብ ጎታ አስተዳደር ==="
+msgid "🕒 Edited at: {}"
+msgstr ""
 
-msgid " DATABASE INFO:"
-msgstr "የውሂብ ጎታ መረጃ፡-"
+msgid "🗃️ === Manual Database Management ==="
+msgstr ""
 
-msgid " Database mode: {}"
-msgstr "የውሂብ ጎታ ሁነታ፡ {}"
+msgid "🗄️ DATABASE INFO:"
+msgstr ""
 
-msgid " Rytec channels in DB: {}"
-msgstr "Rytec ሰርጦች በዲቢ፡ {}"
+msgid "🗄️ Database mode: {}"
+msgstr ""
 
-msgid " Clear Log File"
-msgstr "የምዝግብ ማስታወሻ ፋይልን ያጽዱ"
+msgid "🗄️ Rytec channels in DB: {}"
+msgstr ""
 
-msgid " Delete this mapping"
-msgstr "ይህን የካርታ ስራ ሰርዝ"
+msgid "🗑️ Clear Log File"
+msgstr ""
 
-msgid " Skipped channels: {}"
-msgstr "የተዘለሉ ቻናሎች፡ {}"
+msgid "🗑️ Delete this mapping"
+msgstr ""
 
-msgid " Rytec EPG matches: {}"
-msgstr "Rytec EPG ተዛማጅ፡ {}"
+msgid "🚫 Skipped channels: {}"
+msgstr ""
 
-msgid " Clean Manual Database"
-msgstr "ማኑዋል ዳታቤዝ አጽዳ"
+msgid "🛰️ Rytec EPG matches: {}"
+msgstr ""
 
-msgid " Clear EPG Cache"
-msgstr "የ EPG መሸጎጫ አጽዳ"
+msgid "🧹 Clean Manual Database"
+msgstr ""
+
+msgid "🧹 Clear EPG Cache"
+msgstr ""
+
+#~ msgid "(Based on selected database mode: {})"
+#~ msgstr "(በተመረጠው የውሂብ ጎታ ሁኔታ ላይ በመመስረት፡ {})"
+
+#~ msgid "(Reused previous manual corrections)"
+#~ msgstr "(የቀድሞው የእጅ እርማቶች እንደገና ጥቅም ላይ የዋሉ)"
+
+#~ msgid "- {} duplicate groups"
+#~ msgstr "- {} የተባዙ ቡድኖች"
+
+#~ msgid "Enigma2 Bouquets to  Enigma2 Bouquets"
+#~ msgstr "Enigma2 Bouquets ወደ Enigma2 Bouquets"
+
+#~ msgid "Enigma2 Bouquets to  M3U"
+#~ msgstr "Enigma2 Bouquets ወደ M3U"
+
+#~ msgid "JSON to  Enigma2 Bouquets"
+#~ msgstr "JSON ወደ Enigma2 Bouquets"
+
+#~ msgid "JSON to  M3U"
+#~ msgstr "JSON ወደ M3U"
+
+#~ msgid "M3U to  Enigma2 Bouquets"
+#~ msgstr "M3U ወደ Enigma2 Bouquets"
+
+#~ msgid "M3U to  JSON"
+#~ msgstr "M3U ወደ JSON"
+
+#~ msgid "XSPF to  M3U Playlist"
+#~ msgstr "XSPF ወደ M3U አጫዋች ዝርዝር"
+
+#~ msgid " Current total: {}"
+#~ msgstr "የአሁኑ ጠቅላላ፡ {}"
+
+#~ msgid " DVB: {} channels"
+#~ msgstr "DVB፡ {} ቻናሎች"
+
+#~ msgid " Duplicate mappings: {}"
+#~ msgstr "የተባዙ ካርታዎች፡ {}"
+
+#~ msgid " Hit: {} ({:.1f}%)"
+#~ msgstr "መምታት፡ {} ({:.1f}%)"
+
+#~ msgid " Miss: {}"
+#~ msgstr "ሚስ፡ {}"
+
+#~ msgid " Mode: {}"
+#~ msgstr "ሁነታ፡ {}"
+
+#~ msgid " New mappings: {}"
+#~ msgstr "አዲስ ካርታዎች፡ {}"
+
+#~ msgid " Rytec: {} channels"
+#~ msgstr "Rytec፡ {} ቻናሎች"
+
+#~ msgid " Size: {} entries"
+#~ msgstr "መጠን፡ {} ግቤቶች"
+
+#~ msgid " Total in import file: {}"
+#~ msgstr "በአጠቃላይ የማስመጣት ፋይል፡ {}"
+
+#~ msgid "  Manual DB: {} ({:.1f}%)"
+#~ msgstr "በእጅ ዲቢ፡ {} ({:.1f}%)"
+
+#~ msgid "  DVB-S: {} ({:.1f}%)"
+#~ msgstr "DVB-S፡ {} ({:.1f}%)"
+
+#~ msgid "  DVB-T: {} ({:.1f}%)"
+#~ msgstr "DVB-T፡ {} ({:.1f}%)"
+
+#~ msgid "  IPTV Fallback: {} ({:.1f}%)"
+#~ msgstr "IPTV ውድቀት፡ {} ({:.1f}%)"
+
+#~ msgid "  Rytec: {} ({:.1f}%)"
+#~ msgstr "Rytec፡ {} ({:.1f}%)"
+
+#~ msgid " Conversion type: {}"
+#~ msgstr "የልወጣ አይነት፡ {}"
+
+#~ msgid " Status: Completed successfully"
+#~ msgstr "ሁኔታ፡ በተሳካ ሁኔታ ተጠናቋል"
+
+#~ msgid " Valid channels processed: {}"
+#~ msgstr "የሚሰሩ ሰርጦች፡ {}"
+
+#~ msgid " Edit this mapping"
+#~ msgstr "ይህን ካርታ አስተካክል።"
+
+#~ msgid " Manual edits applied: {}"
+#~ msgstr "በእጅ ማስተካከያዎች ተተግብረዋል፡ {}"
+
+#~ msgid " Open Database Editor"
+#~ msgstr "የውሂብ ጎታ አርታዒን ክፈት"
+
+#~ msgid " Error generating statistics"
+#~ msgstr "ስታቲስቲክስን በማመንጨት ላይ ስህተት"
+
+#~ msgid " Merge (keep both)"
+#~ msgstr "አዋህድ (ሁለቱንም አስቀምጥ)"
+
+#~ msgid " New mappings ({}):"
+#~ msgstr "አዲስ ካርታዎች ({})፦"
+
+#~ msgid " CONVERSION COMPLETE"
+#~ msgstr "ልወጣ ተጠናቋል"
+
+#~ msgid " Effective EPG matches: {}"
+#~ msgstr "ውጤታማ የ EPG ግጥሚያዎች፡ {}"
+
+#~ msgid " TOTAL CHANNELS: {}"
+#~ msgstr "ጠቅላላ ቻናሎች፡ {}"
+
+#~ msgid " View Manual Database"
+#~ msgstr "በእጅ ዳታቤዝ ይመልከቱ"
+
+#~ msgid " CACHE PERFORMANCE:"
+#~ msgstr "የመሸጎጫ አፈጻጸም፡"
+
+#~ msgid " Cache efficiency: {}"
+#~ msgstr "የመሸጎጫ ቅልጥፍና፡ {}"
+
+#~ msgid " Create Backup"
+#~ msgstr "ምትኬን ይፍጠሩ"
+
+#~ msgid " Manual DB matches: {}"
+#~ msgstr "በእጅ ዲቢ ግጥሚያዎች፡ {}"
+
+#~ msgid " Output file: {}"
+#~ msgstr "የውጤት ፋይል፡ {}"
+
+#~ msgid " File size: {}"
+#~ msgstr "የፋይል መጠን፡ {}"
+
+#~ msgid " EFFECTIVE EPG coverage: {}"
+#~ msgstr "ውጤታማ የ EPG ሽፋን፡ {}"
+
+#~ msgid " Statistics:"
+#~ msgstr "ስታቲስቲክስ፡"
+
+#~ msgid " EPG Cache Statistics"
+#~ msgstr "EPG መሸጎጫ ስታቲስቲክስ"
+
+#~ msgid " EPG STATISTICS - {}"
+#~ msgstr "EPG ስታቲስቲክስ - {}"
+
+#~ msgid " IMPORT PREVIEW"
+#~ msgstr "ቅድመ እይታን አስመጣ"
+
+#~ msgid " Preview Changes"
+#~ msgstr "ለውጦችን አስቀድመው ይመልከቱ"
+
+#~ msgid " Total channels in file: {}"
+#~ msgstr "ጠቅላላ ቻናሎች በፋይል፡ {}"
+
+#~ msgid " Plugin Info"
+#~ msgstr "ተሰኪ መረጃ"
+
+#~ msgid " Manual Match Editing"
+#~ msgstr "በእጅ ተዛማጅ አርትዖት"
+
+#~ msgid " DVB channels in DB: {}"
+#~ msgstr "በዲቢ ውስጥ የDVB ቻናሎች፡ {}"
+
+#~ msgid " DVB-T EPG matches: {}"
+#~ msgstr "DVB-T EPG ግጥሚያዎች፡ {}"
+
+#~ msgid " Export Manual Database"
+#~ msgstr "በእጅ ዳታቤዝ ወደ ውጪ ላክ"
+
+#~ msgid " Import Manual Database"
+#~ msgstr "በእጅ ዳታቤዝ አስመጣ"
+
+#~ msgid " DVB EPG matches: {}"
+#~ msgstr "DVB EPG ግጥሚያዎች፡ {}"
+
+#~ msgid " Duplicates ({}):"
+#~ msgstr "የተባዙ ({})፦"
+
+#~ msgid " Reload EPG Database"
+#~ msgstr "የ EPG ዳታቤዝ ዳግም ጫን"
+
+#~ msgid " Reload Services"
+#~ msgstr "አገልግሎቶችን እንደገና ጫን"
+
+#~ msgid " Replace All ({} mappings)"
+#~ msgstr "ሁሉንም ይተኩ ({} ካርታዎች)"
+
+#~ msgid " Fallback (no EPG): {}"
+#~ msgstr "ወደኋላ መመለስ (EPG የለም)፡ {}"
+
+#~ msgid " Cache size: {} entries"
+#~ msgstr "የመሸጎጫ መጠን፡ {} ግቤቶች"
+
+#~ msgid " Back"
+#~ msgstr "ተመለስ"
+
+#~ msgid " Back to Tools"
+#~ msgstr "ወደ መሳሪያዎች ተመለስ"
+
+#~ msgid " Back to locations"
+#~ msgstr "ወደ ቦታዎች ተመለስ"
+
+#~ msgid " MATCH BREAKDOWN:"
+#~ msgstr "የግጥሚያ ብልሽት፡-"
+
+#~ msgid " Completed at: {}"
+#~ msgstr "የተጠናቀቀው በ፡ {}"
+
+#~ msgid " Edited at: {}"
+#~ msgstr "የተስተካከለው በ፡ {}"
+
+#~ msgid " === Manual Database Management ==="
+#~ msgstr "== በእጅ የውሂብ ጎታ አስተዳደር ==="
+
+#~ msgid " DATABASE INFO:"
+#~ msgstr "የውሂብ ጎታ መረጃ፡-"
+
+#~ msgid " Database mode: {}"
+#~ msgstr "የውሂብ ጎታ ሁነታ፡ {}"
+
+#~ msgid " Rytec channels in DB: {}"
+#~ msgstr "Rytec ሰርጦች በዲቢ፡ {}"
+
+#~ msgid " Clear Log File"
+#~ msgstr "የምዝግብ ማስታወሻ ፋይልን ያጽዱ"
+
+#~ msgid " Delete this mapping"
+#~ msgstr "ይህን የካርታ ስራ ሰርዝ"
+
+#~ msgid " Skipped channels: {}"
+#~ msgstr "የተዘለሉ ቻናሎች፡ {}"
+
+#~ msgid " Rytec EPG matches: {}"
+#~ msgstr "Rytec EPG ተዛማጅ፡ {}"
+
+#~ msgid " Clean Manual Database"
+#~ msgstr "ማኑዋል ዳታቤዝ አጽዳ"
+
+#~ msgid " Clear EPG Cache"
+#~ msgstr "የ EPG መሸጎጫ አጽዳ"

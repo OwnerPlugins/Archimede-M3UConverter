@@ -1,23 +1,24 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: M 3UConverter\n"
 "PO-Revision-Date: 2026-08-23 10:35+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Last-Translator: <EMAIL@ADDRESS>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
-msgid "(Based on selected database mode: {})"
-msgstr "(На основі вибраного режиму бази даних: {})"
+msgid "   (Based on selected database mode: {})"
+msgstr ""
 
-msgid "(Reused previous manual corrections)"
-msgstr "(Повторно використані попередні виправлення вручну)"
+msgid "   (Reused previous manual corrections)"
+msgstr ""
 
-msgid "- {} duplicate groups"
-msgstr "- {} повторюваних груп"
+msgid " - {} duplicate groups"
+msgstr ""
 
 msgid "-- Auto-open Editor"
 msgstr "-- Автоматичне відкриття редактора"
@@ -191,7 +192,7 @@ msgid "Converting: {name} ({percent}%)"
 msgstr "Конвертація: {name} ({percent}%)"
 
 msgid "Converting: {title} ({percent}%)"
-msgstr "Конвертація: {name} ({percent}%)"
+msgstr "Конвертація: {title} ({percent}%)"
 
 msgid "Converting: {} ({}%)"
 msgstr "Перетворення: {} ({}%)"
@@ -217,6 +218,14 @@ msgstr "DVB + Rytec + DTT (повний)"
 msgid "Database Directory"
 msgstr "Каталог бази даних"
 
+msgid ""
+"Database import successful!\n"
+"\n"
+"{} mappings {}.\n"
+"Total mappings now: {}\n"
+"Mode: {}"
+msgstr ""
+
 msgid "Debug Mode"
 msgstr "Режим налагодження"
 
@@ -228,6 +237,28 @@ msgstr "Стандартна папка для відкриття та збер�
 
 msgid "Delete"
 msgstr "Видалити"
+
+msgid ""
+"Delete manual correction for:\n"
+"{}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+
+msgid ""
+"Delete manual mapping?\n"
+"\n"
+"Channel: {}\n"
+"Type: {}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+
+msgid ""
+"Delete {} selected items?\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
 
 msgid "Deleted {} items"
 msgstr "Видалено {} елементів"
@@ -286,11 +317,11 @@ msgstr "Перетворення Enigma2 Bouquet на Enigma2 Bouquet"
 msgid "Enigma2 Bouquet to M3U Conversion"
 msgstr "Перетворення Enigma2 Bouquet на M3U"
 
-msgid "Enigma2 Bouquets to  Enigma2 Bouquets"
-msgstr "Enigma2 Букети до Enigma2 Букети"
+msgid "Enigma2 Bouquets to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "Enigma2 Bouquets to  M3U"
-msgstr "Enigma2 Букети до M3U"
+msgid "Enigma2 Bouquets to ➔ M3U"
+msgstr ""
 
 msgid "Error clearing EPG cache"
 msgstr "Помилка очищення кешу EPG"
@@ -322,8 +353,24 @@ msgstr "Помилка запуску перезавантаження служ�
 msgid "Error loading database"
 msgstr "Помилка завантаження бази даних"
 
+msgid ""
+"Error opening file browser:\n"
+"%s"
+msgstr ""
+
 msgid "Error opening plugin information: %s"
 msgstr "Помилка відкриття інформації плагіна: %s"
+
+msgid ""
+"Error parsing JSON file. Please check the format.\n"
+"\n"
+"Error: %s"
+msgstr ""
+
+msgid ""
+"Error parsing TV bouquet file:\n"
+"%s"
+msgstr ""
 
 msgid "Error processing conversion result"
 msgstr "Помилка обробки результату перетворення"
@@ -382,6 +429,11 @@ msgstr "HDD накопичувач"
 msgid "Ignore DVB-T services on conversion"
 msgstr "Ігнорувати послуги DVB-T під час перетворення"
 
+msgid ""
+"Import file not found:\n"
+"{}"
+msgstr ""
+
 msgid "Import {} mappings from {}"
 msgstr "Імпорт зіставлень {} із {}"
 
@@ -406,11 +458,11 @@ msgstr ""
 msgid "JSON to M3U Conversion"
 msgstr "Перетворення JSON на M3U"
 
-msgid "JSON to  Enigma2 Bouquets"
-msgstr "Букети JSON до Enigma2"
+msgid "JSON to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "JSON to  M3U"
-msgstr "JSON до M3U"
+msgid "JSON to ➔ M3U"
+msgstr ""
 
 msgid "Language for EPG sources"
 msgstr "Мова для джерел EPG"
@@ -436,11 +488,11 @@ msgstr "Перетворення M3U в Enigma2 Bouquet"
 msgid "M3U to JSON Conversion"
 msgstr "Конвертація M3U в JSON"
 
-msgid "M3U to  Enigma2 Bouquets"
-msgstr "Букети від M3U до Enigma2"
+msgid "M3U to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "M3U to  JSON"
-msgstr "M3U в JSON"
+msgid "M3U to ➔ JSON"
+msgstr ""
 
 msgid "Manual Corrections ({} total)"
 msgstr "Виправлення вручну (усього {})"
@@ -453,6 +505,15 @@ msgstr "Ручний редактор EPG Match"
 
 msgid "Manual database cleared"
 msgstr "Базу даних очищено вручну"
+
+msgid ""
+"Manual database exported successfully!\n"
+"\n"
+"File: {}\n"
+"Location: {}\n"
+"Corrections: {}\n"
+"Size: {} bytes"
+msgstr ""
 
 msgid "Manual database not available"
 msgstr "Ручна база даних недоступна"
@@ -522,6 +583,16 @@ msgstr "Немає даних про конверсії. Спочатку зап
 
 msgid "No conversion statistics available."
 msgstr "Статистика переходів недоступна."
+
+msgid ""
+"No conversion statistics available.\n"
+"Run a conversion first to see statistics."
+msgstr ""
+
+msgid ""
+"No database files found in:\n"
+"{}"
+msgstr ""
 
 msgid "No duplicates available for selection"
 msgstr "Немає дублікатів для вибору"
@@ -631,6 +702,11 @@ msgstr "Видалити букети"
 msgid "Remove M3U Bouquets"
 msgstr "Видаліть M3U Bouquets"
 
+msgid ""
+"Removed {count} bouquet(s):\n"
+"{files}"
+msgstr ""
+
 msgid "Reset"
 msgstr "Скинути"
 
@@ -682,6 +758,11 @@ msgstr "Режим виділення вимкнено"
 msgid "Selection mode: Select items with OK"
 msgstr "Режим вибору: Виберіть елементи за допомогою ОК"
 
+msgid ""
+"Service reload command sent successfully.\n"
+"Bouquets should appear shortly."
+msgstr ""
+
 msgid "Service reload initiated"
 msgstr "Розпочато перезавантаження служби"
 
@@ -705,6 +786,15 @@ msgstr "Тимчасовий"
 
 msgid "Temporary Files"
 msgstr "Тимчасові файли"
+
+msgid ""
+"This will delete ALL manual corrections.\n"
+"\n"
+"Total corrections: {}\n"
+"This action cannot be undone.\n"
+"\n"
+"Are you sure?"
+msgstr ""
 
 msgid "Tools"
 msgstr "Інструменти"
@@ -742,8 +832,20 @@ msgstr "Помилка перетворення XSPF: %s"
 msgid "XSPF to M3U Playlist Conversion"
 msgstr "Перетворення списку відтворення XSPF у M3U"
 
-msgid "XSPF to  M3U Playlist"
-msgstr "XSPF до списку відтворення M3U"
+msgid "XSPF to ➔ M3U Playlist"
+msgstr ""
+
+msgid ""
+"You have unsaved changes in the database.\n"
+"\n"
+"Do you want to save before closing?"
+msgstr ""
+
+msgid ""
+"You have unsaved manual changes.\n"
+"\n"
+"Do you want to save before closing?"
+msgstr ""
 
 msgid "merged"
 msgstr "об'єднані"
@@ -754,215 +856,468 @@ msgstr "замінено"
 msgid "tv_to_m3u Conversion error: %s"
 msgstr "Помилка перетворення tv_to_m3u: %s"
 
-msgid " Current total: {}"
-msgstr "Поточна сума: {}"
+msgid "• Current total: {}"
+msgstr ""
 
-msgid " DVB: {} channels"
-msgstr "DVB: {} каналів"
+msgid "• DVB: {} channels"
+msgstr ""
 
-msgid " Duplicate mappings: {}"
-msgstr "Повторювані зіставлення: {}"
+msgid "• Duplicate mappings: {}"
+msgstr ""
 
-msgid " Hit: {} ({:.1f}%)"
-msgstr "Хіт: {} ({:.1f}%)"
+msgid "• Hit: {} ({:.1f}%)"
+msgstr ""
 
-msgid " Miss: {}"
-msgstr "Міс: {}"
+msgid "• Miss: {}"
+msgstr ""
 
-msgid " Mode: {}"
-msgstr "Режим: {}"
+msgid "• Mode: {}"
+msgstr ""
 
-msgid " New mappings: {}"
-msgstr "Нові зіставлення: {}"
+msgid "• New mappings: {}"
+msgstr ""
 
-msgid " Rytec: {} channels"
-msgstr "Rytec: {} каналів"
+msgid "• Rytec: {} channels"
+msgstr ""
 
-msgid " Size: {} entries"
-msgstr "Розмір: {} записів"
+msgid "• Size: {} entries"
+msgstr ""
 
-msgid " Total in import file: {}"
-msgstr "Усього у файлі імпорту: {}"
+msgid "• Total in import file: {}"
+msgstr ""
 
-msgid "  Manual DB: {} ({:.1f}%)"
-msgstr "БД вручну: {} ({:.1f}%)"
+msgid "• 💾 Manual DB: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  DVB-S: {} ({:.1f}%)"
-msgstr "DVB-S: {} ({:.1f}%)"
+msgid "• 📡 DVB-S: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  DVB-T: {} ({:.1f}%)"
-msgstr "DVB-T: {} ({:.1f}%)"
+msgid "• 📺 DVB-T: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  IPTV Fallback: {} ({:.1f}%)"
-msgstr "Резервне IPTV: {} ({:.1f}%)"
+msgid "• 🔌 IPTV Fallback: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  Rytec: {} ({:.1f}%)"
-msgstr "Rytec: {} ({:.1f}%)"
+msgid "• 🛰️ Rytec: {} ({:.1f}%)"
+msgstr ""
 
-msgid " Conversion type: {}"
-msgstr "Тип перетворення: {}"
+msgid "⏱️ Conversion type: {}"
+msgstr ""
 
-msgid " Status: Completed successfully"
-msgstr "Статус: успішно завершено"
+msgid ""
+"✅ CONVERSION COMPLETED SUCCESSFULLY\n"
+"\n"
+"📁 Bouquet: {}\n"
+"🕒 Completed at: {}\n"
+"📍 Location: /etc/enigma2/userbouquet.*.tv\n"
+"\n"
+"Press OK to continue"
+msgstr ""
 
-msgid " Valid channels processed: {}"
-msgstr "Оброблено дійсних каналів: {}"
+msgid "✅ Status: Completed successfully"
+msgstr ""
 
-msgid " Edit this mapping"
-msgstr "Відредагуйте це відображення"
+msgid "✅ Valid channels processed: {}"
+msgstr ""
 
-msgid " Manual edits applied: {}"
-msgstr "Зміни, внесені вручну: {}"
+msgid "✏️ Edit this mapping"
+msgstr ""
 
-msgid " Open Database Editor"
-msgstr "Відкрийте редактор бази даних"
+msgid "✏️ Manual edits applied: {}"
+msgstr ""
 
-msgid " Error generating statistics"
-msgstr "Помилка створення статистики"
+msgid "✏️ Open Database Editor"
+msgstr ""
 
-msgid " Merge (keep both)"
-msgstr "Об’єднати (зберегти обидва)"
+msgid "❌ Error generating statistics"
+msgstr ""
 
-msgid " New mappings ({}):"
-msgstr "Нові зіставлення ({}):"
+msgid "➕ Merge (keep both)"
+msgstr ""
 
-msgid " CONVERSION COMPLETE"
-msgstr "ПЕРЕТВОРЕННЯ ЗАВЕРШЕНО"
+msgid "🆕 New mappings ({}):"
+msgstr ""
 
-msgid " Effective EPG matches: {}"
-msgstr "Ефективні збіги EPG: {}"
+msgid "🎯 CONVERSION COMPLETE"
+msgstr ""
 
-msgid " TOTAL CHANNELS: {}"
-msgstr "ВСЬОГО КАНАЛІВ: {}"
+msgid "🎯 Effective EPG matches: {}"
+msgstr ""
 
-msgid " View Manual Database"
-msgstr "Переглянути ручну базу даних"
+msgid "🎯 TOTAL CHANNELS: {}"
+msgstr ""
 
-msgid " CACHE PERFORMANCE:"
-msgstr "ПРОДУКТИВНІСТЬ КЕШ-ПАМЕШІ:"
+msgid "👁️ View Manual Database"
+msgstr ""
 
-msgid " Cache efficiency: {}"
-msgstr "Ефективність кешу: {}"
+msgid "💾 CACHE PERFORMANCE:"
+msgstr ""
 
-msgid " Create Backup"
-msgstr "Створити резервну копію"
+msgid "💾 Cache efficiency: {}"
+msgstr ""
 
-msgid " Manual DB matches: {}"
-msgstr "Збіги БД вручну: {}"
+msgid "💾 Create Backup"
+msgstr ""
 
-msgid " Output file: {}"
-msgstr "Вихідний файл: {}"
+msgid "💾 Manual DB matches: {}"
+msgstr ""
 
-msgid " File size: {}"
-msgstr "Розмір файлу: {}"
+msgid "💾 Output file: {}"
+msgstr ""
 
-msgid " EFFECTIVE EPG coverage: {}"
-msgstr "ЕФЕКТИВНЕ покриття EPG: {}"
+msgid "📁 File size: {}"
+msgstr ""
 
-msgid " EPG COVERAGE: {:.1f}%"
-msgstr "ПОКРИТТЯ EPG: {:.1f}%"
+msgid "📈 EFFECTIVE EPG coverage: {}"
+msgstr ""
 
-msgid " Statistics:"
-msgstr "Статистика:"
+msgid "📈 EPG COVERAGE: {:.1f}%"
+msgstr ""
 
-msgid " EPG Cache Statistics"
-msgstr "Статистика кешу EPG"
+msgid "📈 Statistics:"
+msgstr ""
 
-msgid " EPG STATISTICS - {}"
-msgstr "СТАТИСТИКА EPG - {}"
+msgid "📊 EPG Cache Statistics"
+msgstr ""
 
-msgid " IMPORT PREVIEW"
-msgstr "ПОПЕРЕДНИЙ ІМПОРТ"
+msgid "📊 EPG STATISTICS - {}"
+msgstr ""
 
-msgid " Preview Changes"
-msgstr "Попередній перегляд змін"
+msgid "📊 IMPORT PREVIEW"
+msgstr ""
 
-msgid " Total channels in file: {}"
-msgstr "Загальна кількість каналів у файлі: {}"
+msgid "📊 Preview Changes"
+msgstr ""
 
-msgid " Plugin Info"
-msgstr "Інформація про плагін"
+msgid "📊 Total channels in file: {}"
+msgstr ""
 
-msgid " Manual Match Editing"
-msgstr "Ручне редагування відповідності"
+msgid "📋 Plugin Info"
+msgstr ""
 
-msgid " DVB channels in DB: {}"
-msgstr "Канали DVB в БД: {}"
+msgid "📝 Manual Match Editing"
+msgstr ""
 
-msgid " DVB-T EPG matches: {}"
-msgstr "DVB-T EPG відповідає: {}"
+msgid "📡 DVB channels in DB: {}"
+msgstr ""
 
-msgid " Export Manual Database"
-msgstr "Експортувати ручну базу даних"
+msgid "📡 DVB-T EPG matches: {}"
+msgstr ""
 
-msgid " Import Manual Database"
-msgstr "Імпорт бази даних вручну"
+msgid "📤 Export Manual Database"
+msgstr ""
 
-msgid " DVB EPG matches: {}"
-msgstr "DVB EPG відповідає: {}"
+msgid "📥 Import Manual Database"
+msgstr ""
 
-msgid " Duplicates ({}):"
-msgstr "Дублікати ({}):"
+msgid "📺 DVB EPG matches: {}"
+msgstr ""
 
-msgid " Reload EPG Database"
-msgstr "Перезавантажте базу даних EPG"
+msgid "🔄 Duplicates ({}):"
+msgstr ""
 
-msgid " Reload Services"
-msgstr "Послуги перезавантаження"
+msgid "🔄 Reload EPG Database"
+msgstr ""
 
-msgid " Replace All ({} mappings)"
-msgstr "Замінити все ({} зіставлення)"
+msgid "🔄 Reload Services"
+msgstr ""
 
-msgid " Fallback (no EPG): {}"
-msgstr "Запасний варіант (без EPG): {}"
+msgid "🔄 Replace All ({} mappings)"
+msgstr ""
 
-msgid " Cache size: {} entries"
-msgstr "Розмір кешу: {} записів"
+msgid "🔌 Fallback (no EPG): {}"
+msgstr ""
 
-msgid " Back"
-msgstr "Назад"
+msgid "🔍 Cache size: {} entries"
+msgstr ""
 
-msgid " Back to Tools"
-msgstr "Назад до інструментів"
+msgid "🔙 Back"
+msgstr ""
 
-msgid " Back to locations"
-msgstr "Назад до місць розташування"
+msgid "🔙 Back to Tools"
+msgstr ""
 
-msgid " MATCH BREAKDOWN:"
-msgstr "РОЗКЛЮЧЕННЯ МАТЧІВ:"
+msgid "🔙 Back to locations"
+msgstr ""
 
-msgid " Completed at: {}"
-msgstr "Завершено о: {}"
+msgid "🔧 MATCH BREAKDOWN:"
+msgstr ""
 
-msgid " Edited at: {}"
-msgstr "Відредаговано в: {}"
+msgid "🕒 Completed at: {}"
+msgstr ""
 
-msgid " === Manual Database Management ==="
-msgstr "=== Ручне керування базою даних ==="
+msgid "🕒 Edited at: {}"
+msgstr ""
 
-msgid " DATABASE INFO:"
-msgstr "ІНФОРМАЦІЯ ПРО БАЗУ ДАНИХ:"
+msgid "🗃️ === Manual Database Management ==="
+msgstr ""
 
-msgid " Database mode: {}"
-msgstr "Режим бази даних: {}"
+msgid "🗄️ DATABASE INFO:"
+msgstr ""
 
-msgid " Rytec channels in DB: {}"
-msgstr "Канали Rytec в БД: {}"
+msgid "🗄️ Database mode: {}"
+msgstr ""
 
-msgid " Clear Log File"
-msgstr "Очистити файл журналу"
+msgid "🗄️ Rytec channels in DB: {}"
+msgstr ""
 
-msgid " Delete this mapping"
-msgstr "Видалити це зіставлення"
+msgid "🗑️ Clear Log File"
+msgstr ""
 
-msgid " Skipped channels: {}"
-msgstr "Пропущені канали: {}"
+msgid "🗑️ Delete this mapping"
+msgstr ""
 
-msgid " Rytec EPG matches: {}"
-msgstr "Rytec EPG відповідає: {}"
+msgid "🚫 Skipped channels: {}"
+msgstr ""
 
-msgid " Clean Manual Database"
-msgstr "Чиста база даних вручну"
+msgid "🛰️ Rytec EPG matches: {}"
+msgstr ""
 
-msgid " Clear EPG Cache"
-msgstr "Очистити кеш EPG"
+msgid "🧹 Clean Manual Database"
+msgstr ""
+
+msgid "🧹 Clear EPG Cache"
+msgstr ""
+
+#~ msgid "(Based on selected database mode: {})"
+#~ msgstr "(На основі вибраного режиму бази даних: {})"
+
+#~ msgid "(Reused previous manual corrections)"
+#~ msgstr "(Повторно використані попередні виправлення вручну)"
+
+#~ msgid "- {} duplicate groups"
+#~ msgstr "- {} повторюваних груп"
+
+#~ msgid "Enigma2 Bouquets to  Enigma2 Bouquets"
+#~ msgstr "Enigma2 Букети до Enigma2 Букети"
+
+#~ msgid "Enigma2 Bouquets to  M3U"
+#~ msgstr "Enigma2 Букети до M3U"
+
+#~ msgid "JSON to  Enigma2 Bouquets"
+#~ msgstr "Букети JSON до Enigma2"
+
+#~ msgid "JSON to  M3U"
+#~ msgstr "JSON до M3U"
+
+#~ msgid "M3U to  Enigma2 Bouquets"
+#~ msgstr "Букети від M3U до Enigma2"
+
+#~ msgid "M3U to  JSON"
+#~ msgstr "M3U в JSON"
+
+#~ msgid "XSPF to  M3U Playlist"
+#~ msgstr "XSPF до списку відтворення M3U"
+
+#~ msgid " Current total: {}"
+#~ msgstr "Поточна сума: {}"
+
+#~ msgid " DVB: {} channels"
+#~ msgstr "DVB: {} каналів"
+
+#~ msgid " Duplicate mappings: {}"
+#~ msgstr "Повторювані зіставлення: {}"
+
+#~ msgid " Hit: {} ({:.1f}%)"
+#~ msgstr "Хіт: {} ({:.1f}%)"
+
+#~ msgid " Miss: {}"
+#~ msgstr "Міс: {}"
+
+#~ msgid " Mode: {}"
+#~ msgstr "Режим: {}"
+
+#~ msgid " New mappings: {}"
+#~ msgstr "Нові зіставлення: {}"
+
+#~ msgid " Rytec: {} channels"
+#~ msgstr "Rytec: {} каналів"
+
+#~ msgid " Size: {} entries"
+#~ msgstr "Розмір: {} записів"
+
+#~ msgid " Total in import file: {}"
+#~ msgstr "Усього у файлі імпорту: {}"
+
+#~ msgid "  Manual DB: {} ({:.1f}%)"
+#~ msgstr "БД вручну: {} ({:.1f}%)"
+
+#~ msgid "  DVB-S: {} ({:.1f}%)"
+#~ msgstr "DVB-S: {} ({:.1f}%)"
+
+#~ msgid "  DVB-T: {} ({:.1f}%)"
+#~ msgstr "DVB-T: {} ({:.1f}%)"
+
+#~ msgid "  IPTV Fallback: {} ({:.1f}%)"
+#~ msgstr "Резервне IPTV: {} ({:.1f}%)"
+
+#~ msgid "  Rytec: {} ({:.1f}%)"
+#~ msgstr "Rytec: {} ({:.1f}%)"
+
+#~ msgid " Conversion type: {}"
+#~ msgstr "Тип перетворення: {}"
+
+#~ msgid " Status: Completed successfully"
+#~ msgstr "Статус: успішно завершено"
+
+#~ msgid " Valid channels processed: {}"
+#~ msgstr "Оброблено дійсних каналів: {}"
+
+#~ msgid " Edit this mapping"
+#~ msgstr "Відредагуйте це відображення"
+
+#~ msgid " Manual edits applied: {}"
+#~ msgstr "Зміни, внесені вручну: {}"
+
+#~ msgid " Open Database Editor"
+#~ msgstr "Відкрийте редактор бази даних"
+
+#~ msgid " Error generating statistics"
+#~ msgstr "Помилка створення статистики"
+
+#~ msgid " Merge (keep both)"
+#~ msgstr "Об’єднати (зберегти обидва)"
+
+#~ msgid " New mappings ({}):"
+#~ msgstr "Нові зіставлення ({}):"
+
+#~ msgid " CONVERSION COMPLETE"
+#~ msgstr "ПЕРЕТВОРЕННЯ ЗАВЕРШЕНО"
+
+#~ msgid " Effective EPG matches: {}"
+#~ msgstr "Ефективні збіги EPG: {}"
+
+#~ msgid " TOTAL CHANNELS: {}"
+#~ msgstr "ВСЬОГО КАНАЛІВ: {}"
+
+#~ msgid " View Manual Database"
+#~ msgstr "Переглянути ручну базу даних"
+
+#~ msgid " CACHE PERFORMANCE:"
+#~ msgstr "ПРОДУКТИВНІСТЬ КЕШ-ПАМЕШІ:"
+
+#~ msgid " Cache efficiency: {}"
+#~ msgstr "Ефективність кешу: {}"
+
+#~ msgid " Create Backup"
+#~ msgstr "Створити резервну копію"
+
+#~ msgid " Manual DB matches: {}"
+#~ msgstr "Збіги БД вручну: {}"
+
+#~ msgid " Output file: {}"
+#~ msgstr "Вихідний файл: {}"
+
+#~ msgid " File size: {}"
+#~ msgstr "Розмір файлу: {}"
+
+#~ msgid " EFFECTIVE EPG coverage: {}"
+#~ msgstr "ЕФЕКТИВНЕ покриття EPG: {}"
+
+#~ msgid " EPG COVERAGE: {:.1f}%"
+#~ msgstr "ПОКРИТТЯ EPG: {:.1f}%"
+
+#~ msgid " Statistics:"
+#~ msgstr "Статистика:"
+
+#~ msgid " EPG Cache Statistics"
+#~ msgstr "Статистика кешу EPG"
+
+#~ msgid " EPG STATISTICS - {}"
+#~ msgstr "СТАТИСТИКА EPG - {}"
+
+#~ msgid " IMPORT PREVIEW"
+#~ msgstr "ПОПЕРЕДНИЙ ІМПОРТ"
+
+#~ msgid " Preview Changes"
+#~ msgstr "Попередній перегляд змін"
+
+#~ msgid " Total channels in file: {}"
+#~ msgstr "Загальна кількість каналів у файлі: {}"
+
+#~ msgid " Plugin Info"
+#~ msgstr "Інформація про плагін"
+
+#~ msgid " Manual Match Editing"
+#~ msgstr "Ручне редагування відповідності"
+
+#~ msgid " DVB channels in DB: {}"
+#~ msgstr "Канали DVB в БД: {}"
+
+#~ msgid " DVB-T EPG matches: {}"
+#~ msgstr "DVB-T EPG відповідає: {}"
+
+#~ msgid " Export Manual Database"
+#~ msgstr "Експортувати ручну базу даних"
+
+#~ msgid " Import Manual Database"
+#~ msgstr "Імпорт бази даних вручну"
+
+#~ msgid " DVB EPG matches: {}"
+#~ msgstr "DVB EPG відповідає: {}"
+
+#~ msgid " Duplicates ({}):"
+#~ msgstr "Дублікати ({}):"
+
+#~ msgid " Reload EPG Database"
+#~ msgstr "Перезавантажте базу даних EPG"
+
+#~ msgid " Reload Services"
+#~ msgstr "Послуги перезавантаження"
+
+#~ msgid " Replace All ({} mappings)"
+#~ msgstr "Замінити все ({} зіставлення)"
+
+#~ msgid " Fallback (no EPG): {}"
+#~ msgstr "Запасний варіант (без EPG): {}"
+
+#~ msgid " Cache size: {} entries"
+#~ msgstr "Розмір кешу: {} записів"
+
+#~ msgid " Back"
+#~ msgstr "Назад"
+
+#~ msgid " Back to Tools"
+#~ msgstr "Назад до інструментів"
+
+#~ msgid " Back to locations"
+#~ msgstr "Назад до місць розташування"
+
+#~ msgid " MATCH BREAKDOWN:"
+#~ msgstr "РОЗКЛЮЧЕННЯ МАТЧІВ:"
+
+#~ msgid " Completed at: {}"
+#~ msgstr "Завершено о: {}"
+
+#~ msgid " Edited at: {}"
+#~ msgstr "Відредаговано в: {}"
+
+#~ msgid " === Manual Database Management ==="
+#~ msgstr "=== Ручне керування базою даних ==="
+
+#~ msgid " DATABASE INFO:"
+#~ msgstr "ІНФОРМАЦІЯ ПРО БАЗУ ДАНИХ:"
+
+#~ msgid " Database mode: {}"
+#~ msgstr "Режим бази даних: {}"
+
+#~ msgid " Rytec channels in DB: {}"
+#~ msgstr "Канали Rytec в БД: {}"
+
+#~ msgid " Clear Log File"
+#~ msgstr "Очистити файл журналу"
+
+#~ msgid " Delete this mapping"
+#~ msgstr "Видалити це зіставлення"
+
+#~ msgid " Skipped channels: {}"
+#~ msgstr "Пропущені канали: {}"
+
+#~ msgid " Rytec EPG matches: {}"
+#~ msgstr "Rytec EPG відповідає: {}"
+
+#~ msgid " Clean Manual Database"
+#~ msgstr "Чиста база даних вручну"
+
+#~ msgid " Clear EPG Cache"
+#~ msgstr "Очистити кеш EPG"

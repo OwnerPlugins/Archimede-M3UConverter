@@ -1,22 +1,23 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: M 3UConverter\n"
 "PO-Revision-Date: 2026-08-23 08:02+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Last-Translator: <EMAIL@ADDRESS>\n"
 "Language-Team: Catalan <ca@dodds.net>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "(Based on selected database mode: {})"
-msgstr "(Basat en el mode de base de dades seleccionat: {})"
+msgid "   (Based on selected database mode: {})"
+msgstr ""
 
-msgid "(Reused previous manual corrections)"
-msgstr "(S'han reutilitzat correccions manuals anteriors)"
+msgid "   (Reused previous manual corrections)"
+msgstr ""
 
-msgid "- {} duplicate groups"
-msgstr "- {} grups duplicats"
+msgid " - {} duplicate groups"
+msgstr ""
 
 msgid "-- Auto-open Editor"
 msgstr "-- Editor d'obertura automàtica"
@@ -190,7 +191,7 @@ msgid "Converting: {name} ({percent}%)"
 msgstr "Conversió: {name} ({percent}%)"
 
 msgid "Converting: {title} ({percent}%)"
-msgstr "Conversió: {name} ({percent}%)"
+msgstr "Conversió: {title} ({percent}%)"
 
 msgid "Converting: {} ({}%)"
 msgstr "Conversió: {} ({}%)"
@@ -216,6 +217,14 @@ msgstr "DVB + Rytec + TDT (complet)"
 msgid "Database Directory"
 msgstr "Directori de bases de dades"
 
+msgid ""
+"Database import successful!\n"
+"\n"
+"{} mappings {}.\n"
+"Total mappings now: {}\n"
+"Mode: {}"
+msgstr ""
+
 msgid "Debug Mode"
 msgstr "Mode de depuració"
 
@@ -227,6 +236,28 @@ msgstr "Carpeta predeterminada per obrir i desar fitxers M3U"
 
 msgid "Delete"
 msgstr "Suprimeix"
+
+msgid ""
+"Delete manual correction for:\n"
+"{}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+
+msgid ""
+"Delete manual mapping?\n"
+"\n"
+"Channel: {}\n"
+"Type: {}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+
+msgid ""
+"Delete {} selected items?\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
 
 msgid "Deleted {} items"
 msgstr "S'han suprimit {} elements"
@@ -285,11 +316,11 @@ msgstr "Conversió d'Enigma2 Bouquet a Enigma2 Bouquet"
 msgid "Enigma2 Bouquet to M3U Conversion"
 msgstr "Conversió Enigma2 Bouquet a M3U"
 
-msgid "Enigma2 Bouquets to  Enigma2 Bouquets"
-msgstr "Rams Enigma2 a Rams Enigma2"
+msgid "Enigma2 Bouquets to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "Enigma2 Bouquets to  M3U"
-msgstr "Enigma2 Bouquets a M3U"
+msgid "Enigma2 Bouquets to ➔ M3U"
+msgstr ""
 
 msgid "Error clearing EPG cache"
 msgstr "S'ha produït un error en esborrar la memòria cau de l'EPG"
@@ -321,8 +352,24 @@ msgstr "S'ha produït un error en iniciar la recàrrega del servei"
 msgid "Error loading database"
 msgstr "Error en carregar la base de dades"
 
+msgid ""
+"Error opening file browser:\n"
+"%s"
+msgstr ""
+
 msgid "Error opening plugin information: %s"
 msgstr "S'ha produït un error en obrir la informació del connector: %s"
+
+msgid ""
+"Error parsing JSON file. Please check the format.\n"
+"\n"
+"Error: %s"
+msgstr ""
+
+msgid ""
+"Error parsing TV bouquet file:\n"
+"%s"
+msgstr ""
 
 msgid "Error processing conversion result"
 msgstr "Error en processar el resultat de la conversió"
@@ -381,6 +428,11 @@ msgstr "Unitat HDD"
 msgid "Ignore DVB-T services on conversion"
 msgstr "Ignoreu els serveis DVB-T durant la conversió"
 
+msgid ""
+"Import file not found:\n"
+"{}"
+msgstr ""
+
 msgid "Import {} mappings from {}"
 msgstr "Importa {} mapes de {}"
 
@@ -405,11 +457,11 @@ msgstr "Conversió de bouquet JSON a Enigma2"
 msgid "JSON to M3U Conversion"
 msgstr "Conversió de JSON a M3U"
 
-msgid "JSON to  Enigma2 Bouquets"
-msgstr "JSON a Enigma2 Bouquets"
+msgid "JSON to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "JSON to  M3U"
-msgstr "JSON a M3U"
+msgid "JSON to ➔ M3U"
+msgstr ""
 
 msgid "Language for EPG sources"
 msgstr "Llenguatge per a fonts EPG"
@@ -435,11 +487,11 @@ msgstr "Conversió de bouquet M3U a Enigma2"
 msgid "M3U to JSON Conversion"
 msgstr "Conversió M3U a JSON"
 
-msgid "M3U to  Enigma2 Bouquets"
-msgstr "M3U a Enigma2 Bouquets"
+msgid "M3U to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "M3U to  JSON"
-msgstr "M3U a JSON"
+msgid "M3U to ➔ JSON"
+msgstr ""
 
 msgid "Manual Corrections ({} total)"
 msgstr "Correccions manuals ({} total)"
@@ -452,6 +504,15 @@ msgstr "Editor de coincidències EPG manual"
 
 msgid "Manual database cleared"
 msgstr "S'ha esborrat la base de dades manual"
+
+msgid ""
+"Manual database exported successfully!\n"
+"\n"
+"File: {}\n"
+"Location: {}\n"
+"Corrections: {}\n"
+"Size: {} bytes"
+msgstr ""
 
 msgid "Manual database not available"
 msgstr "Base de dades manual no disponible"
@@ -521,6 +582,16 @@ msgstr "No hi ha dades de conversió disponibles. Primer executeu una conversió
 
 msgid "No conversion statistics available."
 msgstr "No hi ha estadístiques de conversió disponibles."
+
+msgid ""
+"No conversion statistics available.\n"
+"Run a conversion first to see statistics."
+msgstr ""
+
+msgid ""
+"No database files found in:\n"
+"{}"
+msgstr ""
 
 msgid "No duplicates available for selection"
 msgstr "No hi ha duplicats disponibles per a la selecció"
@@ -630,6 +701,11 @@ msgstr "Elimina els rams"
 msgid "Remove M3U Bouquets"
 msgstr "Elimina els rams M3U"
 
+msgid ""
+"Removed {count} bouquet(s):\n"
+"{files}"
+msgstr ""
+
 msgid "Reset"
 msgstr "Restableix"
 
@@ -681,6 +757,11 @@ msgstr "Mode de selecció desactivat"
 msgid "Selection mode: Select items with OK"
 msgstr "Mode de selecció: seleccioneu els elements amb OK"
 
+msgid ""
+"Service reload command sent successfully.\n"
+"Bouquets should appear shortly."
+msgstr ""
+
 msgid "Service reload initiated"
 msgstr "S'ha iniciat la recàrrega del servei"
 
@@ -704,6 +785,15 @@ msgstr "Temporal"
 
 msgid "Temporary Files"
 msgstr "Fitxers temporals"
+
+msgid ""
+"This will delete ALL manual corrections.\n"
+"\n"
+"Total corrections: {}\n"
+"This action cannot be undone.\n"
+"\n"
+"Are you sure?"
+msgstr ""
 
 msgid "Tools"
 msgstr "Eines"
@@ -741,8 +831,20 @@ msgstr "Error de conversió XSPF: %s"
 msgid "XSPF to M3U Playlist Conversion"
 msgstr "Conversió de llista de reproducció XSPF a M3U"
 
-msgid "XSPF to  M3U Playlist"
-msgstr "Llista de reproducció XSPF a M3U"
+msgid "XSPF to ➔ M3U Playlist"
+msgstr ""
+
+msgid ""
+"You have unsaved changes in the database.\n"
+"\n"
+"Do you want to save before closing?"
+msgstr ""
+
+msgid ""
+"You have unsaved manual changes.\n"
+"\n"
+"Do you want to save before closing?"
+msgstr ""
 
 msgid "merged"
 msgstr "fusionats"
@@ -753,215 +855,468 @@ msgstr "substituït"
 msgid "tv_to_m3u Conversion error: %s"
 msgstr "tv_to_m3u Error de conversió: %s"
 
-msgid " Current total: {}"
-msgstr "Total actual: {}"
+msgid "• Current total: {}"
+msgstr ""
 
-msgid " DVB: {} channels"
-msgstr "DVB: {} canals"
+msgid "• DVB: {} channels"
+msgstr ""
 
-msgid " Duplicate mappings: {}"
-msgstr "Mapes duplicats: {}"
+msgid "• Duplicate mappings: {}"
+msgstr ""
 
-msgid " Hit: {} ({:.1f}%)"
-msgstr "Peça: {} ({:.1f}%)"
+msgid "• Hit: {} ({:.1f}%)"
+msgstr ""
 
-msgid " Miss: {}"
-msgstr "Senyora: {}"
+msgid "• Miss: {}"
+msgstr ""
 
-msgid " Mode: {}"
-msgstr "Mode: {}"
+msgid "• Mode: {}"
+msgstr ""
 
-msgid " New mappings: {}"
-msgstr "Mapes nous: {}"
+msgid "• New mappings: {}"
+msgstr ""
 
-msgid " Rytec: {} channels"
-msgstr "Rytec: {} canals"
+msgid "• Rytec: {} channels"
+msgstr ""
 
-msgid " Size: {} entries"
-msgstr "Mida: {} entrades"
+msgid "• Size: {} entries"
+msgstr ""
 
-msgid " Total in import file: {}"
-msgstr "Total al fitxer d'importació: {}"
+msgid "• Total in import file: {}"
+msgstr ""
 
-msgid "  Manual DB: {} ({:.1f}%)"
-msgstr "Base de dades manual: {} ({:.1f}%)"
+msgid "• 💾 Manual DB: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  DVB-S: {} ({:.1f}%)"
-msgstr "DVB-S: {} ({:.1f}%)"
+msgid "• 📡 DVB-S: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  DVB-T: {} ({:.1f}%)"
-msgstr "DVB-T: {} ({:.1f}%)"
+msgid "• 📺 DVB-T: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  IPTV Fallback: {} ({:.1f}%)"
-msgstr "IPTV alternativa: {} ({:.1f}%)"
+msgid "• 🔌 IPTV Fallback: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  Rytec: {} ({:.1f}%)"
-msgstr "Rytec: {} ({:.1f}%)"
+msgid "• 🛰️ Rytec: {} ({:.1f}%)"
+msgstr ""
 
-msgid " Conversion type: {}"
-msgstr "Tipus de conversió: {}"
+msgid "⏱️ Conversion type: {}"
+msgstr ""
 
-msgid " Status: Completed successfully"
-msgstr "Estat: s'ha completat correctament"
+msgid ""
+"✅ CONVERSION COMPLETED SUCCESSFULLY\n"
+"\n"
+"📁 Bouquet: {}\n"
+"🕒 Completed at: {}\n"
+"📍 Location: /etc/enigma2/userbouquet.*.tv\n"
+"\n"
+"Press OK to continue"
+msgstr ""
 
-msgid " Valid channels processed: {}"
-msgstr "Canals vàlids processats: {}"
+msgid "✅ Status: Completed successfully"
+msgstr ""
 
-msgid " Edit this mapping"
-msgstr "Editeu aquest mapatge"
+msgid "✅ Valid channels processed: {}"
+msgstr ""
 
-msgid " Manual edits applied: {}"
-msgstr "Edicions manuals aplicades: {}"
+msgid "✏️ Edit this mapping"
+msgstr ""
 
-msgid " Open Database Editor"
-msgstr "Obre l'editor de bases de dades"
+msgid "✏️ Manual edits applied: {}"
+msgstr ""
 
-msgid " Error generating statistics"
-msgstr "Error en generar les estadístiques"
+msgid "✏️ Open Database Editor"
+msgstr ""
 
-msgid " Merge (keep both)"
-msgstr "Fusionar (mantenir tots dos)"
+msgid "❌ Error generating statistics"
+msgstr ""
 
-msgid " New mappings ({}):"
-msgstr "Mapes nous ({}):"
+msgid "➕ Merge (keep both)"
+msgstr ""
 
-msgid " CONVERSION COMPLETE"
-msgstr "CONVERSIÓ COMPLETA"
+msgid "🆕 New mappings ({}):"
+msgstr ""
 
-msgid " Effective EPG matches: {}"
-msgstr "Coincidències EPG efectives: {}"
+msgid "🎯 CONVERSION COMPLETE"
+msgstr ""
 
-msgid " TOTAL CHANNELS: {}"
-msgstr "TOTAL DE CANALS: {}"
+msgid "🎯 Effective EPG matches: {}"
+msgstr ""
 
-msgid " View Manual Database"
-msgstr "Visualitza la base de dades manual"
+msgid "🎯 TOTAL CHANNELS: {}"
+msgstr ""
 
-msgid " CACHE PERFORMANCE:"
-msgstr "RENDIMENT DE LA CACHE:"
+msgid "👁️ View Manual Database"
+msgstr ""
 
-msgid " Cache efficiency: {}"
-msgstr "Eficiència de la memòria cau: {}"
+msgid "💾 CACHE PERFORMANCE:"
+msgstr ""
 
-msgid " Create Backup"
-msgstr "Crea una còpia de seguretat"
+msgid "💾 Cache efficiency: {}"
+msgstr ""
 
-msgid " Manual DB matches: {}"
-msgstr "Coincidències manuals de base de dades: {}"
+msgid "💾 Create Backup"
+msgstr ""
 
-msgid " Output file: {}"
-msgstr "Fitxer de sortida: {}"
+msgid "💾 Manual DB matches: {}"
+msgstr ""
 
-msgid " File size: {}"
-msgstr "Mida del fitxer: {}"
+msgid "💾 Output file: {}"
+msgstr ""
 
-msgid " EFFECTIVE EPG coverage: {}"
-msgstr "Cobertura EPG EFECTIVA: {}"
+msgid "📁 File size: {}"
+msgstr ""
 
-msgid " EPG COVERAGE: {:.1f}%"
-msgstr "COBERTURA EPG: {:.1f}%"
+msgid "📈 EFFECTIVE EPG coverage: {}"
+msgstr ""
 
-msgid " Statistics:"
-msgstr "Estadístiques:"
+msgid "📈 EPG COVERAGE: {:.1f}%"
+msgstr ""
 
-msgid " EPG Cache Statistics"
-msgstr "Estadístiques de la memòria cau EPG"
+msgid "📈 Statistics:"
+msgstr ""
 
-msgid " EPG STATISTICS - {}"
-msgstr "ESTADÍSTIQUES EPG - {}"
+msgid "📊 EPG Cache Statistics"
+msgstr ""
 
-msgid " IMPORT PREVIEW"
-msgstr "PREVISUALITZACIÓ DE LA IMPORTACIÓ"
+msgid "📊 EPG STATISTICS - {}"
+msgstr ""
 
-msgid " Preview Changes"
-msgstr "Vista prèvia dels canvis"
+msgid "📊 IMPORT PREVIEW"
+msgstr ""
 
-msgid " Total channels in file: {}"
-msgstr "Total de canals al fitxer: {}"
+msgid "📊 Preview Changes"
+msgstr ""
 
-msgid " Plugin Info"
-msgstr "Informació del connector"
+msgid "📊 Total channels in file: {}"
+msgstr ""
 
-msgid " Manual Match Editing"
-msgstr "Edició manual de coincidències"
+msgid "📋 Plugin Info"
+msgstr ""
 
-msgid " DVB channels in DB: {}"
-msgstr "Canals DVB a DB: {}"
+msgid "📝 Manual Match Editing"
+msgstr ""
 
-msgid " DVB-T EPG matches: {}"
-msgstr "Coincidències DVB-T EPG: {}"
+msgid "📡 DVB channels in DB: {}"
+msgstr ""
 
-msgid " Export Manual Database"
-msgstr "Exportar la base de dades manual"
+msgid "📡 DVB-T EPG matches: {}"
+msgstr ""
 
-msgid " Import Manual Database"
-msgstr "Importa la base de dades manual"
+msgid "📤 Export Manual Database"
+msgstr ""
 
-msgid " DVB EPG matches: {}"
-msgstr "Coincidències DVB EPG: {}"
+msgid "📥 Import Manual Database"
+msgstr ""
 
-msgid " Duplicates ({}):"
-msgstr "Duplicats ({}):"
+msgid "📺 DVB EPG matches: {}"
+msgstr ""
 
-msgid " Reload EPG Database"
-msgstr "Torneu a carregar la base de dades EPG"
+msgid "🔄 Duplicates ({}):"
+msgstr ""
 
-msgid " Reload Services"
-msgstr "Serveis de recàrrega"
+msgid "🔄 Reload EPG Database"
+msgstr ""
 
-msgid " Replace All ({} mappings)"
-msgstr "Substitueix-ho tot ({} mapes)"
+msgid "🔄 Reload Services"
+msgstr ""
 
-msgid " Fallback (no EPG): {}"
-msgstr "Alternativa (sense EPG): {}"
+msgid "🔄 Replace All ({} mappings)"
+msgstr ""
 
-msgid " Cache size: {} entries"
-msgstr "Mida de la memòria cau: {} entrades"
+msgid "🔌 Fallback (no EPG): {}"
+msgstr ""
 
-msgid " Back"
-msgstr "Enrere"
+msgid "🔍 Cache size: {} entries"
+msgstr ""
 
-msgid " Back to Tools"
-msgstr "Torna a Eines"
+msgid "🔙 Back"
+msgstr ""
 
-msgid " Back to locations"
-msgstr "Tornar a les ubicacions"
+msgid "🔙 Back to Tools"
+msgstr ""
 
-msgid " MATCH BREAKDOWN:"
-msgstr "DESCLOSACIÓ DEL PARTIT:"
+msgid "🔙 Back to locations"
+msgstr ""
 
-msgid " Completed at: {}"
-msgstr "Completat a: {}"
+msgid "🔧 MATCH BREAKDOWN:"
+msgstr ""
 
-msgid " Edited at: {}"
-msgstr "Editat a: {}"
+msgid "🕒 Completed at: {}"
+msgstr ""
 
-msgid " === Manual Database Management ==="
-msgstr "=== Gestió manual de bases de dades ==="
+msgid "🕒 Edited at: {}"
+msgstr ""
 
-msgid " DATABASE INFO:"
-msgstr "INFORMACIÓ DE LA BASE DE DADES:"
+msgid "🗃️ === Manual Database Management ==="
+msgstr ""
 
-msgid " Database mode: {}"
-msgstr "Mode base de dades: {}"
+msgid "🗄️ DATABASE INFO:"
+msgstr ""
 
-msgid " Rytec channels in DB: {}"
-msgstr "Canals Rytec a DB: {}"
+msgid "🗄️ Database mode: {}"
+msgstr ""
 
-msgid " Clear Log File"
-msgstr "Esborra el fitxer de registre"
+msgid "🗄️ Rytec channels in DB: {}"
+msgstr ""
 
-msgid " Delete this mapping"
-msgstr "Suprimeix aquest mapatge"
+msgid "🗑️ Clear Log File"
+msgstr ""
 
-msgid " Skipped channels: {}"
-msgstr "Canals omesos: {}"
+msgid "🗑️ Delete this mapping"
+msgstr ""
 
-msgid " Rytec EPG matches: {}"
-msgstr "Coincidències Rytec EPG: {}"
+msgid "🚫 Skipped channels: {}"
+msgstr ""
 
-msgid " Clean Manual Database"
-msgstr "Neteja la base de dades manual"
+msgid "🛰️ Rytec EPG matches: {}"
+msgstr ""
 
-msgid " Clear EPG Cache"
-msgstr "Esborra la memòria cau EPG"
+msgid "🧹 Clean Manual Database"
+msgstr ""
+
+msgid "🧹 Clear EPG Cache"
+msgstr ""
+
+#~ msgid "(Based on selected database mode: {})"
+#~ msgstr "(Basat en el mode de base de dades seleccionat: {})"
+
+#~ msgid "(Reused previous manual corrections)"
+#~ msgstr "(S'han reutilitzat correccions manuals anteriors)"
+
+#~ msgid "- {} duplicate groups"
+#~ msgstr "- {} grups duplicats"
+
+#~ msgid "Enigma2 Bouquets to  Enigma2 Bouquets"
+#~ msgstr "Rams Enigma2 a Rams Enigma2"
+
+#~ msgid "Enigma2 Bouquets to  M3U"
+#~ msgstr "Enigma2 Bouquets a M3U"
+
+#~ msgid "JSON to  Enigma2 Bouquets"
+#~ msgstr "JSON a Enigma2 Bouquets"
+
+#~ msgid "JSON to  M3U"
+#~ msgstr "JSON a M3U"
+
+#~ msgid "M3U to  Enigma2 Bouquets"
+#~ msgstr "M3U a Enigma2 Bouquets"
+
+#~ msgid "M3U to  JSON"
+#~ msgstr "M3U a JSON"
+
+#~ msgid "XSPF to  M3U Playlist"
+#~ msgstr "Llista de reproducció XSPF a M3U"
+
+#~ msgid " Current total: {}"
+#~ msgstr "Total actual: {}"
+
+#~ msgid " DVB: {} channels"
+#~ msgstr "DVB: {} canals"
+
+#~ msgid " Duplicate mappings: {}"
+#~ msgstr "Mapes duplicats: {}"
+
+#~ msgid " Hit: {} ({:.1f}%)"
+#~ msgstr "Peça: {} ({:.1f}%)"
+
+#~ msgid " Miss: {}"
+#~ msgstr "Senyora: {}"
+
+#~ msgid " Mode: {}"
+#~ msgstr "Mode: {}"
+
+#~ msgid " New mappings: {}"
+#~ msgstr "Mapes nous: {}"
+
+#~ msgid " Rytec: {} channels"
+#~ msgstr "Rytec: {} canals"
+
+#~ msgid " Size: {} entries"
+#~ msgstr "Mida: {} entrades"
+
+#~ msgid " Total in import file: {}"
+#~ msgstr "Total al fitxer d'importació: {}"
+
+#~ msgid "  Manual DB: {} ({:.1f}%)"
+#~ msgstr "Base de dades manual: {} ({:.1f}%)"
+
+#~ msgid "  DVB-S: {} ({:.1f}%)"
+#~ msgstr "DVB-S: {} ({:.1f}%)"
+
+#~ msgid "  DVB-T: {} ({:.1f}%)"
+#~ msgstr "DVB-T: {} ({:.1f}%)"
+
+#~ msgid "  IPTV Fallback: {} ({:.1f}%)"
+#~ msgstr "IPTV alternativa: {} ({:.1f}%)"
+
+#~ msgid "  Rytec: {} ({:.1f}%)"
+#~ msgstr "Rytec: {} ({:.1f}%)"
+
+#~ msgid " Conversion type: {}"
+#~ msgstr "Tipus de conversió: {}"
+
+#~ msgid " Status: Completed successfully"
+#~ msgstr "Estat: s'ha completat correctament"
+
+#~ msgid " Valid channels processed: {}"
+#~ msgstr "Canals vàlids processats: {}"
+
+#~ msgid " Edit this mapping"
+#~ msgstr "Editeu aquest mapatge"
+
+#~ msgid " Manual edits applied: {}"
+#~ msgstr "Edicions manuals aplicades: {}"
+
+#~ msgid " Open Database Editor"
+#~ msgstr "Obre l'editor de bases de dades"
+
+#~ msgid " Error generating statistics"
+#~ msgstr "Error en generar les estadístiques"
+
+#~ msgid " Merge (keep both)"
+#~ msgstr "Fusionar (mantenir tots dos)"
+
+#~ msgid " New mappings ({}):"
+#~ msgstr "Mapes nous ({}):"
+
+#~ msgid " CONVERSION COMPLETE"
+#~ msgstr "CONVERSIÓ COMPLETA"
+
+#~ msgid " Effective EPG matches: {}"
+#~ msgstr "Coincidències EPG efectives: {}"
+
+#~ msgid " TOTAL CHANNELS: {}"
+#~ msgstr "TOTAL DE CANALS: {}"
+
+#~ msgid " View Manual Database"
+#~ msgstr "Visualitza la base de dades manual"
+
+#~ msgid " CACHE PERFORMANCE:"
+#~ msgstr "RENDIMENT DE LA CACHE:"
+
+#~ msgid " Cache efficiency: {}"
+#~ msgstr "Eficiència de la memòria cau: {}"
+
+#~ msgid " Create Backup"
+#~ msgstr "Crea una còpia de seguretat"
+
+#~ msgid " Manual DB matches: {}"
+#~ msgstr "Coincidències manuals de base de dades: {}"
+
+#~ msgid " Output file: {}"
+#~ msgstr "Fitxer de sortida: {}"
+
+#~ msgid " File size: {}"
+#~ msgstr "Mida del fitxer: {}"
+
+#~ msgid " EFFECTIVE EPG coverage: {}"
+#~ msgstr "Cobertura EPG EFECTIVA: {}"
+
+#~ msgid " EPG COVERAGE: {:.1f}%"
+#~ msgstr "COBERTURA EPG: {:.1f}%"
+
+#~ msgid " Statistics:"
+#~ msgstr "Estadístiques:"
+
+#~ msgid " EPG Cache Statistics"
+#~ msgstr "Estadístiques de la memòria cau EPG"
+
+#~ msgid " EPG STATISTICS - {}"
+#~ msgstr "ESTADÍSTIQUES EPG - {}"
+
+#~ msgid " IMPORT PREVIEW"
+#~ msgstr "PREVISUALITZACIÓ DE LA IMPORTACIÓ"
+
+#~ msgid " Preview Changes"
+#~ msgstr "Vista prèvia dels canvis"
+
+#~ msgid " Total channels in file: {}"
+#~ msgstr "Total de canals al fitxer: {}"
+
+#~ msgid " Plugin Info"
+#~ msgstr "Informació del connector"
+
+#~ msgid " Manual Match Editing"
+#~ msgstr "Edició manual de coincidències"
+
+#~ msgid " DVB channels in DB: {}"
+#~ msgstr "Canals DVB a DB: {}"
+
+#~ msgid " DVB-T EPG matches: {}"
+#~ msgstr "Coincidències DVB-T EPG: {}"
+
+#~ msgid " Export Manual Database"
+#~ msgstr "Exportar la base de dades manual"
+
+#~ msgid " Import Manual Database"
+#~ msgstr "Importa la base de dades manual"
+
+#~ msgid " DVB EPG matches: {}"
+#~ msgstr "Coincidències DVB EPG: {}"
+
+#~ msgid " Duplicates ({}):"
+#~ msgstr "Duplicats ({}):"
+
+#~ msgid " Reload EPG Database"
+#~ msgstr "Torneu a carregar la base de dades EPG"
+
+#~ msgid " Reload Services"
+#~ msgstr "Serveis de recàrrega"
+
+#~ msgid " Replace All ({} mappings)"
+#~ msgstr "Substitueix-ho tot ({} mapes)"
+
+#~ msgid " Fallback (no EPG): {}"
+#~ msgstr "Alternativa (sense EPG): {}"
+
+#~ msgid " Cache size: {} entries"
+#~ msgstr "Mida de la memòria cau: {} entrades"
+
+#~ msgid " Back"
+#~ msgstr "Enrere"
+
+#~ msgid " Back to Tools"
+#~ msgstr "Torna a Eines"
+
+#~ msgid " Back to locations"
+#~ msgstr "Tornar a les ubicacions"
+
+#~ msgid " MATCH BREAKDOWN:"
+#~ msgstr "DESCLOSACIÓ DEL PARTIT:"
+
+#~ msgid " Completed at: {}"
+#~ msgstr "Completat a: {}"
+
+#~ msgid " Edited at: {}"
+#~ msgstr "Editat a: {}"
+
+#~ msgid " === Manual Database Management ==="
+#~ msgstr "=== Gestió manual de bases de dades ==="
+
+#~ msgid " DATABASE INFO:"
+#~ msgstr "INFORMACIÓ DE LA BASE DE DADES:"
+
+#~ msgid " Database mode: {}"
+#~ msgstr "Mode base de dades: {}"
+
+#~ msgid " Rytec channels in DB: {}"
+#~ msgstr "Canals Rytec a DB: {}"
+
+#~ msgid " Clear Log File"
+#~ msgstr "Esborra el fitxer de registre"
+
+#~ msgid " Delete this mapping"
+#~ msgstr "Suprimeix aquest mapatge"
+
+#~ msgid " Skipped channels: {}"
+#~ msgstr "Canals omesos: {}"
+
+#~ msgid " Rytec EPG matches: {}"
+#~ msgstr "Coincidències Rytec EPG: {}"
+
+#~ msgid " Clean Manual Database"
+#~ msgstr "Neteja la base de dades manual"
+
+#~ msgid " Clear EPG Cache"
+#~ msgstr "Esborra la memòria cau EPG"

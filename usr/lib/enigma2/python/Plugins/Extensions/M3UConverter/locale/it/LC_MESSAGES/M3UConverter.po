@@ -1,3 +1,4 @@
+#
 #, fuzzy
 msgid ""
 msgstr ""
@@ -11,7 +12,6 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Poedit-SourceCharset: UTF-8\n"
 "X-Generator: Poedit 3.8\n"
 "X-Poedit-Basepath: ../../..\n"
 "X-Poedit-SearchPath-0: Logger_clr.py\n"
@@ -21,543 +21,531 @@ msgstr ""
 "X-Poedit-SearchPath-4: plugin_info.py\n"
 "X-Poedit-SearchPath-5: utils.py\n"
 "X-Poedit-SearchPath-6: version.py\n"
+"X-Poedit-SourceCharset: UTF-8\n"
 
-#: constants.py:41 utils.py:77
-#, python-format
+msgid "   (Based on selected database mode: {})"
+msgstr " (In base alla modalità di database selezionata: {})"
+
+msgid "   (Reused previous manual corrections)"
+msgstr " (Riutilizzate le precedenti correzioni manuali)"
+
+msgid " - {} duplicate groups"
+msgstr " - {} gruppi duplicati"
+
+msgid "-- Auto-open Editor"
+msgstr "-- Apri l'editor automaticamente"
+
+msgid "-- DVB search limit (Match Edit)"
+msgstr "-- Limite ricerca DVB (Match Edit)"
+
+msgid "-- Database Mode"
+msgstr "-- Modalità database"
+
+msgid "-- EPG Generation Mode"
+msgstr "-- Modalità generazione EPG"
+
+msgid "-- EPG Language"
+msgstr "-- Lingua EPG"
+
+msgid "-- Ignore DVB-T services"
+msgstr "-- Ignora i servizi DVB-T"
+
+msgid "-- Max Backups"
+msgstr "-- Numero massimo di backup"
+
+msgid "-- Rytec search limit (Match Edit)"
+msgstr "-- Limite ricerca Rytec (Match Edit)"
+
+msgid "-- Similarity Threshold DVB (%)"
+msgstr "-- Soglia di somiglianza DVB (%)"
+
+msgid "-- Similarity Threshold Global (%)"
+msgstr "-- Soglia di somiglianza globale (%)"
+
+msgid "-- Similarity Threshold Rytec (%)"
+msgstr "-- Soglia di somiglianza Rytec (%)"
+
+msgid "-- Use Manual Database"
+msgstr "-- Usa il database manuale"
+
+msgid "--- {} ({} duplicates) ---"
+msgstr "--- {} ({} duplicati) ---"
+
+msgid "---- Max manual corrections to save"
+msgstr "---- Numero massimo di correzioni manuali"
+
+msgid ">>> DUPLICATES VIEW"
+msgstr ">>> VISUALIZZAZIONE DUPLICATI"
+
+msgid ">>> SELECTION MODE - Select items with OK"
+msgstr ">>> MODALITÀ DI SELEZIONE - Seleziona gli elementi con OK"
+
+msgid ">>> {} duplicate groups, {} total mappings"
+msgstr ">>> {} gruppi duplicati, {} mappature totali"
+
+msgid ">>> {} groups, {} mappings total"
+msgstr ">>> {} gruppi, {} mappature totali"
+
+msgid "ALL MAPPINGS: {} total"
+msgstr "TUTTE LE MAPPATURA: {} totale"
+
+msgid "Action for: {}"
+msgstr "Azione per: {}"
+
+msgid "Advanced Tools Menu"
+msgstr "Menu Strumenti Avanzati"
+
+msgid "All Mappings"
+msgstr "Mappature"
+
+msgid "Archimede Converter Settings"
+msgstr "Impostazioni Archimede Converter"
+
+msgid "Archimede Universal Converter by Lululla v.{version} - {page}"
+msgstr "Archimede Universal Converter by Lululla v.{version} - {page}"
+
+msgid "Archimede Universal Converter v.%s"
+msgstr "Archimede Universal Converter v.%s"
+
 msgid "Archimede Universal Converter v.%s by Lululla"
-msgstr ""
+msgstr "Archimede Universal Converter v.%s di Lululla"
 
-#: plugin.py:149
-msgid "Single Bouquet"
-msgstr "Bouquet Singolo"
+msgid "Backup created successfully!"
+msgstr "Backup creato con successo!"
 
-#: plugin.py:149
-msgid "Multiple Bouquets"
-msgstr "Bouquets Multipli"
+msgid "Backup failed: {}"
+msgstr "Backup non riuscito: {}"
 
-#: plugin.py:154
-msgid "Top"
-msgstr "In Alto"
+msgid "Barry Allen"
+msgstr "Barry Allen"
 
-#: plugin.py:154
 msgid "Bottom"
 msgstr "In Basso"
 
-#: plugin.py:213
-msgid "EPGShare Mode"
-msgstr "Modalità EPGShare"
+msgid "Bouquet Mode"
+msgstr "Modalità bouquet"
 
-#: plugin.py:213
-msgid "Standard Mode"
-msgstr "Modalità Standard"
+msgid "Bouquet Position"
+msgstr "Posizione del bouquet"
 
-#: plugin.py:219 plugin.py:7040
-msgid "DVB + Rytec + DTT (Full)"
-msgstr ""
+msgid "Cancel"
+msgstr "Annulla"
 
-#: plugin.py:220 plugin.py:7037
-msgid "DVB + Rytec"
-msgstr ""
+msgid "Cancelling conversion..."
+msgstr "Annullamento della conversione in corso..."
 
-#: plugin.py:221 plugin.py:7038
-msgid "Only DVB"
-msgstr "Solo  DVB"
+msgid "Cancelling..."
+msgstr "Annullamento..."
 
-#: plugin.py:222 plugin.py:7039
-msgid "Only Rytec"
-msgstr "Solo Rytec"
+msgid "Channel: {} | {} | Match: {} | Press RIGHT for matches"
+msgstr "Canale: {} | {} | Corrispondenza: {} | Premi DESTRA per le corrispondenze"
 
-#: plugin.py:223 plugin.py:7041
-msgid "Only DTT"
-msgstr "Solo DTT"
-
-#: plugin.py:3379
-msgid "Enigma2 Bouquets to ➔ Enigma2 Bouquets"
-msgstr "Enigma2 Bouquets in ➔ Enigma2 Bouquets"
-
-#: plugin.py:3380
-msgid "Enigma2 Bouquets to ➔ M3U"
-msgstr "Enigma2 Bouquets in ➔ M3U"
-
-#: plugin.py:3381
-msgid "M3U to ➔ Enigma2 Bouquets"
-msgstr "M3U a ➔ Bouquets Enigma2"
-
-#: plugin.py:3382
-msgid "M3U to ➔ JSON"
-msgstr "Converti M3U in JSON"
-
-#: plugin.py:3383
-msgid "JSON to ➔ Enigma2 Bouquets"
-msgstr "JSON a ➔ Bouquets Enigma2"
-
-#: plugin.py:3384
-msgid "JSON to ➔ M3U"
-msgstr "Converti JSON in M3U"
-
-#: plugin.py:3385
-msgid "XSPF to ➔ M3U Playlist"
-msgstr "XSPF a ➔ M3U Playlist"
-
-#: plugin.py:3386
-msgid "Remove M3U Bouquets"
-msgstr "Rimuovere Bouquets M3U"
-
-#: plugin.py:3387 plugin_info.py:108
-msgid "Plugin Information"
-msgstr "Informazioni sul Plugin"
-
-#: plugin.py:3394
-msgid "We're ready: what do you want to do?"
-msgstr "Siamo pronti: cosa vuoi fare?"
-
-#: plugin.py:3404 plugin.py:7673 plugin.py:8942 plugin_info.py:111
 msgid "Close"
 msgstr "Esci"
 
-#: plugin.py:3405 plugin.py:8943 plugin.py:8997 plugin.py:9044
-msgid "Select"
-msgstr "Seleziona"
+msgid "Conversion already in progress"
+msgstr "Conversione già in corso"
 
-#: plugin.py:3406
-msgid "Remove Bouquets"
-msgstr "Rimuovere Bouquet"
+msgid "Conversion cancelled"
+msgstr "Conversione fallita"
 
-#: plugin.py:3407
-msgid "EPGImporter"
+msgid "Conversion completed"
+msgstr "Conversione completata"
+
+msgid "Conversion error: %s"
+msgstr "Errore di conversione: %s"
+
+msgid "Conversion failed: Invalid result"
+msgstr "Conversione fallita: risultato non valido"
+
+msgid "Conversion failed: {}"
+msgstr "Conversione fallita: {}"
+
+msgid "Conversion in progress..."
+msgstr "Conversione in corso..."
+
+msgid "Convert"
+msgstr "Converti"
+
+msgid "Convert HLS Streams"
+msgstr "Converti i flussi HLS"
+
+msgid "Convert HLS to Enigma2 format"
+msgstr "Converte i flussi HLS nel formato Enigma2"
+
+msgid "Convert JSON to M3U"
+msgstr "Converti JSON in M3U"
+
+msgid "Convert JSON to TV"
+msgstr "Converti JSON in TV"
+
+msgid "Convert M3U to JSON"
+msgstr "Converti M3U in JSON"
+
+msgid "Convert M3U to TV"
+msgstr "Converti M3U in TV"
+
+msgid "Convert TV to M3U"
+msgstr "Converti TV in M3U"
+
+msgid "Convert TV to TV"
+msgstr "Converti Enigma2 Bouquets in Enigma2 Bouquets"
+
+msgid "Convert XSPF to M3U"
+msgstr "Converti XSPF in M3U"
+
+msgid "Convert between M3U Enigma2 Bouquets Json"
+msgstr "Converti tra M3U Enigma2 Bouquets Json"
+
+msgid "Converting: %d/%d (%d%%)"
+msgstr "Conversione: %d/%d (%d%%)"
+
+msgid "Converting: {name} ({percent}%)"
+msgstr "Conversione: {name} ({percent}%)"
+
+msgid "Converting: {title} ({percent}%)"
+msgstr "Conversione: {title} ({percent}%)"
+
+msgid "Converting: {} ({}%)"
+msgstr "Conversione: {} ({}%)"
+
+msgid "Create Backup"
+msgstr "Crea backup"
+
+msgid "Create backup before conversion"
+msgstr "Crea un backup prima della conversione"
+
+msgid "Create single or multiple bouquets"
+msgstr "Crea uno o più bouquet"
+
+msgid "DUPLICATES: {} groups, {} mappings"
+msgstr "DUPLICATI: {} gruppi, {} mappature"
+
+msgid "DVB + Rytec"
+msgstr "DVB + Rytec"
+
+msgid "DVB + Rytec + DTT (Full)"
+msgstr "DVB + Rytec + DTT (Full)"
+
+msgid "Database Directory"
+msgstr "Elenco dei database"
+
+msgid ""
+"Database import successful!\n"
+"\n"
+"{} mappings {}.\n"
+"Total mappings now: {}\n"
+"Mode: {}"
 msgstr ""
+"Importazione del database riuscita!\n"
+"\n"
+"{} mappature {}.\n"
+"Totale mappature ora: {}\n"
+"Modalità: {}"
 
-#: plugin.py:3423 plugin.py:3765
-msgid "Press RED to select file"
-msgstr "Premere ROSSO per selezionare il file"
+msgid "Debug Mode"
+msgstr "Modalità debug"
 
-#: plugin.py:3444 plugin.py:7250
-#, python-format
-msgid "Error opening plugin information: %s"
-msgstr "Errore durante l'apertura delle informazioni del plugin: %s"
+msgid "Default Folder"
+msgstr "Cartella predefinita"
 
-#: plugin.py:3454
+msgid "Default folder for opening and saving M3U files"
+msgstr "Cartella predefinita per aprire e salvare i file M3U"
+
+msgid "Delete"
+msgstr "Elimina"
+
+msgid ""
+"Delete manual correction for:\n"
+"{}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+"Elimina correzione manuale per:\n"
+"{}\n"
+"\n"
+"Questa azione non può essere annullata."
+
+msgid ""
+"Delete manual mapping?\n"
+"\n"
+"Channel: {}\n"
+"Type: {}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+"Eliminare la mappatura manuale?\n"
+"\n"
+"Canale: {}\n"
+"Tipo: {}\n"
+"\n"
+"Questa azione non può essere annullata."
+
+msgid ""
+"Delete {} selected items?\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+"Eliminare {} elementi selezionati?\n"
+"\n"
+"Questa azione non può essere annullata."
+
+msgid "Deleted {} items"
+msgstr "{} elementi eliminati"
+
+msgid "Deleted {} items. No more duplicates."
+msgstr "Eliminati {} elementi. Non ci sono più duplicati."
+
+msgid "Deleted {} items. Still in selection mode."
+msgstr "{} elementi eliminati. Ancora in modalità selezione."
+
+msgid "Done"
+msgstr "Fatto"
+
+msgid "Duplicates"
+msgstr "Duplicati"
+
+msgid "EPG Coverage: {}/{} channels ({:.1f}%)"
+msgstr "Copertura EPG: {}/{} canali ({:.1f}%)"
+
+msgid "EPG assigned: {} | {}"
+msgstr "EPG assegnato: {} | {}"
+
+msgid "EPG cache cleared! {} entries removed"
+msgstr "Cache EPG cancellata! {} voci rimosse"
+
+msgid "EPG database reloaded successfully!"
+msgstr "Database EPG ricaricato con successo!"
+
+msgid "EPG mapper not available"
+msgstr "Mappatore EPG non disponibile"
+
+msgid "EPG mapper not initialized"
+msgstr "EPG mapper non inizializzato"
+
+msgid "EPG matching algorithm"
+msgstr "Metodo di abbinamento dell'EPG"
+
 msgid "EPGImport plugin not found"
 msgstr "Plugin EPGImport non trovato"
 
-#: plugin.py:3484
-#, python-brace-format
-"Removed {count} bouquet(s):\n"
-"{files}"
-msgstr ""
-"Rimossi {count} bouquet:\n"
-"{files}"
+msgid "EPGImporter"
+msgstr "EPGImporter"
 
-#: plugin.py:3489
-msgid "No M3UConverter bouquets found to remove."
-msgstr "Nessun bouquet M3UConverter trovato da rimuovere."
+msgid "EPGShare Mode"
+msgstr "Modalità EPGShare"
 
-#: plugin.py:3712
+msgid "Enable EPG"
+msgstr "Attiva EPG"
+
+msgid "Enable detailed logging"
+msgstr "Attiva il log dettagliato"
+
 msgid "Enigma2 Bouquet to Enigma2 Bouquet Conversion"
 msgstr "Converti da M3U in Enigma2 Bouquets"
 
-#: plugin.py:3713
-msgid "M3U to Enigma2 Bouquet Conversion"
-msgstr "Conversione da M3U in Enigma2 Bouquet"
-
-#: plugin.py:3714
 msgid "Enigma2 Bouquet to M3U Conversion"
 msgstr "Conversione da Enigma2 Bouquet in M3U"
 
-#: plugin.py:3715
-msgid "JSON to Enigma2 Bouquet Conversion"
-msgstr "Conversione da JSON in Enigma2 Bouquet"
+msgid "Enigma2 Bouquets to ➔ Enigma2 Bouquets"
+msgstr "Enigma2 Bouquets in ➔ Enigma2 Bouquets"
 
-#: plugin.py:3716
-msgid "JSON to M3U Conversion"
-msgstr "Conversione da JSON a M3U"
+msgid "Enigma2 Bouquets to ➔ M3U"
+msgstr "Enigma2 Bouquets in ➔ M3U"
 
-#: plugin.py:3717
-msgid "XSPF to M3U Playlist Conversion"
-msgstr "Conversione da XSPF in M3U"
+msgid "Error clearing EPG cache"
+msgstr "Errore durante la cancellazione della cache EPG"
 
-#: plugin.py:3718
-msgid "M3U to JSON Conversion"
-msgstr "Conversione da M3U in JSON"
+msgid "Error clearing database"
+msgstr "Errore durante la cancellazione del database"
 
-#: plugin.py:3736 plugin.py:4019 plugin.py:7176 plugin.py:7239
-msgid "Ready"
-msgstr "Pronto"
+msgid "Error deleting correction"
+msgstr "Errore durante l'eliminazione della correzione"
 
-#: plugin.py:3737 plugin.py:7170 plugin.py:7182 plugin.py:7191 plugin.py:7344
-msgid "Open File"
-msgstr "Apri File"
+msgid "Error deleting items"
+msgstr "Errore durante l'eliminazione degli elementi"
 
-#: plugin.py:3740 plugin.py:7173 plugin.py:7184 plugin.py:7193 plugin.py:7347
-msgid "Tools"
-msgstr "Strumenti"
+msgid "Error deleting mapping"
+msgstr "Errore durante l'eliminazione della mappatura"
 
-#: plugin.py:3756
-#, python-format
-msgid "Ready: Select the file from the %s you configured in settings."
-msgstr "Pronto: seleziona il file dal %s configurato nelle impostazioni."
+msgid "Error exporting database"
+msgstr "Errore durante l'esportazione del database"
 
-#: plugin.py:3762
-#, python-brace-format
-msgid "File loaded: {}"
-msgstr "File caricato: {}"
+msgid "Error finalizing import: {}"
+msgstr "Errore durante la finalizzazione dell'importazione: {}"
 
-#: plugin.py:3878
-#, python-format
+msgid "Error importing database: {}"
+msgstr "Errore durante l'importazione del database: {}"
+
+msgid "Error initiating service reload"
+msgstr "Errore durante l'avvio del ricaricamento del servizio"
+
+msgid "Error loading database"
+msgstr "Errore durante il caricamento del database"
+
+msgid ""
 "Error opening file browser:\n"
 "%s"
 msgstr ""
 "Impossibile aprire il file browser\n"
 "%s"
 
-#: plugin.py:3889
-msgid "No file selected for conversion"
-msgstr "Nessun file selezionato per la conversione %s"
+msgid "Error opening plugin information: %s"
+msgstr "Errore durante l'apertura delle informazioni del plugin: %s"
 
-#: plugin.py:3894 plugin.py:5219
-msgid "Convert TV to TV"
-msgstr "Converti Enigma2 Bouquets in Enigma2 Bouquets"
-
-#: plugin.py:3895 plugin.py:5220
-msgid "Convert M3U to TV"
-msgstr "Converti M3U in TV"
-
-#: plugin.py:3896 plugin.py:5221
-msgid "Convert TV to M3U"
-msgstr "Converti TV in M3U"
-
-#: plugin.py:3897 plugin.py:5222
-msgid "Convert JSON to TV"
-msgstr "Converti JSON in TV"
-
-#: plugin.py:3898 plugin.py:5223
-msgid "Convert JSON to M3U"
-msgstr "Converti JSON in M3U"
-
-#: plugin.py:3899 plugin.py:5224
-msgid "Convert XSPF to M3U"
-msgstr "Converti XSPF in M3U"
-
-#: plugin.py:3900 plugin.py:5225
-msgid "Convert M3U to JSON"
-msgstr "Converti M3U in JSON"
-
-#: plugin.py:3903 plugin.py:7171 plugin.py:7183 plugin.py:7192 plugin.py:7345
-msgid "Convert"
-msgstr "Converti"
-
-#: plugin.py:3905
-msgid "Conversion in progress..."
-msgstr "Conversione in corso..."
-
-#: plugin.py:3923
-msgid "Unsupported conversion type"
-msgstr "Tipo di conversione non supportato"
-
-#: plugin.py:3929 plugin.py:4405
-msgid "No conversion data available."
-msgstr "Nessun dato di conversione disponibile."
-
-#: plugin.py:3943
-msgid "Manual editing completed - ready for conversion"
-msgstr "Modifica manuale completata - pronto per la conversione"
-
-#: plugin.py:3975 plugin.py:5151 plugin.py:5349 plugin.py:5562
-msgid "No file selected"
-msgstr "Nessun file selezionato"
-
-#: plugin.py:3986
-msgid "Invalid .tv item format"
-msgstr "Formato file .tv non valido"
-
-#: plugin.py:3995
-msgid "Invalid .m3u item format"
-msgstr "Formato file .m3u non valido"
-
-#: plugin.py:3998
-#, python-format
-msgid "Playing: %s"
-msgstr "Riproduzione: %s"
-
-#: plugin.py:4064
-msgid "📋 Plugin Info"
-msgstr "📋 Informazioni sul plugin"
-
-#: plugin.py:4065
-msgid "📊 EPG Cache Statistics"
-msgstr "📊 Statistiche della cache EPG"
-
-#: plugin.py:4066
-msgid "💾 Create Backup"
-msgstr "💾 Crea backup"
-
-#: plugin.py:4067
-msgid "🔄 Reload EPG Database"
-msgstr "🔄 Ricarica il database EPG"
-
-#: plugin.py:4068
-msgid "🔄 Reload Services"
-msgstr "🔄 Ricarica Servizi"
-
-#: plugin.py:4069
-msgid "🧹 Clear EPG Cache"
-msgstr "🧹 Cancella la cache EPG"
-
-#: plugin.py:4070
-msgid "🗑️ Clear Log File"
-msgstr "🗑️ Cancella file di registro"
-
-#: plugin.py:4072
-msgid "🗃️ === Manual Database Management ==="
-msgstr "🗃️ === Gestione manuale del database ==="
-
-#: plugin.py:4073
-msgid "✏️ Open Database Editor"
-msgstr "✏️ Apri l'editor del database"
-
-#: plugin.py:4074
-msgid "👁️ View Manual Database"
-msgstr "👁️ Visualizza il database manuale"
-
-#: plugin.py:4075
-msgid "📝 Manual Match Editing"
-msgstr "📝 Modifica manuale delle Corrispondenze"
-
-#: plugin.py:4076
-msgid "📤 Export Manual Database"
-msgstr "📤 Esporta database manuale"
-
-#: plugin.py:4077
-msgid "📥 Import Manual Database"
-msgstr "📥 Importa database manuale"
-
-#: plugin.py:4078
-msgid "🧹 Clean Manual Database"
-msgstr "🧹 Pulisci database manuale"
-
-#: plugin.py:4121
-msgid "Advanced Tools Menu"
-msgstr "Menu Strumenti Avanzati"
-
-#: plugin.py:4150 plugin.py:4956
-msgid "EPG mapper not available"
-msgstr "Mappatore EPG non disponibile"
-
-#: plugin.py:4170
-msgid "No statistics available"
-msgstr "Nessuna statistica disponibile"
-
-#: plugin.py:4182
-"No conversion statistics available.\n"
-"Run a conversion first to see statistics."
+msgid ""
+"Error parsing JSON file. Please check the format.\n"
+"\n"
+"Error: %s"
 msgstr ""
-"Nessuna statistica di conversione disponibile.\n"
-"Esegui prima una conversione per visualizzare le statistiche."
+"Errore durante l'analisi del file JSON. Controllare il formato.\n"
+"\n"
+"Errore: %s"
 
-#: plugin.py:4190 plugin.py:4214
-#, python-brace-format
-msgid "📊 EPG STATISTICS - {}"
-msgstr "📊 STATISTICHE EPG - {}"
+msgid ""
+"Error parsing TV bouquet file:\n"
+"%s"
+msgstr ""
+"Errore durante l'analisi del file TV Bouquet:\n"
+"%s"
 
-#: plugin.py:4192
-msgid "No conversion statistics available."
-msgstr "Nessuna statistica di conversione disponibile."
+msgid "Error processing conversion result"
+msgstr "Errore durante l'avvio della conversione"
 
-#: plugin.py:4193
-msgid "Run a conversion first to see statistics."
-msgstr "Esegui prima una conversione per visualizzare le statistiche."
-
-#: plugin.py:4216
-#, python-brace-format
-msgid "🎯 TOTAL CHANNELS: {}"
-msgstr "🎯 CANALI TOTALI: {}"
-
-#: plugin.py:4217
-#, python-brace-format
-msgid "📈 EPG COVERAGE: {:.1f}%"
-msgstr "📈 COPERTURA EPG: {:.1f}%"
-
-#: plugin.py:4219
-msgid "🔧 MATCH BREAKDOWN:"
-msgstr "🔧 ANALISI CORRISPONDENZE::"
-
-#: plugin.py:4220
-#, python-brace-format
-msgid "• 🛰️ Rytec: {} ({:.1f}%)"
-msgstr "• 🛰️ Rytec: {} ({:.1f}%)"
-
-#: plugin.py:4221
-#, python-brace-format
-msgid "• 📡 DVB-S: {} ({:.1f}%)"
-msgstr "• 📡 DVB-S: {} ({:.1f}%)"
-
-#: plugin.py:4222
-#, python-brace-format
-msgid "• 📺 DVB-T: {} ({:.1f}%)"
-msgstr "• 📺 DVB-T: {} ({:.1f}%)"
-
-#: plugin.py:4223
-#, python-brace-format
-msgid "• 💾 Manual DB: {} ({:.1f}%)"
-msgstr "• 💾 DB manuale: {} ({:.1f}%)"
-
-#: plugin.py:4224
-#, python-brace-format
-msgid "• 🔌 IPTV Fallback: {} ({:.1f}%)"
-msgstr "• 🔌 IPTV Fallback: {} ({:.1f}%)"
-
-#: plugin.py:4241
-msgid "💾 CACHE PERFORMANCE:"
-msgstr "💾 PRESTAZIONI DELLA CACHE:"
-
-#: plugin.py:4242
-#, python-brace-format
-msgid "• Hit: {} ({:.1f}%)"
-msgstr "• Risultato: {} ({:.1f}%)"
-
-#: plugin.py:4243
-#, python-brace-format
-msgid "• Miss: {}"
-msgstr "• Mancanti: {}"
-
-#: plugin.py:4244
-#, python-brace-format
-msgid "• Size: {} entries"
-msgstr "• Dimensione: {} voci"
-
-#: plugin.py:4250
-msgid "🗄️ DATABASE INFO:"
-msgstr "🗄️ INFO DATABASE:"
-
-#: plugin.py:4251
-#, python-brace-format
-msgid "• Rytec: {} channels"
-msgstr "• Rytec: {} canali"
-
-#: plugin.py:4252
-#, python-brace-format
-msgid "• DVB: {} channels"
-msgstr "• DVB: {} canali"
-
-#: plugin.py:4253
-#, python-brace-format
-msgid "• Mode: {}"
-msgstr "• Modalità: {}"
-
-#: plugin.py:4285
-msgid "EPG database reloaded successfully!"
-msgstr "Database EPG ricaricato con successo!"
-
-#: plugin.py:4295
-msgid "Failed to initialize EPG mapper - check logs"
-msgstr "Impossibile inizializzare il mapper EPG: controllare i registri"
-
-#: plugin.py:4306
-#, python-brace-format
 msgid "Error reloading EPG database: {}"
 msgstr "Errore durante il ricaricamento del database EPG: {}"
 
-#: plugin.py:4320
-#, python-brace-format
-msgid "EPG cache cleared! {} entries removed"
-msgstr "Cache EPG cancellata! {} voci rimosse"
+msgid "Error saving imported database"
+msgstr "Errore durante il salvataggio del database importato"
 
-#: plugin.py:4330
-msgid "Error clearing EPG cache"
-msgstr "Errore durante la cancellazione della cache EPG"
+msgid "Error starting import: {}"
+msgstr "Errore durante l'avvio dell'importazione: {}"
 
-#: plugin.py:4337
-msgid "EPG mapper not initialized"
-msgstr "EPG mapper non inizializzato"
+msgid "Error undoing action"
+msgstr "Errore durante l'annullamento dell'azione"
 
-#: plugin.py:4348
-msgid "Backup created successfully!"
-msgstr "Backup creato con successo!"
+msgid "Error: Channel index out of range"
+msgstr "Errore: indice del canale fuori intervallo"
 
-#: plugin.py:4356
-#, python-brace-format
-msgid "Backup failed: {}"
-msgstr "Backup non riuscito: {}"
+msgid "Failed to initialize EPG mapper - check logs"
+msgstr "Impossibile inizializzare il mapper EPG: controllare i registri"
 
-#: plugin.py:4364
-msgid "Reloading services..."
-msgstr "Ricarica Servizi.."
+msgid "File loaded: {}"
+msgstr "File caricato: {}"
 
-#: plugin.py:4369
-msgid "Service reload initiated"
-msgstr "Ricaricamento del servizio avviato"
+msgid "File not found"
+msgstr "File non trovato"
 
-#: plugin.py:4375
-"Service reload command sent successfully.\n"
-"Bouquets should appear shortly."
+msgid "File write error: %s"
+msgstr "Errore di scrittura del file: %s"
+
+msgid "File: {}"
+msgstr "File: {}"
+
+msgid "Files larger than this will be sampled (1000 channels max)"
+msgstr "I file più grandi verranno letti solo in parte (massimo 1000 canali)"
+
+msgid "First select a match from the right list (use RIGHT arrow)"
+msgstr "Per prima cosa seleziona una corrispondenza dall'elenco a destra (usa la freccia DESTRA)"
+
+msgid "Found {} matches for: {} | Select and press OK"
+msgstr "Trovate {} corrispondenze per: {} | Seleziona e premi OK"
+
+msgid "Found {} matches so far for: {} | Searching..."
+msgstr "Trovate finora {} corrispondenze per: {} | Ricerca in corso..."
+
+msgid "Generate EPG data for bouquets"
+msgstr "Genera i dati EPG per i bouquet"
+
+msgid "Global similarity threshold for all matches (20-100%)"
+msgstr "Soglia di somiglianza globale per tutti gli abbinamenti (20-100%)"
+
+msgid "HDD Drive"
+msgstr "Disco fisso"
+
+msgid "Ignore DVB-T services on conversion"
+msgstr "Ignora i servizi DVB-T durante la conversione"
+
+msgid ""
+"Import file not found:\n"
+"{}"
 msgstr ""
-"Comando di ricarica del servizio inviato con successo.\n"
-"I bouquet dovrebbero apparire a breve."
+"File di importazione non trovato:\n"
+"{}"
 
-#: plugin.py:4389
-msgid "Error initiating service reload"
-msgstr "Errore durante l'avvio del ricaricamento del servizio"
+msgid "Import {} mappings from {}"
+msgstr "Importa {} mappature da {}"
 
-#: plugin.py:4438
-msgid "Manual database not available"
-msgstr "Database manuale non disponibile"
+msgid "Invalid .m3u item format"
+msgstr "Formato file .m3u non valido"
 
-#: plugin.py:4451
-msgid "No manual corrections found"
-msgstr "Nessuna correzione manuale trovata"
+msgid "Invalid .tv item format"
+msgstr "Formato file .tv non valido"
 
-#: plugin.py:4478
-msgid "✏️ Edit this mapping"
-msgstr "✏️ Modifica questa mappatura"
+msgid "Invalid XSPF file"
+msgstr "File XSPF non valido"
 
-#: plugin.py:4479
-msgid "🗑️ Delete this mapping"
-msgstr "🗑️ Elimina questa mappatura"
+msgid "Invalid database file structure"
+msgstr "Struttura del file di database non valida"
 
-#: plugin.py:4480 plugin.py:5095
-msgid "🔙 Back"
-msgstr "🔙 Torna"
+msgid "Invalid selection"
+msgstr "Selezione non valida"
 
-#: plugin.py:4501
-#, python-brace-format
-msgid "Action for: {}"
-msgstr "Azione per: {}"
+msgid "JSON to Enigma2 Bouquet Conversion"
+msgstr "Conversione da JSON in Enigma2 Bouquet"
 
-#: plugin.py:4508
-#, python-brace-format
+msgid "JSON to M3U Conversion"
+msgstr "Conversione da JSON a M3U"
+
+msgid "JSON to ➔ Enigma2 Bouquets"
+msgstr "JSON a ➔ Bouquets Enigma2"
+
+msgid "JSON to ➔ M3U"
+msgstr "Converti JSON in M3U"
+
+msgid "Language for EPG sources"
+msgstr "Lingua delle sorgenti EPG"
+
+msgid "Large file detected: {:.1f}MB. Processing first {} channels..."
+msgstr "Rilevato file di grandi dimensioni: {:.1f}MB. Elaborazione dei primi {} canali..."
+
+msgid "Large file threshold (MB)"
+msgstr "Soglia file grandi (MB)"
+
+msgid "Loaded first %d channels. Press Green to convert."
+msgstr "Caricati i primi %d canali. Premi Verde per convertire."
+
+msgid "Loading database..."
+msgstr "Caricamento database..."
+
+msgid "Log file cleared successfully"
+msgstr "File di registro cancellato correttamente"
+
+msgid "M3U to Enigma2 Bouquet Conversion"
+msgstr "Conversione da M3U in Enigma2 Bouquet"
+
+msgid "M3U to JSON Conversion"
+msgstr "Conversione da M3U in JSON"
+
+msgid "M3U to ➔ Enigma2 Bouquets"
+msgstr "M3U a ➔ Bouquets Enigma2"
+
+msgid "M3U to ➔ JSON"
+msgstr "Converti M3U in JSON"
+
 msgid "Manual Corrections ({} total)"
 msgstr "Correzioni manuali ({} totali)"
 
-#: plugin.py:4520
-#, python-brace-format
-"This will delete ALL manual corrections.\n"
-"\n"
-"Total corrections: {}\n"
-"This action cannot be undone.\n"
-"\n"
-"Are you sure?"
-msgstr ""
-"Questa operazione eliminerà TUTTE le correzioni manuali.\n"
-"\n"
-"Correzioni totali: {}\n"
-"Questa azione non può essere annullata.\n"
-"\n"
-"Sei sicuro?"
+msgid "Manual Database Editor"
+msgstr "Editor Database Manuale"
 
-#: plugin.py:4536
+msgid "Manual EPG Match Editor"
+msgstr "Editor Corrispondenze EPG manuale"
+
 msgid "Manual database cleared"
 msgstr "Database manuale cancellato"
 
-#: plugin.py:4544
-msgid "Error clearing database"
-msgstr "Errore durante la cancellazione del database"
-
-#: plugin.py:4572
-msgid "No manual corrections to export"
-msgstr "Nessuna correzione manuale da esportare"
-
-#: plugin.py:4608
-#, python-brace-format
+msgid ""
 "Manual database exported successfully!\n"
 "\n"
 "File: {}\n"
@@ -572,310 +560,416 @@ msgstr ""
 "Correzioni: {}\n"
 "Dimensione: {} byte"
 
-#: plugin.py:4632
-msgid "Error exporting database"
-msgstr "Errore durante l'esportazione del database"
+msgid "Manual database not available"
+msgstr "Database manuale non disponibile"
 
-#: plugin.py:4641
-msgid "Database Directory"
-msgstr "Elenco dei database"
+msgid "Manual editing completed"
+msgstr "Modifica manuale completata"
 
-#: plugin.py:4642
-msgid "Temporary Files"
-msgstr "File temporanei"
+msgid "Manual editing completed - ready for conversion"
+msgstr "Modifica manuale completata - pronto per la conversione"
 
-#: plugin.py:4673
-#, python-brace-format
+msgid "Mapping deleted successfully"
+msgstr "Mappatura cancellata con successo"
+
+msgid "Match Editor"
+msgstr "Editor di partite"
+
+msgid "Match reset for: {}"
+msgstr "Reimpostazione della corrispondenza per: {}"
+
+msgid "Max DVB entries scanned during automatic Match Edit (Slow down scanning)"
+msgstr "Numero massimo di voci DVB esaminate da Match Edit automatico (valori alti rallentano)"
+
+msgid "Max Rytec entries scanned during automatic Match Edit (Slow down scanning)"
+msgstr "Numero massimo di voci Rytec esaminate da Match Edit automatico (valori alti rallentano)"
+
+msgid "Maximum backup copies"
+msgstr "Numero massimo di copie di backup"
+
+msgid "Maximum manual corrections to save"
+msgstr "Numero massimo di correzioni manuali da salvare"
+
+msgid "Multiple Bouquets"
+msgstr "Bouquets Multipli"
+
+msgid "Network Storage"
+msgstr "Memoria Network"
+
+msgid "Next"
+msgstr "Successivo"
+
+msgid "No IPTV channels found in the bouquet"
+msgstr "Nessun canale IPTV trovato nel bouquet"
+
+msgid "No M3UConverter bouquets found to remove."
+msgstr "Nessun bouquet M3UConverter trovato da rimuovere."
+
+msgid "No MANUAL changes to save"
+msgstr "Nessuna modifica MANUALE da salvare"
+
+msgid "No MANUAL corrections saved"
+msgstr "Nessuna correzione MANUALE salvata"
+
+msgid "No actions to undo"
+msgstr "Nessuna azione da annullare"
+
+msgid "No channels available"
+msgstr "Nessun canale disponibile"
+
+msgid "No channels loaded. Please select a valid TV bouquet file."
+msgstr "Nessun canale caricato. Seleziona un file bouquet TV valido."
+
+msgid "No conversion data available."
+msgstr "Nessun dato di conversione disponibile."
+
+msgid "No conversion data available. Please run a conversion first."
+msgstr "Nessun dato di conversione disponibile. Eseguire prima una conversione."
+
+msgid "No conversion statistics available."
+msgstr "Nessuna statistica di conversione disponibile."
+
+msgid ""
+"No conversion statistics available.\n"
+"Run a conversion first to see statistics."
+msgstr ""
+"Nessuna statistica di conversione disponibile.\n"
+"Esegui prima una conversione per visualizzare le statistiche."
+
+msgid ""
 "No database files found in:\n"
 "{}"
 msgstr ""
 "Nessun file database trovato in:\n"
 "{}"
 
-#: plugin.py:4708
-msgid "🔙 Back to locations"
-msgstr "🔙 Torna alle posizioni"
+msgid "No duplicates available for selection"
+msgstr "Nessun duplicato disponibile per la selezione"
 
-#: plugin.py:4722
-#, python-brace-format
-msgid "Select file to import from {}"
-msgstr "Seleziona il file da importare da {}"
+msgid "No duplicates found"
+msgstr "Nessun duplicato trovato"
 
-#: plugin.py:4727
-msgid "🔙 Back to Tools"
-msgstr "🔙 Torna agli Strumenti"
+msgid "No duplicates found in the database"
+msgstr "Nessun duplicato nel database"
 
-#: plugin.py:4738
-msgid "Select import location"
-msgstr "Seleziona la posizione di importazione"
+msgid "No file selected"
+msgstr "Nessun file selezionato"
 
-#: plugin.py:4748
-#, python-brace-format
-msgid "Error starting import: {}"
-msgstr "Errore durante l'avvio dell'importazione: {}"
+msgid "No file selected for conversion"
+msgstr "Nessun file selezionato per la conversione"
 
-#: plugin.py:4760
-msgid "Log file cleared successfully"
-msgstr "File di registro cancellato correttamente"
+msgid "No items selected for deletion"
+msgstr "Nessun file selezionato per l'eliminazione"
 
-#: plugin.py:4835
-#, python-brace-format
-"Delete manual correction for:\n"
-"{}\n"
-"\n"
-"This action cannot be undone."
-msgstr ""
-"Elimina correzione manuale per:\n"
-"{}\n"
-"\n"
-"Questa azione non può essere annullata."
+msgid "No manual corrections found"
+msgstr "Nessuna correzione manuale trovata"
 
-#: plugin.py:4846
-msgid "Error deleting correction"
-msgstr "Errore durante l'eliminazione della correzione"
+msgid "No manual corrections to export"
+msgstr "Nessuna correzione manuale da esportare"
 
-#: plugin.py:4924
-#, python-brace-format
-"Import file not found:\n"
-"{}"
-msgstr ""
-"File di importazione non trovato:\n"
-"{}"
+msgid "No mappings available"
+msgstr "Nessuna mappatura disponibile"
 
-#: plugin.py:4938
-msgid "Invalid database file structure"
-msgstr "Struttura del file di database non valida"
+msgid "No matches found - try different search"
+msgstr "Nessuna corrispondenza trovata - prova una ricerca diversa"
 
-#: plugin.py:4965
-#, python-brace-format
-msgid "Error importing database: {}"
-msgstr "Errore durante l'importazione del database: {}"
+msgid "No matches found for: {}"
+msgstr "Nessuna corrispondenza trovata per: {}"
 
-#: plugin.py:4986
-msgid "replaced"
-msgstr "sostituito"
+msgid "No statistics available"
+msgstr "Nessuna statistica disponibile"
 
-#: plugin.py:4992
-msgid "merged"
-msgstr "unito"
-
-#: plugin.py:5005
-#, python-brace-format
-"Database import successful!\n"
-"\n"
-"{} mappings {}.\n"
-"Total mappings now: {}\n"
-"Mode: {}"
-msgstr ""
-"Importazione del database riuscita!\n"
-"\n"
-"{} mappature {}.\n"
-"Totale mappature ora: {}\n"
-"Modalità: {}"
-
-#: plugin.py:5023
-msgid "Error saving imported database"
-msgstr "Errore durante il salvataggio del database importato"
-
-#: plugin.py:5032
-#, python-brace-format
-msgid "Error finalizing import: {}"
-msgstr "Errore durante la finalizzazione dell'importazione: {}"
-
-#: plugin.py:5044
-msgid "📊 IMPORT PREVIEW"
-msgstr "📊 ANTEPRIMA IMPORTAZIONE"
-
-#: plugin.py:5045
-#, python-brace-format
-msgid "File: {}"
-msgstr "File: {}"
-
-#: plugin.py:5047
-msgid "📈 Statistics:"
-msgstr "📈 Statistiche:"
-
-#: plugin.py:5048
-#, python-brace-format
-msgid "• Total in import file: {}"
-msgstr "• Totale nel file di importazione: {}"
-
-#: plugin.py:5049
-#, python-brace-format
-msgid "• New mappings: {}"
-msgstr "• Nuove mappature: {}"
-
-#: plugin.py:5050
-#, python-brace-format
-msgid "• Duplicate mappings: {}"
-msgstr "• Mappature duplicate: {}"
-
-#: plugin.py:5051
-#, python-brace-format
-msgid "• Current total: {}"
-msgstr "• Totale attuale: {}"
-
-#: plugin.py:5053
-#, python-brace-format
-msgid "🆕 New mappings ({}):"
-msgstr "🆕 Nuove mappature ({}):"
-
-#: plugin.py:5065
-#, python-brace-format
-msgid "🔄 Duplicates ({}):"
-msgstr "🔄 Duplicati ({}):"
-
-#: plugin.py:5092
-#, python-brace-format
-msgid "🔄 Replace All ({} mappings)"
-msgstr "🔄 Sostituisci tutto ({} mappature)"
-
-#: plugin.py:5093
-msgid "➕ Merge (keep both)"
-msgstr "➕ Unisci (mantieni entrambi)"
-
-#: plugin.py:5094
-msgid "📊 Preview Changes"
-msgstr "📊 Anteprima delle modifiche"
-
-#: plugin.py:5113
-#, python-brace-format
-msgid "Import {} mappings from {}"
-msgstr "Importa {} mappature da {}"
-
-#: plugin.py:5135
-msgid "Invalid selection"
-msgstr "Selezione non valida"
-
-#: plugin.py:5145
-msgid "Processing selection..."
-msgstr "Elaborazione della selezione..."
-
-#: plugin.py:5162
-msgid "File not found"
-msgstr "File non trovato"
-
-#: plugin.py:5228
-msgid "Ready to convert"
-msgstr "Pronto per la conversione"
-
-#: plugin.py:5232
-msgid "Match Editor"
-msgstr "Editor di partite"
-
-#: plugin.py:5236
-#, python-format
-msgid "Loaded first %d channels. Press Green to convert."
-msgstr "Caricati i primi %d canali. Premi Verde per convertire."
-
-#: plugin.py:5296
-#, python-brace-format
-msgid "Large file detected: {:.1f}MB. Processing first {} channels..."
-msgstr ""
-"Rilevato file di grandi dimensioni: {:.1f}MB. Elaborazione dei primi {} "
-"canali..."
-
-#: plugin.py:5581
-msgid "No IPTV channels found in the bouquet"
-msgstr "Nessun canale IPTV trovato nel bouquet"
-
-#: plugin.py:5602
-#, python-format
-"Error parsing TV bouquet file:\n"
-"%s"
-msgstr ""
-"Errore durante l'analisi del file TV Bouquet:\n"
-"%s"
-
-#: plugin.py:5757
-#, python-format
-"Error parsing JSON file. Please check the format.\n"
-"\n"
-"Error: %s"
-msgstr ""
-"Errore durante l'analisi del file JSON. Controllare il formato.\n"
-"\n"
-"Errore: %s"
-
-#: plugin.py:6162 plugin.py:6201 plugin.py:6275 plugin.py:6490 plugin.py:6578
-#: plugin.py:6665 plugin.py:6714
-msgid "Conversion already in progress"
-msgstr "Conversione già in corso"
-
-#: plugin.py:6190 plugin.py:6264 plugin.py:6479 plugin.py:6571 plugin.py:6658
-#: plugin.py:6703 plugin.py:6785
-msgid "Cancel"
-msgstr "Annulla"
-
-#: plugin.py:6230 plugin.py:6532 plugin.py:6628
-#, python-brace-format
-msgid "Converting: {name} ({percent}%)"
-msgstr "Conversione: {name} ({percent}%)"
-
-#: plugin.py:6239
-#, python-format
-msgid "File write error: %s"
-msgstr "Errore di scrittura del file: %s"
-
-#: plugin.py:6241
-#, python-format
-msgid "tv_to_m3u Conversion error: %s"
-msgstr "errore di conversione TVM3U: %s"
-
-#: plugin.py:6284
-msgid "No channels loaded. Please select a valid TV bouquet file."
-msgstr "Nessun canale caricato. Seleziona un file bouquet TV valido."
-
-#: plugin.py:6417
-#, python-brace-format
-msgid "Converting: {} ({}%)"
-msgstr "Conversione: {} ({}%)"
-
-#: plugin.py:6679
 msgid "No valid channels found in the JSON file"
 msgstr "Nessun canale valido trovato nel file JSON"
 
-#: plugin.py:6752
-#, python-brace-format
-msgid "Converting: {title} ({percent}%)"
-msgstr "Conversione: {title} ({percent}%)"
+msgid "Only DTT"
+msgstr "Solo DTT"
 
-#: plugin.py:6762
-msgid "Invalid XSPF file"
-msgstr "File XSPF non valido"
+msgid "Only DVB"
+msgstr "Solo  DVB"
 
-#: plugin.py:6764
-#, python-format
-msgid "XSPF conversion error: %s"
-msgstr "Errore di conversione XSPF: %s"
+msgid "Only Rytec"
+msgstr "Solo Rytec"
 
-#: plugin.py:6824 plugin.py:6853
-msgid "Manual editing completed"
-msgstr "Modifica manuale completata"
+msgid "Open File"
+msgstr "Apri File"
 
-#: plugin.py:6869
-msgid "Conversion failed: Invalid result"
-msgstr "Conversione fallita: risultato non valido"
+msgid "Open manual editor after conversion"
+msgstr "Apre l'editor manuale dopo la conversione"
 
-#: plugin.py:6935
+msgid "Playback error"
+msgstr "Errore di riproduzione"
+
+msgid "Playing: %s"
+msgstr "Riproduzione: %s"
+
+msgid "Please select a channel first"
+msgstr "Seleziona prima un canale"
+
+msgid "Please select a mapping (not a group header)"
+msgstr "Seleziona una mappatura (non un'intestazione di gruppo)"
+
+msgid "Please select a mapping to delete"
+msgstr "Seleziona una mappatura da eliminare"
+
+msgid "Please select a valid match from the right list"
+msgstr "Seleziona una corrispondenza valida dall'elenco a destra"
+
+msgid "Plugin Information"
+msgstr "Informazioni sul Plugin"
+
+msgid "Position in channel list"
+msgstr "Posizione nella lista canali"
+
+msgid "Press RED to select file"
+msgstr "Premere ROSSO per selezionare il file"
+
+msgid "Prev"
+msgstr "Precedente"
+
+msgid "Processing selection..."
+msgstr "Elaborazione della selezione..."
+
+msgid "Ready"
+msgstr "Pronto"
+
+msgid "Ready for next operation"
+msgstr "Pronto per la prossima operazione"
+
+msgid "Ready to convert"
+msgstr "Pronto per la conversione"
+
+msgid "Ready: Select the file from the %s you configured in settings."
+msgstr "Pronto: seleziona il file dal %s configurato nelle impostazioni."
+
+msgid "Reloading services..."
+msgstr "Ricarica Servizi.."
+
+msgid "Remove Bouquets"
+msgstr "Rimuovere Bouquet"
+
+msgid "Remove M3U Bouquets"
+msgstr "Rimuovere Bouquets M3U"
+
+msgid ""
+"Removed {count} bouquet(s):\n"
+"{files}"
+msgstr ""
+"Rimossi {count} bouquet:\n"
+"{files}"
+
+msgid "Reset"
+msgstr "Ripristina"
+
+msgid "Run a conversion first to see statistics."
+msgstr "Esegui prima una conversione per visualizzare le statistiche."
+
+msgid "SELECTION MODE: {} items selected"
+msgstr "MODALITÀ DI SELEZIONE: {} elementi selezionati"
+
+msgid "Save All"
+msgstr "Salva tutto"
+
+msgid "Save error"
+msgstr "Errore di salvataggio"
+
+msgid "Saved {} MANUAL corrections"
+msgstr "Salvate {} correzioni manuali"
+
+msgid "Searching matches for: {}..."
+msgstr "Ricerca corrispondenze per: {}..."
+
+msgid "Select"
+msgstr "Seleziona"
+
+msgid "Select a channel to correct the match"
+msgstr "Seleziona un canale per correggere la corrispondenza"
+
+msgid "Select a channel to edit (use OK or RIGHT to go to matches)"
+msgstr "Seleziona un canale da modificare (usa OK o DESTRA per andare alle corrispondenze)"
+
+msgid "Select a match and press OK to assign"
+msgstr "Seleziona una corrispondenza e premi OK per assegnarla"
+
+msgid "Select databases for channel matching"
+msgstr "Scegli i database per abbinare i canali"
+
+msgid "Select file to import from {}"
+msgstr "Seleziona il file da importare da {}"
+
+msgid "Select import location"
+msgstr "Seleziona la posizione di importazione"
+
+msgid "Selection mode active. Select items with OK"
+msgstr "Modalità di selezione attiva. Selezionare gli elementi con OK"
+
+msgid "Selection mode off"
+msgstr "Modalità di selezione disattivata"
+
+msgid "Selection mode: Select items with OK"
+msgstr "Modalità di selezione: selezionare gli elementi con OK"
+
+msgid ""
+"Service reload command sent successfully.\n"
+"Bouquets should appear shortly."
+msgstr ""
+"Comando di ricarica del servizio inviato con successo.\n"
+"I bouquet dovrebbero apparire a breve."
+
+msgid "Service reload initiated"
+msgstr "Ricaricamento del servizio avviato"
+
+msgid "Similarity threshold for DVB matches (20-100%)"
+msgstr "Soglia di somiglianza per gli abbinamenti DVB (20-100%)"
+
+msgid "Similarity threshold for Rytec matches (20-100%)"
+msgstr "Soglia di somiglianza per gli abbinamenti Rytec (20-100%)"
+
+msgid "Single Bouquet"
+msgstr "Bouquet Singolo"
+
+msgid "Standard Mode"
+msgstr "Modalità Standard"
+
+msgid "Stopped"
+msgstr "Fermato"
+
+msgid "Temporary"
+msgstr "Temp"
+
+msgid "Temporary Files"
+msgstr "File temporanei"
+
+msgid ""
+"This will delete ALL manual corrections.\n"
+"\n"
+"Total corrections: {}\n"
+"This action cannot be undone.\n"
+"\n"
+"Are you sure?"
+msgstr ""
+"Questa operazione eliminerà TUTTE le correzioni manuali.\n"
+"\n"
+"Correzioni totali: {}\n"
+"Questa azione non può essere annullata.\n"
+"\n"
+"Sei sicuro?"
+
+msgid "Tools"
+msgstr "Strumenti"
+
+msgid "Top"
+msgstr "In Alto"
+
+msgid "USB Drive"
+msgstr "Unità USB"
+
+msgid "Undo"
+msgstr "Annulla"
+
+msgid "Undo: Restored previous state for {}"
+msgstr "Annulla: ripristinato lo stato precedente per {}"
+
+msgid "Universal Converter"
+msgstr "Convertitore Universale"
+
 msgid "Unknown error"
 msgstr "Errore Sconosciuto"
 
-#: plugin.py:6939
-#, python-brace-format
-msgid "Conversion failed: {}"
-msgstr "Conversione fallita: {}"
+msgid "Unsupported conversion type"
+msgstr "Tipo di conversione non supportato"
 
-#: plugin.py:6945
-msgid "Conversion completed"
-msgstr "Conversione completata"
+msgid "Use saved manual corrections"
+msgstr "Usa le correzioni manuali salvate"
 
-#: plugin.py:6954
-msgid "Error processing conversion result"
-msgstr "Errore durante l'avvio della conversione"
+msgid "We're ready: what do you want to do?"
+msgstr "Siamo pronti: cosa vuoi fare?"
 
-#: plugin.py:6971
-#, python-brace-format
+msgid "XSPF conversion error: %s"
+msgstr "Errore di conversione XSPF: %s"
+
+msgid "XSPF to M3U Playlist Conversion"
+msgstr "Conversione da XSPF in M3U"
+
+msgid "XSPF to ➔ M3U Playlist"
+msgstr "XSPF a ➔ M3U Playlist"
+
+msgid ""
+"You have unsaved changes in the database.\n"
+"\n"
+"Do you want to save before closing?"
+msgstr ""
+"Ci sono modifiche non salvate nel database.\n"
+"\n"
+"Vuoi salvare prima di chiudere?"
+
+msgid ""
+"You have unsaved manual changes.\n"
+"\n"
+"Do you want to save before closing?"
+msgstr ""
+"Hai modifiche manuali non salvate.\n"
+"\n"
+"Vuoi salvare prima di chiudere?"
+
+msgid "merged"
+msgstr "unito"
+
+msgid "replaced"
+msgstr "sostituito"
+
+msgid "tv_to_m3u Conversion error: %s"
+msgstr "errore di conversione TVM3U: %s"
+
+msgid "• Current total: {}"
+msgstr "• Totale attuale: {}"
+
+msgid "• DVB: {} channels"
+msgstr "• DVB: {} canali"
+
+msgid "• Duplicate mappings: {}"
+msgstr "• Mappature duplicate: {}"
+
+msgid "• Hit: {} ({:.1f}%)"
+msgstr "• Risultato: {} ({:.1f}%)"
+
+msgid "• Miss: {}"
+msgstr "• Mancanti: {}"
+
+msgid "• Mode: {}"
+msgstr "• Modalità: {}"
+
+msgid "• New mappings: {}"
+msgstr "• Nuove mappature: {}"
+
+msgid "• Rytec: {} channels"
+msgstr "• Rytec: {} canali"
+
+msgid "• Size: {} entries"
+msgstr "• Dimensione: {} voci"
+
+msgid "• Total in import file: {}"
+msgstr "• Totale nel file di importazione: {}"
+
+msgid "• 💾 Manual DB: {} ({:.1f}%)"
+msgstr "• 💾 DB manuale: {} ({:.1f}%)"
+
+msgid "• 📡 DVB-S: {} ({:.1f}%)"
+msgstr "• 📡 DVB-S: {} ({:.1f}%)"
+
+msgid "• 📺 DVB-T: {} ({:.1f}%)"
+msgstr "• 📺 DVB-T: {} ({:.1f}%)"
+
+msgid "• 🔌 IPTV Fallback: {} ({:.1f}%)"
+msgstr "• 🔌 IPTV Fallback: {} ({:.1f}%)"
+
+msgid "• 🛰️ Rytec: {} ({:.1f}%)"
+msgstr "• 🛰️ Rytec: {} ({:.1f}%)"
+
+msgid "⏱️ Conversion type: {}"
+msgstr "⏱️Tipo di Conversione: {}"
+
+msgid ""
 "✅ CONVERSION COMPLETED SUCCESSFULLY\n"
 "\n"
 "📁 Bouquet: {}\n"
@@ -892,520 +986,170 @@ msgstr ""
 "\n"
 "Premi OK per continuare"
 
-#: plugin.py:6991
-msgid "🎯 CONVERSION COMPLETE"
-msgstr "🎯 CONVERSIONE COMPLETATA"
-
-#: plugin.py:7019
-#, python-brace-format
-msgid "📊 Total channels in file: {}"
-msgstr "📊 Numero totale di canali nel file: {}"
-
-#: plugin.py:7020
-#, python-brace-format
-msgid "✅ Valid channels processed: {}"
-msgstr "✅ Canali validi elaborati: {}"
-
-#: plugin.py:7023
-#, python-brace-format
-msgid "🚫 Skipped channels: {}"
-msgstr "🚫 Canali saltati: {}"
-
-#: plugin.py:7025 plugin.py:7084
-#, python-brace-format
-msgid "🎯 Effective EPG matches: {}"
-msgstr "🎯 Corrispondenze EPG efficaci: {}"
-
-#: plugin.py:7026 plugin.py:7085
-#, python-brace-format
-msgid "📈 EFFECTIVE EPG coverage: {}"
-msgstr "📈 Copertura EPG EFFICACE: {}"
-
-#: plugin.py:7030
-#, python-brace-format
-msgid "✏️ Manual edits applied: {}"
-msgstr "✏️ Modifiche manuali applicate: {}"
-
-#: plugin.py:7031
-#, python-brace-format
-msgid "🕒 Edited at: {}"
-msgstr "🕒 Modificato alle: {}"
-
-#: plugin.py:7043
-#, python-brace-format
-msgid "🗄️ Database mode: {}"
-msgstr "🗄️ Modalità database: {}"
-
-#: plugin.py:7056 plugin.py:7063 plugin.py:7074
-#, python-brace-format
-msgid "🛰️ Rytec EPG matches: {}"
-msgstr "🛰️ Corrispondenze Rytec EPG: {}"
-
-#: plugin.py:7057 plugin.py:7064 plugin.py:7069
-#, python-brace-format
-msgid "📺 DVB EPG matches: {}"
-msgstr "📺 Corrispondenze EPG DVB: {}"
-
-#: plugin.py:7058 plugin.py:7079
-#, python-brace-format
-msgid "📡 DVB-T EPG matches: {}"
-msgstr "📡 Corrispondenze EPG DVB-T: {}"
-
-#: plugin.py:7059 plugin.py:7065 plugin.py:7070 plugin.py:7075 plugin.py:7080
-#, python-brace-format
-msgid "🔌 Fallback (no EPG): {}"
-msgstr "🔌 Fallback (senza EPG): {}"
-
-#: plugin.py:7086
-#, python-brace-format
-msgid "   (Based on selected database mode: {})"
-msgstr " (In base alla modalità di database selezionata: {})"
-
-#: plugin.py:7099
-#, python-brace-format
-msgid "💾 Cache efficiency: {}"
-msgstr "💾 Efficienza della cache: {}"
-
-#: plugin.py:7100
-#, python-brace-format
-msgid "🔍 Cache size: {} entries"
-msgstr "🔍 Dimensione cache: {} voci"
-
-#: plugin.py:7101
-#, python-brace-format
-msgid "🗄️ Rytec channels in DB: {}"
-msgstr "🗄️ Canali Rytec nel DB: {}"
-
-#: plugin.py:7102
-#, python-brace-format
-msgid "📡 DVB channels in DB: {}"
-msgstr "📡 Canali DVB nel DB: {}"
-
-#: plugin.py:7110
-#, python-brace-format
-msgid "💾 Output file: {}"
-msgstr "💾 File di output:  {}"
-
-#: plugin.py:7111
-#, python-brace-format
-msgid "📁 File size: {}"
-msgstr "📁 Dimensione del file: {}"
-
-#: plugin.py:7119
-#, python-brace-format
-msgid "💾 Manual DB matches: {}"
-msgstr "💾 Corrispondenze manuali del DB: {}"
-
-#: plugin.py:7120
-msgid "   (Reused previous manual corrections)"
-msgstr " (Riutilizzate le precedenti correzioni manuali)"
-
-#: plugin.py:7126
-#, python-brace-format
-msgid "⏱️ Conversion type: {}"
-msgstr "⏱️Tipo di Conversione: {}"
-
-#: plugin.py:7127
-#, python-brace-format
-msgid "🕒 Completed at: {}"
-msgstr "🕒 Completato alle: {}"
-
-#: plugin.py:7128
 msgid "✅ Status: Completed successfully"
 msgstr "✅ Stato: Completato con successo"
 
-#: plugin.py:7133
+msgid "✅ Valid channels processed: {}"
+msgstr "✅ Canali validi elaborati: {}"
+
+msgid "✏️ Edit this mapping"
+msgstr "✏️ Modifica questa mappatura"
+
+msgid "✏️ Manual edits applied: {}"
+msgstr "✏️ Modifiche manuali applicate: {}"
+
+msgid "✏️ Open Database Editor"
+msgstr "✏️ Apri l'editor del database"
+
 msgid "❌ Error generating statistics"
 msgstr "❌ Errore durante la generazione delle statistiche"
 
-#: plugin.py:7147
-msgid "Cancelling..."
-msgstr "Annullamento..."
-
-#: plugin.py:7148
-msgid "Stopped"
-msgstr "Fermato"
-
-#: plugin.py:7149
-msgid "Cancelling conversion..."
-msgstr "Annullamento della conversione in corso..."
-
-#: plugin.py:7157 plugin.py:7185
-msgid "Conversion cancelled"
-msgstr "Conversione fallita"
-
-#: plugin.py:7194
-#, python-format
-msgid "Conversion error: %s"
-msgstr "Errore di conversione: %s"
-
-#: plugin.py:7230
-msgid "Playback error"
-msgstr "Errore di riproduzione"
-
-#: plugin.py:7279
-msgid "No conversion data available. Please run a conversion first."
-msgstr ""
-"Nessun dato di conversione disponibile. Eseguire prima una conversione."
-
-#: plugin.py:7343
-msgid "Ready for next operation"
-msgstr "Pronto per la prossima operazione"
-
-#: plugin.py:7669
-msgid "Manual EPG Match Editor"
-msgstr "Editor Corrispondenze EPG manuale"
-
-#: plugin.py:7672
-msgid "Select a channel to correct the match"
-msgstr "Seleziona un canale per correggere la corrispondenza"
-
-#: plugin.py:7674
-msgid "Save All"
-msgstr "Salva tutto"
-
-#: plugin.py:7675
-msgid "Undo"
-msgstr "Annulla"
-
-#: plugin.py:7676
-msgid "Reset"
-msgstr "Ripristina"
-
-#: plugin.py:7816
-msgid "No MANUAL changes to save"
-msgstr "Nessuna modifica MANUALE da salvare"
-
-#: plugin.py:7828
-#, python-brace-format
-msgid "Saved {} MANUAL corrections"
-msgstr "Salvate {} correzioni manuali"
-
-#: plugin.py:7837
-msgid "No MANUAL corrections saved"
-msgstr "Nessuna correzione MANUALE salvata"
-
-#: plugin.py:7842
-msgid "Save error"
-msgstr "Errore di salvataggio"
-
-#: plugin.py:8033
-"You have unsaved manual changes.\n"
-"\n"
-"Do you want to save before closing?"
-msgstr ""
-"Hai modifiche manuali non salvate.\n"
-"\n"
-"Vuoi salvare prima di chiudere?"
-
-#: plugin.py:8154
-#, python-brace-format
-msgid "EPG Coverage: {}/{} channels ({:.1f}%)"
-msgstr "Copertura EPG: {}/{} canali ({:.1f}%)"
-
-#: plugin.py:8181
-#, python-brace-format
-msgid "Channel: {} | {} | Match: {} | Press RIGHT for matches"
-msgstr ""
-"Canale: {} | {} | Corrispondenza: {} | Premi DESTRA per le corrispondenze"
-
-#: plugin.py:8199 plugin.py:8509
-#, python-brace-format
-msgid "Searching matches for: {}..."
-msgstr "Ricerca corrispondenze per: {}..."
-
-#: plugin.py:8502
-#, python-brace-format
-msgid "Found {} matches for: {} | Select and press OK"
-msgstr "Trovate {} corrispondenze per: {} | Seleziona e premi OK"
-
-#: plugin.py:8504
-#, python-brace-format
-msgid "No matches found for: {}"
-msgstr "Nessuna corrispondenza trovata per: {}"
-
-#: plugin.py:8507
-#, python-brace-format
-msgid "Found {} matches so far for: {} | Searching..."
-msgstr "Trovate finora {} corrispondenze per: {} | Ricerca in corso..."
-
-#: plugin.py:8600
-msgid "First select a match from the right list (use RIGHT arrow)"
-msgstr ""
-"Per prima cosa seleziona una corrispondenza dall'elenco a destra (usa la "
-"freccia DESTRA)"
-
-#: plugin.py:8606
-msgid "Please select a valid match from the right list"
-msgstr "Seleziona una corrispondenza valida dall'elenco a destra"
-
-#: plugin.py:8655
-#, python-brace-format
-msgid "EPG assigned: {} | {}"
-msgstr "EPG assegnato: {} | {}"
-
-#: plugin.py:8685
-msgid "No actions to undo"
-msgstr "Nessuna azione da annullare"
-
-#: plugin.py:8708
-#, python-brace-format
-msgid "Undo: Restored previous state for {}"
-msgstr "Annulla: ripristinato lo stato precedente per {}"
-
-#: plugin.py:8714
-msgid "Error: Channel index out of range"
-msgstr "Errore: indice del canale fuori intervallo"
-
-#: plugin.py:8718
-msgid "Error undoing action"
-msgstr "Errore durante l'annullamento dell'azione"
-
-#: plugin.py:8761
-#, python-brace-format
-msgid "Match reset for: {}"
-msgstr "Reimpostazione della corrispondenza per: {}"
-
-#: plugin.py:8795
-msgid "Select a channel to edit (use OK or RIGHT to go to matches)"
-msgstr ""
-"Seleziona un canale da modificare (usa OK o DESTRA per andare alle "
-"corrispondenze)"
-
-#: plugin.py:8800
-msgid "No channels available"
-msgstr "Nessun canale disponibile"
-
-#: plugin.py:8804
-msgid "Please select a channel first"
-msgstr "Seleziona prima un canale"
-
-#: plugin.py:8818
-msgid "Select a match and press OK to assign"
-msgstr "Seleziona una corrispondenza e premi OK per assegnarla"
-
-#: plugin.py:8820
-msgid "No matches found - try different search"
-msgstr "Nessuna corrispondenza trovata - prova una ricerca diversa"
-
-#: plugin.py:8938
-msgid "Manual Database Editor"
-msgstr "Editor Database Manuale"
-
-#: plugin.py:8941
-msgid "Loading database..."
-msgstr "Caricamento database..."
-
-#: plugin.py:8944
-msgid "Delete"
-msgstr "Elimina"
-
-#: plugin.py:8945 plugin.py:9083
-msgid "Duplicates"
-msgstr "Duplicati"
-
-#: plugin.py:8986 plugin.py:9162 plugin.py:9227
-msgid "No duplicates found"
-msgstr "Nessun duplicato trovato"
-
-#: plugin.py:8994 plugin.py:9033 plugin.py:9264
-msgid "Done"
-msgstr "Fatto"
-
-#: plugin.py:8995
-msgid "Selection mode active. Select items with OK"
-msgstr "Modalità di selezione attiva. Selezionare gli elementi con OK"
-
-#: plugin.py:9004
-msgid "Error loading database"
-msgstr "Errore durante il caricamento del database"
-
-#: plugin.py:9026
-msgid "No duplicates available for selection"
-msgstr "Nessun duplicato disponibile per la selezione"
-
-#: plugin.py:9034
-msgid "Selection mode: Select items with OK"
-msgstr "Modalità di selezione: selezionare gli elementi con OK"
-
-#: plugin.py:9045
-msgid "Selection mode off"
-msgstr "Modalità di selezione disattivata"
-
-#: plugin.py:9064
-msgid "No mappings available"
-msgstr "Nessuna mappatura disponibile"
-
-#: plugin.py:9108
-msgid "No duplicates found in the database"
-msgstr "Nessun duplicato nel database"
-
-#: plugin.py:9170
-msgid ">>> SELECTION MODE - Select items with OK"
-msgstr ">>> MODALITÀ DI SELEZIONE - Seleziona gli elementi con OK"
-
-#: plugin.py:9171
-#, python-brace-format
-msgid ">>> {} duplicate groups, {} total mappings"
-msgstr ">>> {} gruppi duplicati, {} mappature totali"
-
-#: plugin.py:9173
-msgid ">>> DUPLICATES VIEW"
-msgstr ">>> VISUALIZZAZIONE DUPLICATI"
-
-#: plugin.py:9174
-#, python-brace-format
-msgid ">>> {} groups, {} mappings total"
-msgstr ">>> {} gruppi, {} mappature totali"
-
-#: plugin.py:9181
-#, python-brace-format
-msgid "--- {} ({} duplicates) ---"
-msgstr "--- {} ({} duplicati) ---"
-
-#: plugin.py:9208
-msgid "All Mappings"
-msgstr "Mappature"
-
-#: plugin.py:9215
-#, python-brace-format
-msgid "SELECTION MODE: {} items selected"
-msgstr "MODALITÀ DI SELEZIONE: {} elementi selezionati"
-
-#: plugin.py:9219
-#, python-brace-format
-msgid " - {} duplicate groups"
-msgstr " - {} gruppi duplicati"
-
-#: plugin.py:9224
-#, python-brace-format
-msgid "DUPLICATES: {} groups, {} mappings"
-msgstr "DUPLICATI: {} gruppi, {} mappature"
-
-#: plugin.py:9229
-#, python-brace-format
-msgid "ALL MAPPINGS: {} total"
-msgstr "TUTTE LE MAPPATURA: {} totale"
-
-#: plugin.py:9238
-msgid "No items selected for deletion"
-msgstr "Nessun file selezionato per l'eliminazione"
-
-#: plugin.py:9245
-#, python-brace-format
-"Delete {} selected items?\n"
-"\n"
-"This action cannot be undone."
-msgstr ""
-"Eliminare {} elementi selezionati?\n"
-"\n"
-"Questa azione non può essere annullata."
-
-#: plugin.py:9272
-#, python-brace-format
-msgid "Deleted {} items. Still in selection mode."
-msgstr "{} elementi eliminati. Ancora in modalità selezione."
-
-#: plugin.py:9277
-#, python-brace-format
-msgid "Deleted {} items. No more duplicates."
-msgstr "Eliminati {} elementi. Non ci sono più duplicati."
-
-#: plugin.py:9281
-#, python-brace-format
-msgid "Deleted {} items"
-msgstr "{} elementi eliminati"
-
-#: plugin.py:9286
-msgid "Error deleting items"
-msgstr "Errore durante l'eliminazione degli elementi"
-
-#: plugin.py:9348
-msgid "Please select a mapping (not a group header)"
-msgstr "Seleziona una mappatura (non un'intestazione di gruppo)"
-
-#: plugin.py:9355
-msgid "Please select a mapping to delete"
-msgstr "Seleziona una mappatura da eliminare"
-
-#: plugin.py:9364
-#, python-brace-format
-"Delete manual mapping?\n"
-"\n"
-"Channel: {}\n"
-"Type: {}\n"
-"\n"
-"This action cannot be undone."
-msgstr ""
-"Eliminare la mappatura manuale?\n"
-"\n"
-"Canale: {}\n"
-"Tipo: {}\n"
-"\n"
-"Questa azione non può essere annullata."
-
-#: plugin.py:9379
-msgid "Mapping deleted successfully"
-msgstr "Mappatura cancellata con successo"
-
-#: plugin.py:9381
-msgid "Error deleting mapping"
-msgstr "Errore durante l'eliminazione della mappatura"
-
-#: plugin.py:9516
-"You have unsaved changes in the database.\n"
-"\n"
-"Do you want to save before closing?"
-msgstr ""
-"Ci sono modifiche non salvate nel database.\n"
-"\n"
-"Vuoi salvare prima di chiudere?"
-
-#: plugin.py:10353
-msgid "Universal Converter"
-msgstr "Convertitore Universale"
-
-#: plugin.py:10354
-msgid "Convert between M3U Enigma2 Bouquets Json"
-msgstr "Converti tra M3U Enigma2 Bouquets Json"
-
-#: plugin_info.py:110
-#, python-format
-msgid "Archimede Universal Converter v.%s"
-msgstr "Archimede Universal Converter v.%s"
-
-#: plugin_info.py:112 plugin_info.py:158
-msgid "Prev"
-msgstr "Precedente"
-
-#: plugin_info.py:113 plugin_info.py:163
-msgid "Next"
-msgstr "Successivo"
-
-#: plugin_info.py:151
-#, python-brace-format
-msgid "Archimede Universal Converter by Lululla v.{version} - {page}"
-msgstr "Archimede Universal Converter by Lululla v.{version} - {page}"
-
-#: utils.py:99
-msgid "HDD Drive"
-msgstr ""
-
-#: utils.py:100 utils.py:116
-msgid "USB Drive"
-msgstr ""
-
-#: utils.py:101
-msgid "Barry Allen"
-msgstr ""
-
-#: utils.py:102
-msgid "Network Storage"
-msgstr "Memoria Network"
-
-#: utils.py:103
-msgid "Temporary"
-msgstr "Temp"
+msgid "➕ Merge (keep both)"
+msgstr "➕ Unisci (mantieni entrambi)"
+
+msgid "🆕 New mappings ({}):"
+msgstr "🆕 Nuove mappature ({}):"
+
+msgid "🎯 CONVERSION COMPLETE"
+msgstr "🎯 CONVERSIONE COMPLETATA"
+
+msgid "🎯 Effective EPG matches: {}"
+msgstr "🎯 Corrispondenze EPG efficaci: {}"
+
+msgid "🎯 TOTAL CHANNELS: {}"
+msgstr "🎯 CANALI TOTALI: {}"
+
+msgid "👁️ View Manual Database"
+msgstr "👁️ Visualizza il database manuale"
+
+msgid "💾 CACHE PERFORMANCE:"
+msgstr "💾 PRESTAZIONI DELLA CACHE:"
+
+msgid "💾 Cache efficiency: {}"
+msgstr "💾 Efficienza della cache: {}"
+
+msgid "💾 Create Backup"
+msgstr "💾 Crea backup"
+
+msgid "💾 Manual DB matches: {}"
+msgstr "💾 Corrispondenze manuali del DB: {}"
+
+msgid "💾 Output file: {}"
+msgstr "💾 File di output:  {}"
+
+msgid "📁 File size: {}"
+msgstr "📁 Dimensione del file: {}"
+
+msgid "📈 EFFECTIVE EPG coverage: {}"
+msgstr "📈 Copertura EPG EFFICACE: {}"
+
+msgid "📈 EPG COVERAGE: {:.1f}%"
+msgstr "📈 COPERTURA EPG: {:.1f}%"
+
+msgid "📈 Statistics:"
+msgstr "📈 Statistiche:"
+
+msgid "📊 EPG Cache Statistics"
+msgstr "📊 Statistiche della cache EPG"
+
+msgid "📊 EPG STATISTICS - {}"
+msgstr "📊 STATISTICHE EPG - {}"
+
+msgid "📊 IMPORT PREVIEW"
+msgstr "📊 ANTEPRIMA IMPORTAZIONE"
+
+msgid "📊 Preview Changes"
+msgstr "📊 Anteprima delle modifiche"
+
+msgid "📊 Total channels in file: {}"
+msgstr "📊 Numero totale di canali nel file: {}"
+
+msgid "📋 Plugin Info"
+msgstr "📋 Informazioni sul plugin"
+
+msgid "📝 Manual Match Editing"
+msgstr "📝 Modifica manuale delle Corrispondenze"
+
+msgid "📡 DVB channels in DB: {}"
+msgstr "📡 Canali DVB nel DB: {}"
+
+msgid "📡 DVB-T EPG matches: {}"
+msgstr "📡 Corrispondenze EPG DVB-T: {}"
+
+msgid "📤 Export Manual Database"
+msgstr "📤 Esporta database manuale"
+
+msgid "📥 Import Manual Database"
+msgstr "📥 Importa database manuale"
+
+msgid "📺 DVB EPG matches: {}"
+msgstr "📺 Corrispondenze EPG DVB: {}"
+
+msgid "🔄 Duplicates ({}):"
+msgstr "🔄 Duplicati ({}):"
+
+msgid "🔄 Reload EPG Database"
+msgstr "🔄 Ricarica il database EPG"
+
+msgid "🔄 Reload Services"
+msgstr "🔄 Ricarica Servizi"
+
+msgid "🔄 Replace All ({} mappings)"
+msgstr "🔄 Sostituisci tutto ({} mappature)"
+
+msgid "🔌 Fallback (no EPG): {}"
+msgstr "🔌 Fallback (senza EPG): {}"
+
+msgid "🔍 Cache size: {} entries"
+msgstr "🔍 Dimensione cache: {} voci"
+
+msgid "🔙 Back"
+msgstr "🔙 Torna"
+
+msgid "🔙 Back to Tools"
+msgstr "🔙 Torna agli Strumenti"
+
+msgid "🔙 Back to locations"
+msgstr "🔙 Torna alle posizioni"
+
+msgid "🔧 MATCH BREAKDOWN:"
+msgstr "🔧 ANALISI CORRISPONDENZE::"
+
+msgid "🕒 Completed at: {}"
+msgstr "🕒 Completato alle: {}"
+
+msgid "🕒 Edited at: {}"
+msgstr "🕒 Modificato alle: {}"
+
+msgid "🗃️ === Manual Database Management ==="
+msgstr "🗃️ === Gestione manuale del database ==="
+
+msgid "🗄️ DATABASE INFO:"
+msgstr "🗄️ INFO DATABASE:"
+
+msgid "🗄️ Database mode: {}"
+msgstr "🗄️ Modalità database: {}"
+
+msgid "🗄️ Rytec channels in DB: {}"
+msgstr "🗄️ Canali Rytec nel DB: {}"
+
+msgid "🗑️ Clear Log File"
+msgstr "🗑️ Cancella file di registro"
+
+msgid "🗑️ Delete this mapping"
+msgstr "🗑️ Elimina questa mappatura"
+
+msgid "🚫 Skipped channels: {}"
+msgstr "🚫 Canali saltati: {}"
+
+msgid "🛰️ Rytec EPG matches: {}"
+msgstr "🛰️ Corrispondenze Rytec EPG: {}"
+
+msgid "🧹 Clean Manual Database"
+msgstr "🧹 Pulisci database manuale"
+
+msgid "🧹 Clear EPG Cache"
+msgstr "🧹 Cancella la cache EPG"
 
 #, python-brace-format
 #~ msgid "Exporting: {name} ({percent}%)"
@@ -1435,10 +1179,6 @@ msgstr "Temp"
 #, python-format
 #~ msgid "Processing: %d/%d (%d%%)"
 #~ msgstr "Elaborazione: %d/%d (%d%%)"
-
-#, python-format
-#~ msgid "Processing: %(current)d/%(total)d (%(percent)d%%)"
-#~ msgstr "Elaborazione: %(corrente)d/%(totale)d (%(percentuale)d%%)"
 
 #~ msgid "Converting to TV"
 #~ msgstr "Converti in TV"
@@ -1478,9 +1218,7 @@ msgstr "Temp"
 #~ msgstr "Ricerca corrispondenze per: {}"
 
 #~ msgid "Error parsing file. File may be too large or corrupt."
-#~ msgstr ""
-#~ "Errore durante l'analisi del file. Il file potrebbe essere troppo grande "
-#~ "o danneggiato."
+#~ msgstr "Errore durante l'analisi del file. Il file potrebbe essere troppo grande o danneggiato."
 
 #~ msgid "Mapping updated successfully"
 #~ msgstr "Mappatura aggiornata con successo"
@@ -1733,9 +1471,6 @@ msgstr "Temp"
 #~ msgid "✅ Operation completed successfully"
 #~ msgstr "✅ Operazione completata con successo"
 
-#~ msgid "Create Backup"
-#~ msgstr "Crea backup"
-
 #~ msgid "Tools Menu"
 #~ msgstr "Menu Strumenti"
 
@@ -1851,10 +1586,8 @@ msgstr "Temp"
 #~ msgstr "Errore di generazione del riepilogo: %s"
 
 #, python-format
-#~ msgid ""
-#~ "Loaded %d channels. Are you ready to convert? Press Green to proceed."
-#~ msgstr ""
-#~ "Caricati %d canali. Pronti per la conversione? Premi Verde per procedere."
+#~ msgid "Loaded %d channels. Are you ready to convert? Press Green to proceed."
+#~ msgstr "Caricati %d canali. Pronti per la conversione? Premi Verde per procedere."
 
 #, python-format
 #~ msgid ""
@@ -2002,6 +1735,4 @@ msgstr "Temp"
 
 #, python-format
 #~ msgid "Selected file: %s. Are you ready to convert? Press Green to proceed."
-#~ msgstr ""
-#~ "File selezionato: %s. Pronto per la conversione? Premi il tasto verde per "
-#~ "procedere."
+#~ msgstr "File selezionato: %s. Pronto per la conversione? Premi il tasto verde per procedere."

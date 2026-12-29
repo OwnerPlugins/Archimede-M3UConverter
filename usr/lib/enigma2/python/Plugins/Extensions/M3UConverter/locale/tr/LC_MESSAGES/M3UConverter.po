@@ -1,23 +1,24 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: M 3UConverter\n"
 "PO-Revision-Date: 2026-08-23 10:29+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Last-Translator: <EMAIL@ADDRESS>\n"
 "Language-Team: Turkish <gnome-turk@gnome.org>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgid "(Based on selected database mode: {})"
-msgstr "(Seçilen veritabanı moduna göre: {})"
+msgid "   (Based on selected database mode: {})"
+msgstr ""
 
-msgid "(Reused previous manual corrections)"
-msgstr "(Önceki manuel düzeltmeler yeniden kullanıldı)"
+msgid "   (Reused previous manual corrections)"
+msgstr ""
 
-msgid "- {} duplicate groups"
-msgstr "- {} yinelenen grup"
+msgid " - {} duplicate groups"
+msgstr ""
 
 msgid "-- Auto-open Editor"
 msgstr "-- Düzenleyiciyi Otomatik Aç"
@@ -191,7 +192,7 @@ msgid "Converting: {name} ({percent}%)"
 msgstr "Dönüştürme: {name} ({percent}%)"
 
 msgid "Converting: {title} ({percent}%)"
-msgstr "Dönüştürme: {name} ({percent}%)"
+msgstr "Dönüştürme: {title} ({percent}%)"
 
 msgid "Converting: {} ({}%)"
 msgstr "Dönüştürülüyor: {} (%{})"
@@ -217,6 +218,14 @@ msgstr "DVB + Rytec + DTT (Tam)"
 msgid "Database Directory"
 msgstr "Veritabanı Dizini"
 
+msgid ""
+"Database import successful!\n"
+"\n"
+"{} mappings {}.\n"
+"Total mappings now: {}\n"
+"Mode: {}"
+msgstr ""
+
 msgid "Debug Mode"
 msgstr "Hata Ayıklama Modu"
 
@@ -228,6 +237,28 @@ msgstr "M3U dosyalarını açmak ve kaydetmek için varsayılan klasör"
 
 msgid "Delete"
 msgstr "Silmek"
+
+msgid ""
+"Delete manual correction for:\n"
+"{}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+
+msgid ""
+"Delete manual mapping?\n"
+"\n"
+"Channel: {}\n"
+"Type: {}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+
+msgid ""
+"Delete {} selected items?\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
 
 msgid "Deleted {} items"
 msgstr "{} öğe silindi"
@@ -286,11 +317,11 @@ msgstr "Enigma2 Buketinden Enigma2 Buketine Dönüştürme"
 msgid "Enigma2 Bouquet to M3U Conversion"
 msgstr "Enigma2 Buketini M3U'ya Dönüştürme"
 
-msgid "Enigma2 Bouquets to  Enigma2 Bouquets"
-msgstr "Enigma2 Buketlerinden Enigma2 Buketlerine"
+msgid "Enigma2 Bouquets to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "Enigma2 Bouquets to  M3U"
-msgstr "M3U'ya Enigma2 Buketleri"
+msgid "Enigma2 Bouquets to ➔ M3U"
+msgstr ""
 
 msgid "Error clearing EPG cache"
 msgstr "EPG önbelleği temizlenirken hata oluştu"
@@ -322,8 +353,24 @@ msgstr "Hizmetin yeniden yüklenmesi başlatılırken hata oluştu"
 msgid "Error loading database"
 msgstr "Veritabanı yüklenirken hata oluştu"
 
+msgid ""
+"Error opening file browser:\n"
+"%s"
+msgstr ""
+
 msgid "Error opening plugin information: %s"
 msgstr "Eklenti bilgileri açılırken hata oluştu: %s"
+
+msgid ""
+"Error parsing JSON file. Please check the format.\n"
+"\n"
+"Error: %s"
+msgstr ""
+
+msgid ""
+"Error parsing TV bouquet file:\n"
+"%s"
+msgstr ""
 
 msgid "Error processing conversion result"
 msgstr "Dönüşüm sonucu işlenirken hata oluştu"
@@ -382,6 +429,11 @@ msgstr "HDD Sürücüsü"
 msgid "Ignore DVB-T services on conversion"
 msgstr "Dönüştürme sırasında DVB-T hizmetlerini göz ardı edin"
 
+msgid ""
+"Import file not found:\n"
+"{}"
+msgstr ""
+
 msgid "Import {} mappings from {}"
 msgstr "{} eşlemesini {} kaynağından içe aktarın"
 
@@ -406,11 +458,11 @@ msgstr "JSON'dan Enigma2 Buketine Dönüştürme"
 msgid "JSON to M3U Conversion"
 msgstr "JSON'dan M3U'ya Dönüştürme"
 
-msgid "JSON to  Enigma2 Bouquets"
-msgstr "JSON'dan Enigma2'ye Buketler"
+msgid "JSON to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "JSON to  M3U"
-msgstr "JSON'den M3U'ye dönüştürücü"
+msgid "JSON to ➔ M3U"
+msgstr ""
 
 msgid "Language for EPG sources"
 msgstr "EPG kaynakları için dil"
@@ -436,11 +488,11 @@ msgstr "M3U'dan Enigma2 Buketine Dönüştürme"
 msgid "M3U to JSON Conversion"
 msgstr "M3U'dan JSON'a Dönüştürme"
 
-msgid "M3U to  Enigma2 Bouquets"
-msgstr "M3U'dan Enigma2'ye Buketler"
+msgid "M3U to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "M3U to  JSON"
-msgstr "M3U'dan JSON'ye dönüştürücü"
+msgid "M3U to ➔ JSON"
+msgstr ""
 
 msgid "Manual Corrections ({} total)"
 msgstr "Manuel Düzeltmeler (toplam {})"
@@ -453,6 +505,15 @@ msgstr "Manuel EPG Eşleştirme Düzenleyicisi"
 
 msgid "Manual database cleared"
 msgstr "Manuel veritabanı temizlendi"
+
+msgid ""
+"Manual database exported successfully!\n"
+"\n"
+"File: {}\n"
+"Location: {}\n"
+"Corrections: {}\n"
+"Size: {} bytes"
+msgstr ""
 
 msgid "Manual database not available"
 msgstr "Manuel veritabanı mevcut değil"
@@ -522,6 +583,16 @@ msgstr "Dönüşüm verisi yok. Lütfen önce bir dönüşüm gerçekleştirin."
 
 msgid "No conversion statistics available."
 msgstr "Dönüşüm istatistikleri mevcut değil."
+
+msgid ""
+"No conversion statistics available.\n"
+"Run a conversion first to see statistics."
+msgstr ""
+
+msgid ""
+"No database files found in:\n"
+"{}"
+msgstr ""
 
 msgid "No duplicates available for selection"
 msgstr "Seçim için kopya yok"
@@ -631,6 +702,11 @@ msgstr "Buketleri Kaldır"
 msgid "Remove M3U Bouquets"
 msgstr "M3U Buketlerini Kaldır"
 
+msgid ""
+"Removed {count} bouquet(s):\n"
+"{files}"
+msgstr ""
+
 msgid "Reset"
 msgstr "Sıfırla"
 
@@ -682,6 +758,11 @@ msgstr "Seçim modu kapalı"
 msgid "Selection mode: Select items with OK"
 msgstr "Seçim modu: Öğeleri OK ile seçin"
 
+msgid ""
+"Service reload command sent successfully.\n"
+"Bouquets should appear shortly."
+msgstr ""
+
 msgid "Service reload initiated"
 msgstr "Hizmet yeniden yükleme başlatıldı"
 
@@ -705,6 +786,15 @@ msgstr "Geçici"
 
 msgid "Temporary Files"
 msgstr "Geçici Dosyalar"
+
+msgid ""
+"This will delete ALL manual corrections.\n"
+"\n"
+"Total corrections: {}\n"
+"This action cannot be undone.\n"
+"\n"
+"Are you sure?"
+msgstr ""
 
 msgid "Tools"
 msgstr "Aletler"
@@ -742,8 +832,20 @@ msgstr "XSPF dönüştürme hatası: %s"
 msgid "XSPF to M3U Playlist Conversion"
 msgstr "XSPF'den M3U Çalma Listesine Dönüştürme"
 
-msgid "XSPF to  M3U Playlist"
-msgstr "XSPF'den M3U'ya Çalma Listesi"
+msgid "XSPF to ➔ M3U Playlist"
+msgstr ""
+
+msgid ""
+"You have unsaved changes in the database.\n"
+"\n"
+"Do you want to save before closing?"
+msgstr ""
+
+msgid ""
+"You have unsaved manual changes.\n"
+"\n"
+"Do you want to save before closing?"
+msgstr ""
 
 msgid "merged"
 msgstr "birleştirilmiş"
@@ -754,215 +856,468 @@ msgstr "değiştirildi"
 msgid "tv_to_m3u Conversion error: %s"
 msgstr "tv_to_m3u Dönüştürme hatası: %s"
 
-msgid " Current total: {}"
-msgstr "Mevcut toplam: {}"
+msgid "• Current total: {}"
+msgstr ""
 
-msgid " DVB: {} channels"
-msgstr "DVB: {} kanal"
+msgid "• DVB: {} channels"
+msgstr ""
 
-msgid " Duplicate mappings: {}"
-msgstr "Yinelenen eşlemeler: {}"
+msgid "• Duplicate mappings: {}"
+msgstr ""
 
-msgid " Hit: {} ({:.1f}%)"
-msgstr "İsabet: {} ({:.1f}%)"
+msgid "• Hit: {} ({:.1f}%)"
+msgstr ""
 
-msgid " Miss: {}"
-msgstr "Kayıp: {}"
+msgid "• Miss: {}"
+msgstr ""
 
-msgid " Mode: {}"
-msgstr "Mod: {}"
+msgid "• Mode: {}"
+msgstr ""
 
-msgid " New mappings: {}"
-msgstr "Yeni eşlemeler: {}"
+msgid "• New mappings: {}"
+msgstr ""
 
-msgid " Rytec: {} channels"
-msgstr "Rytec: {} kanal"
+msgid "• Rytec: {} channels"
+msgstr ""
 
-msgid " Size: {} entries"
-msgstr "Boyut: {} giriş"
+msgid "• Size: {} entries"
+msgstr ""
 
-msgid " Total in import file: {}"
-msgstr "İçe aktarma dosyasındaki toplam: {}"
+msgid "• Total in import file: {}"
+msgstr ""
 
-msgid "  Manual DB: {} ({:.1f}%)"
-msgstr "Manuel Veritabanı: {} ({:.1f}%)"
+msgid "• 💾 Manual DB: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  DVB-S: {} ({:.1f}%)"
-msgstr "DVB-S: {} ({:.1f}%)"
+msgid "• 📡 DVB-S: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  DVB-T: {} ({:.1f}%)"
-msgstr "DVB-T: {} ({:.1f}%)"
+msgid "• 📺 DVB-T: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  IPTV Fallback: {} ({:.1f}%)"
-msgstr "IPTV Geri Dönüşü: {} ({:.1f}%)"
+msgid "• 🔌 IPTV Fallback: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  Rytec: {} ({:.1f}%)"
-msgstr "Rytec: {} ({:.1f}%)"
+msgid "• 🛰️ Rytec: {} ({:.1f}%)"
+msgstr ""
 
-msgid " Conversion type: {}"
-msgstr "Dönüşüm türü: {}"
+msgid "⏱️ Conversion type: {}"
+msgstr ""
 
-msgid " Status: Completed successfully"
-msgstr "Durum: Başarıyla tamamlandı"
+msgid ""
+"✅ CONVERSION COMPLETED SUCCESSFULLY\n"
+"\n"
+"📁 Bouquet: {}\n"
+"🕒 Completed at: {}\n"
+"📍 Location: /etc/enigma2/userbouquet.*.tv\n"
+"\n"
+"Press OK to continue"
+msgstr ""
 
-msgid " Valid channels processed: {}"
-msgstr "İşlenen geçerli kanallar: {}"
+msgid "✅ Status: Completed successfully"
+msgstr ""
 
-msgid " Edit this mapping"
-msgstr "Bu eşlemeyi düzenle"
+msgid "✅ Valid channels processed: {}"
+msgstr ""
 
-msgid " Manual edits applied: {}"
-msgstr "Manuel düzenlemeler uygulandı: {}"
+msgid "✏️ Edit this mapping"
+msgstr ""
 
-msgid " Open Database Editor"
-msgstr "Veritabanı Düzenleyicisini Aç"
+msgid "✏️ Manual edits applied: {}"
+msgstr ""
 
-msgid " Error generating statistics"
-msgstr "İstatistikler oluşturulurken hata oluştu"
+msgid "✏️ Open Database Editor"
+msgstr ""
 
-msgid " Merge (keep both)"
-msgstr "Birleştir (her ikisini de tut)"
+msgid "❌ Error generating statistics"
+msgstr ""
 
-msgid " New mappings ({}):"
-msgstr "Yeni eşlemeler ({}):"
+msgid "➕ Merge (keep both)"
+msgstr ""
 
-msgid " CONVERSION COMPLETE"
-msgstr "DÖNÜŞTÜRME TAMAMLANDI"
+msgid "🆕 New mappings ({}):"
+msgstr ""
 
-msgid " Effective EPG matches: {}"
-msgstr "Etkili EPG eşleşmeleri: {}"
+msgid "🎯 CONVERSION COMPLETE"
+msgstr ""
 
-msgid " TOTAL CHANNELS: {}"
-msgstr "TOPLAM KANALLAR: {}"
+msgid "🎯 Effective EPG matches: {}"
+msgstr ""
 
-msgid " View Manual Database"
-msgstr "Manuel Veritabanını Görüntüle"
+msgid "🎯 TOTAL CHANNELS: {}"
+msgstr ""
 
-msgid " CACHE PERFORMANCE:"
-msgstr "ÖNbellek PERFORMANSI:"
+msgid "👁️ View Manual Database"
+msgstr ""
 
-msgid " Cache efficiency: {}"
-msgstr "Önbellek verimliliği: {}"
+msgid "💾 CACHE PERFORMANCE:"
+msgstr ""
 
-msgid " Create Backup"
-msgstr "Yedekleme Oluştur"
+msgid "💾 Cache efficiency: {}"
+msgstr ""
 
-msgid " Manual DB matches: {}"
-msgstr "Manuel Veritabanı eşleşmeleri: {}"
+msgid "💾 Create Backup"
+msgstr ""
 
-msgid " Output file: {}"
-msgstr "Çıkış dosyası: {}"
+msgid "💾 Manual DB matches: {}"
+msgstr ""
 
-msgid " File size: {}"
-msgstr "Dosya boyutu: {}"
+msgid "💾 Output file: {}"
+msgstr ""
 
-msgid " EFFECTIVE EPG coverage: {}"
-msgstr "ETKİLİ EPG kapsamı: {}"
+msgid "📁 File size: {}"
+msgstr ""
 
-msgid " EPG COVERAGE: {:.1f}%"
-msgstr "EPG KAPSAMI: %{:.1f}"
+msgid "📈 EFFECTIVE EPG coverage: {}"
+msgstr ""
 
-msgid " Statistics:"
-msgstr "İstatistikler:"
+msgid "📈 EPG COVERAGE: {:.1f}%"
+msgstr ""
 
-msgid " EPG Cache Statistics"
-msgstr "EPG Önbellek İstatistikleri"
+msgid "📈 Statistics:"
+msgstr ""
 
-msgid " EPG STATISTICS - {}"
-msgstr "EPG İSTATİSTİKLERİ - {}"
+msgid "📊 EPG Cache Statistics"
+msgstr ""
 
-msgid " IMPORT PREVIEW"
-msgstr "İTHALAT Önizlemesi"
+msgid "📊 EPG STATISTICS - {}"
+msgstr ""
 
-msgid " Preview Changes"
-msgstr "Değişiklikleri Önizle"
+msgid "📊 IMPORT PREVIEW"
+msgstr ""
 
-msgid " Total channels in file: {}"
-msgstr "Dosyadaki toplam kanallar: {}"
+msgid "📊 Preview Changes"
+msgstr ""
 
-msgid " Plugin Info"
-msgstr "Eklenti Bilgisi"
+msgid "📊 Total channels in file: {}"
+msgstr ""
 
-msgid " Manual Match Editing"
-msgstr "Manuel Eşleştirme Düzenleme"
+msgid "📋 Plugin Info"
+msgstr ""
 
-msgid " DVB channels in DB: {}"
-msgstr "DB'deki DVB kanalları: {}"
+msgid "📝 Manual Match Editing"
+msgstr ""
 
-msgid " DVB-T EPG matches: {}"
-msgstr "DVB-T EPG eşleşmeleri: {}"
+msgid "📡 DVB channels in DB: {}"
+msgstr ""
 
-msgid " Export Manual Database"
-msgstr "Manuel Veritabanını Dışa Aktarma"
+msgid "📡 DVB-T EPG matches: {}"
+msgstr ""
 
-msgid " Import Manual Database"
-msgstr "Manuel Veritabanını İçe Aktar"
+msgid "📤 Export Manual Database"
+msgstr ""
 
-msgid " DVB EPG matches: {}"
-msgstr "DVB EPG eşleşmeleri: {}"
+msgid "📥 Import Manual Database"
+msgstr ""
 
-msgid " Duplicates ({}):"
-msgstr "Kopyalar ({}):"
+msgid "📺 DVB EPG matches: {}"
+msgstr ""
 
-msgid " Reload EPG Database"
-msgstr "EPG Veritabanını Yeniden Yükle"
+msgid "🔄 Duplicates ({}):"
+msgstr ""
 
-msgid " Reload Services"
-msgstr "Hizmetleri Yeniden Yükleme"
+msgid "🔄 Reload EPG Database"
+msgstr ""
 
-msgid " Replace All ({} mappings)"
-msgstr "Tümünü Değiştir ({} eşleme)"
+msgid "🔄 Reload Services"
+msgstr ""
 
-msgid " Fallback (no EPG): {}"
-msgstr "Geri dönüş (EPG yok): {}"
+msgid "🔄 Replace All ({} mappings)"
+msgstr ""
 
-msgid " Cache size: {} entries"
-msgstr "Önbellek boyutu: {} giriş"
+msgid "🔌 Fallback (no EPG): {}"
+msgstr ""
 
-msgid " Back"
-msgstr "Geri"
+msgid "🔍 Cache size: {} entries"
+msgstr ""
 
-msgid " Back to Tools"
-msgstr "Araçlara Geri Dön"
+msgid "🔙 Back"
+msgstr ""
 
-msgid " Back to locations"
-msgstr "Konumlara geri dön"
+msgid "🔙 Back to Tools"
+msgstr ""
 
-msgid " MATCH BREAKDOWN:"
-msgstr "MAÇ DAĞILIMI:"
+msgid "🔙 Back to locations"
+msgstr ""
 
-msgid " Completed at: {}"
-msgstr "Tamamlanma tarihi: {}"
+msgid "🔧 MATCH BREAKDOWN:"
+msgstr ""
 
-msgid " Edited at: {}"
-msgstr "Düzenlendiği yer: {}"
+msgid "🕒 Completed at: {}"
+msgstr ""
 
-msgid " === Manual Database Management ==="
-msgstr "=== Manuel Veritabanı Yönetimi ==="
+msgid "🕒 Edited at: {}"
+msgstr ""
 
-msgid " DATABASE INFO:"
-msgstr "VERİTABANI BİLGİSİ:"
+msgid "🗃️ === Manual Database Management ==="
+msgstr ""
 
-msgid " Database mode: {}"
-msgstr "Veritabanı modu: {}"
+msgid "🗄️ DATABASE INFO:"
+msgstr ""
 
-msgid " Rytec channels in DB: {}"
-msgstr "DB'deki Rytec kanalları: {}"
+msgid "🗄️ Database mode: {}"
+msgstr ""
 
-msgid " Clear Log File"
-msgstr "Günlük Dosyasını Temizle"
+msgid "🗄️ Rytec channels in DB: {}"
+msgstr ""
 
-msgid " Delete this mapping"
-msgstr "Bu eşlemeyi sil"
+msgid "🗑️ Clear Log File"
+msgstr ""
 
-msgid " Skipped channels: {}"
-msgstr "Atlanan kanallar: {}"
+msgid "🗑️ Delete this mapping"
+msgstr ""
 
-msgid " Rytec EPG matches: {}"
-msgstr "Rytec EPG eşleşmeleri: {}"
+msgid "🚫 Skipped channels: {}"
+msgstr ""
 
-msgid " Clean Manual Database"
-msgstr "Manuel Veritabanını Temizleme"
+msgid "🛰️ Rytec EPG matches: {}"
+msgstr ""
 
-msgid " Clear EPG Cache"
-msgstr "EPG Önbelleğini Temizle"
+msgid "🧹 Clean Manual Database"
+msgstr ""
+
+msgid "🧹 Clear EPG Cache"
+msgstr ""
+
+#~ msgid "(Based on selected database mode: {})"
+#~ msgstr "(Seçilen veritabanı moduna göre: {})"
+
+#~ msgid "(Reused previous manual corrections)"
+#~ msgstr "(Önceki manuel düzeltmeler yeniden kullanıldı)"
+
+#~ msgid "- {} duplicate groups"
+#~ msgstr "- {} yinelenen grup"
+
+#~ msgid "Enigma2 Bouquets to  Enigma2 Bouquets"
+#~ msgstr "Enigma2 Buketlerinden Enigma2 Buketlerine"
+
+#~ msgid "Enigma2 Bouquets to  M3U"
+#~ msgstr "M3U'ya Enigma2 Buketleri"
+
+#~ msgid "JSON to  Enigma2 Bouquets"
+#~ msgstr "JSON'dan Enigma2'ye Buketler"
+
+#~ msgid "JSON to  M3U"
+#~ msgstr "JSON'den M3U'ye dönüştürücü"
+
+#~ msgid "M3U to  Enigma2 Bouquets"
+#~ msgstr "M3U'dan Enigma2'ye Buketler"
+
+#~ msgid "M3U to  JSON"
+#~ msgstr "M3U'dan JSON'ye dönüştürücü"
+
+#~ msgid "XSPF to  M3U Playlist"
+#~ msgstr "XSPF'den M3U'ya Çalma Listesi"
+
+#~ msgid " Current total: {}"
+#~ msgstr "Mevcut toplam: {}"
+
+#~ msgid " DVB: {} channels"
+#~ msgstr "DVB: {} kanal"
+
+#~ msgid " Duplicate mappings: {}"
+#~ msgstr "Yinelenen eşlemeler: {}"
+
+#~ msgid " Hit: {} ({:.1f}%)"
+#~ msgstr "İsabet: {} ({:.1f}%)"
+
+#~ msgid " Miss: {}"
+#~ msgstr "Kayıp: {}"
+
+#~ msgid " Mode: {}"
+#~ msgstr "Mod: {}"
+
+#~ msgid " New mappings: {}"
+#~ msgstr "Yeni eşlemeler: {}"
+
+#~ msgid " Rytec: {} channels"
+#~ msgstr "Rytec: {} kanal"
+
+#~ msgid " Size: {} entries"
+#~ msgstr "Boyut: {} giriş"
+
+#~ msgid " Total in import file: {}"
+#~ msgstr "İçe aktarma dosyasındaki toplam: {}"
+
+#~ msgid "  Manual DB: {} ({:.1f}%)"
+#~ msgstr "Manuel Veritabanı: {} ({:.1f}%)"
+
+#~ msgid "  DVB-S: {} ({:.1f}%)"
+#~ msgstr "DVB-S: {} ({:.1f}%)"
+
+#~ msgid "  DVB-T: {} ({:.1f}%)"
+#~ msgstr "DVB-T: {} ({:.1f}%)"
+
+#~ msgid "  IPTV Fallback: {} ({:.1f}%)"
+#~ msgstr "IPTV Geri Dönüşü: {} ({:.1f}%)"
+
+#~ msgid "  Rytec: {} ({:.1f}%)"
+#~ msgstr "Rytec: {} ({:.1f}%)"
+
+#~ msgid " Conversion type: {}"
+#~ msgstr "Dönüşüm türü: {}"
+
+#~ msgid " Status: Completed successfully"
+#~ msgstr "Durum: Başarıyla tamamlandı"
+
+#~ msgid " Valid channels processed: {}"
+#~ msgstr "İşlenen geçerli kanallar: {}"
+
+#~ msgid " Edit this mapping"
+#~ msgstr "Bu eşlemeyi düzenle"
+
+#~ msgid " Manual edits applied: {}"
+#~ msgstr "Manuel düzenlemeler uygulandı: {}"
+
+#~ msgid " Open Database Editor"
+#~ msgstr "Veritabanı Düzenleyicisini Aç"
+
+#~ msgid " Error generating statistics"
+#~ msgstr "İstatistikler oluşturulurken hata oluştu"
+
+#~ msgid " Merge (keep both)"
+#~ msgstr "Birleştir (her ikisini de tut)"
+
+#~ msgid " New mappings ({}):"
+#~ msgstr "Yeni eşlemeler ({}):"
+
+#~ msgid " CONVERSION COMPLETE"
+#~ msgstr "DÖNÜŞTÜRME TAMAMLANDI"
+
+#~ msgid " Effective EPG matches: {}"
+#~ msgstr "Etkili EPG eşleşmeleri: {}"
+
+#~ msgid " TOTAL CHANNELS: {}"
+#~ msgstr "TOPLAM KANALLAR: {}"
+
+#~ msgid " View Manual Database"
+#~ msgstr "Manuel Veritabanını Görüntüle"
+
+#~ msgid " CACHE PERFORMANCE:"
+#~ msgstr "ÖNbellek PERFORMANSI:"
+
+#~ msgid " Cache efficiency: {}"
+#~ msgstr "Önbellek verimliliği: {}"
+
+#~ msgid " Create Backup"
+#~ msgstr "Yedekleme Oluştur"
+
+#~ msgid " Manual DB matches: {}"
+#~ msgstr "Manuel Veritabanı eşleşmeleri: {}"
+
+#~ msgid " Output file: {}"
+#~ msgstr "Çıkış dosyası: {}"
+
+#~ msgid " File size: {}"
+#~ msgstr "Dosya boyutu: {}"
+
+#~ msgid " EFFECTIVE EPG coverage: {}"
+#~ msgstr "ETKİLİ EPG kapsamı: {}"
+
+#~ msgid " EPG COVERAGE: {:.1f}%"
+#~ msgstr "EPG KAPSAMI: %{:.1f}"
+
+#~ msgid " Statistics:"
+#~ msgstr "İstatistikler:"
+
+#~ msgid " EPG Cache Statistics"
+#~ msgstr "EPG Önbellek İstatistikleri"
+
+#~ msgid " EPG STATISTICS - {}"
+#~ msgstr "EPG İSTATİSTİKLERİ - {}"
+
+#~ msgid " IMPORT PREVIEW"
+#~ msgstr "İTHALAT Önizlemesi"
+
+#~ msgid " Preview Changes"
+#~ msgstr "Değişiklikleri Önizle"
+
+#~ msgid " Total channels in file: {}"
+#~ msgstr "Dosyadaki toplam kanallar: {}"
+
+#~ msgid " Plugin Info"
+#~ msgstr "Eklenti Bilgisi"
+
+#~ msgid " Manual Match Editing"
+#~ msgstr "Manuel Eşleştirme Düzenleme"
+
+#~ msgid " DVB channels in DB: {}"
+#~ msgstr "DB'deki DVB kanalları: {}"
+
+#~ msgid " DVB-T EPG matches: {}"
+#~ msgstr "DVB-T EPG eşleşmeleri: {}"
+
+#~ msgid " Export Manual Database"
+#~ msgstr "Manuel Veritabanını Dışa Aktarma"
+
+#~ msgid " Import Manual Database"
+#~ msgstr "Manuel Veritabanını İçe Aktar"
+
+#~ msgid " DVB EPG matches: {}"
+#~ msgstr "DVB EPG eşleşmeleri: {}"
+
+#~ msgid " Duplicates ({}):"
+#~ msgstr "Kopyalar ({}):"
+
+#~ msgid " Reload EPG Database"
+#~ msgstr "EPG Veritabanını Yeniden Yükle"
+
+#~ msgid " Reload Services"
+#~ msgstr "Hizmetleri Yeniden Yükleme"
+
+#~ msgid " Replace All ({} mappings)"
+#~ msgstr "Tümünü Değiştir ({} eşleme)"
+
+#~ msgid " Fallback (no EPG): {}"
+#~ msgstr "Geri dönüş (EPG yok): {}"
+
+#~ msgid " Cache size: {} entries"
+#~ msgstr "Önbellek boyutu: {} giriş"
+
+#~ msgid " Back"
+#~ msgstr "Geri"
+
+#~ msgid " Back to Tools"
+#~ msgstr "Araçlara Geri Dön"
+
+#~ msgid " Back to locations"
+#~ msgstr "Konumlara geri dön"
+
+#~ msgid " MATCH BREAKDOWN:"
+#~ msgstr "MAÇ DAĞILIMI:"
+
+#~ msgid " Completed at: {}"
+#~ msgstr "Tamamlanma tarihi: {}"
+
+#~ msgid " Edited at: {}"
+#~ msgstr "Düzenlendiği yer: {}"
+
+#~ msgid " === Manual Database Management ==="
+#~ msgstr "=== Manuel Veritabanı Yönetimi ==="
+
+#~ msgid " DATABASE INFO:"
+#~ msgstr "VERİTABANI BİLGİSİ:"
+
+#~ msgid " Database mode: {}"
+#~ msgstr "Veritabanı modu: {}"
+
+#~ msgid " Rytec channels in DB: {}"
+#~ msgstr "DB'deki Rytec kanalları: {}"
+
+#~ msgid " Clear Log File"
+#~ msgstr "Günlük Dosyasını Temizle"
+
+#~ msgid " Delete this mapping"
+#~ msgstr "Bu eşlemeyi sil"
+
+#~ msgid " Skipped channels: {}"
+#~ msgstr "Atlanan kanallar: {}"
+
+#~ msgid " Rytec EPG matches: {}"
+#~ msgstr "Rytec EPG eşleşmeleri: {}"
+
+#~ msgid " Clean Manual Database"
+#~ msgstr "Manuel Veritabanını Temizleme"
+
+#~ msgid " Clear EPG Cache"
+#~ msgstr "EPG Önbelleğini Temizle"

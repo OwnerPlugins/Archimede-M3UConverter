@@ -1,23 +1,24 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: M 3UConverter\n"
 "PO-Revision-Date: 2026-08-23 08:23+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
+"Last-Translator: <EMAIL@ADDRESS>\n"
 "Language-Team: Esperanto <translation-team-eo@lists.sourceforge.net>\n"
 "Language: eo\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgid "(Based on selected database mode: {})"
-msgstr "(Surbaze de elektita datumbaza reĝimo: {})"
+msgid "   (Based on selected database mode: {})"
+msgstr ""
 
-msgid "(Reused previous manual corrections)"
-msgstr "(Reuzitaj antaŭaj manaj korektoj)"
+msgid "   (Reused previous manual corrections)"
+msgstr ""
 
-msgid "- {} duplicate groups"
-msgstr "- {} duobligitaj grupoj"
+msgid " - {} duplicate groups"
+msgstr ""
 
 msgid "-- Auto-open Editor"
 msgstr "-- Aŭtomate malferma Redaktoro"
@@ -191,7 +192,7 @@ msgid "Converting: {name} ({percent}%)"
 msgstr "Konvertado: {name} ({percent}%)"
 
 msgid "Converting: {title} ({percent}%)"
-msgstr "Konvertado: {name} ({percent}%)"
+msgstr "Konvertado: {title} ({percent}%)"
 
 msgid "Converting: {} ({}%)"
 msgstr "Konvertado: {} ({}%)"
@@ -217,6 +218,14 @@ msgstr "DVB + Rytec + DTT (Plena)"
 msgid "Database Directory"
 msgstr "Datumbaza Adresaro"
 
+msgid ""
+"Database import successful!\n"
+"\n"
+"{} mappings {}.\n"
+"Total mappings now: {}\n"
+"Mode: {}"
+msgstr ""
+
 msgid "Debug Mode"
 msgstr "Sencimiga Reĝimo"
 
@@ -228,6 +237,28 @@ msgstr "Defaŭlta dosierujo por malfermi kaj konservi M3U-dosierojn"
 
 msgid "Delete"
 msgstr "Forigi"
+
+msgid ""
+"Delete manual correction for:\n"
+"{}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+
+msgid ""
+"Delete manual mapping?\n"
+"\n"
+"Channel: {}\n"
+"Type: {}\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
+
+msgid ""
+"Delete {} selected items?\n"
+"\n"
+"This action cannot be undone."
+msgstr ""
 
 msgid "Deleted {} items"
 msgstr "Forigitaj {} eroj"
@@ -286,11 +317,11 @@ msgstr "Enigma2 Bukedo al Enigma2 Bukedo Konvertiĝo"
 msgid "Enigma2 Bouquet to M3U Conversion"
 msgstr "Enigma2 Bukedo al M3U-Konvertiĝo"
 
-msgid "Enigma2 Bouquets to  Enigma2 Bouquets"
-msgstr "Enigma2 Bukedoj al Enigma2 Bukedoj"
+msgid "Enigma2 Bouquets to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "Enigma2 Bouquets to  M3U"
-msgstr "Enigma2 Bukedoj al M3U"
+msgid "Enigma2 Bouquets to ➔ M3U"
+msgstr ""
 
 msgid "Error clearing EPG cache"
 msgstr "Eraro dum forigo de EPG-kaŝmemoro"
@@ -322,8 +353,24 @@ msgstr "Eraro dum la reŝargo de la servo"
 msgid "Error loading database"
 msgstr "Eraro dum ŝarĝo de datumbazo"
 
+msgid ""
+"Error opening file browser:\n"
+"%s"
+msgstr ""
+
 msgid "Error opening plugin information: %s"
 msgstr "Eraro dum malfermado de informoj pri kromprogramoj: %s"
+
+msgid ""
+"Error parsing JSON file. Please check the format.\n"
+"\n"
+"Error: %s"
+msgstr ""
+
+msgid ""
+"Error parsing TV bouquet file:\n"
+"%s"
+msgstr ""
 
 msgid "Error processing conversion result"
 msgstr "Eraro prilaborante konvertan rezulton"
@@ -382,6 +429,11 @@ msgstr ""
 msgid "Ignore DVB-T services on conversion"
 msgstr "Ignoru DVB-T-servojn dum konvertiĝo"
 
+msgid ""
+"Import file not found:\n"
+"{}"
+msgstr ""
+
 msgid "Import {} mappings from {}"
 msgstr "Importu {} mapojn de {}"
 
@@ -406,11 +458,11 @@ msgstr "JSON al Enigma2 Bukedo-Konvertiĝo"
 msgid "JSON to M3U Conversion"
 msgstr "Konvertiĝo de JSON al M3U"
 
-msgid "JSON to  Enigma2 Bouquets"
-msgstr "JSON al Enigma2 Bukedoj"
+msgid "JSON to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "JSON to  M3U"
-msgstr "JSON al M3U"
+msgid "JSON to ➔ M3U"
+msgstr ""
 
 msgid "Language for EPG sources"
 msgstr "Lingvo por EPG-fontoj"
@@ -436,11 +488,11 @@ msgstr "M3U al Enigma2 Bukedo-Konvertiĝo"
 msgid "M3U to JSON Conversion"
 msgstr "Konvertiĝo de M3U al JSON"
 
-msgid "M3U to  Enigma2 Bouquets"
-msgstr "M3U al Enigma2 Bukedoj"
+msgid "M3U to ➔ Enigma2 Bouquets"
+msgstr ""
 
-msgid "M3U to  JSON"
-msgstr "M3U al JSON"
+msgid "M3U to ➔ JSON"
+msgstr ""
 
 msgid "Manual Corrections ({} total)"
 msgstr "Manaj korektoj ({} entute)"
@@ -453,6 +505,15 @@ msgstr "Manlibro EPG Match Editor"
 
 msgid "Manual database cleared"
 msgstr "Mana datumbazo malbarita"
+
+msgid ""
+"Manual database exported successfully!\n"
+"\n"
+"File: {}\n"
+"Location: {}\n"
+"Corrections: {}\n"
+"Size: {} bytes"
+msgstr ""
 
 msgid "Manual database not available"
 msgstr "Manlibro datumbazo ne havebla"
@@ -522,6 +583,16 @@ msgstr "Neniuj konvertaj datumoj haveblaj. Bonvolu unue fari konvertiĝon."
 
 msgid "No conversion statistics available."
 msgstr "Neniuj konvertaj statistikoj haveblaj."
+
+msgid ""
+"No conversion statistics available.\n"
+"Run a conversion first to see statistics."
+msgstr ""
+
+msgid ""
+"No database files found in:\n"
+"{}"
+msgstr ""
 
 msgid "No duplicates available for selection"
 msgstr "Neniuj duplikatoj disponeblaj por elekto"
@@ -631,6 +702,11 @@ msgstr "Forigi Bukedojn"
 msgid "Remove M3U Bouquets"
 msgstr "Forigi M3U Bukedojn"
 
+msgid ""
+"Removed {count} bouquet(s):\n"
+"{files}"
+msgstr ""
+
 msgid "Reset"
 msgstr "Restarigi"
 
@@ -682,6 +758,11 @@ msgstr "Elekta reĝimo malŝaltita"
 msgid "Selection mode: Select items with OK"
 msgstr "Elektreĝimo: Elektu erojn per OK"
 
+msgid ""
+"Service reload command sent successfully.\n"
+"Bouquets should appear shortly."
+msgstr ""
+
 msgid "Service reload initiated"
 msgstr "Servo reŝargo komencita"
 
@@ -705,6 +786,15 @@ msgstr "Provizora"
 
 msgid "Temporary Files"
 msgstr "Provizoraj Dosieroj"
+
+msgid ""
+"This will delete ALL manual corrections.\n"
+"\n"
+"Total corrections: {}\n"
+"This action cannot be undone.\n"
+"\n"
+"Are you sure?"
+msgstr ""
 
 msgid "Tools"
 msgstr "Iloj"
@@ -742,8 +832,20 @@ msgstr "XSPF-konverta eraro: %s"
 msgid "XSPF to M3U Playlist Conversion"
 msgstr "XSPF al M3U Ludlisto Konvertiĝo"
 
-msgid "XSPF to  M3U Playlist"
-msgstr "XSPF al M3U Ludlisto"
+msgid "XSPF to ➔ M3U Playlist"
+msgstr ""
+
+msgid ""
+"You have unsaved changes in the database.\n"
+"\n"
+"Do you want to save before closing?"
+msgstr ""
+
+msgid ""
+"You have unsaved manual changes.\n"
+"\n"
+"Do you want to save before closing?"
+msgstr ""
 
 msgid "merged"
 msgstr "kunfandita"
@@ -754,215 +856,468 @@ msgstr "anstataŭigita"
 msgid "tv_to_m3u Conversion error: %s"
 msgstr "tv_to_m3u Konvertiĝa eraro: %s"
 
-msgid " Current total: {}"
-msgstr "Nuna totalo: {}"
+msgid "• Current total: {}"
+msgstr ""
 
-msgid " DVB: {} channels"
-msgstr "DVB: {} kanaloj"
+msgid "• DVB: {} channels"
+msgstr ""
 
-msgid " Duplicate mappings: {}"
-msgstr "Duoblaj mapadoj: {}"
+msgid "• Duplicate mappings: {}"
+msgstr ""
 
-msgid " Hit: {} ({:.1f}%)"
-msgstr "Trafo: {} ({:.1f}%)"
+msgid "• Hit: {} ({:.1f}%)"
+msgstr ""
 
-msgid " Miss: {}"
-msgstr "Fraŭlino: {}"
+msgid "• Miss: {}"
+msgstr ""
 
-msgid " Mode: {}"
-msgstr "Reĝimo: {}"
+msgid "• Mode: {}"
+msgstr ""
 
-msgid " New mappings: {}"
-msgstr "Novaj mapadoj: {}"
+msgid "• New mappings: {}"
+msgstr ""
 
-msgid " Rytec: {} channels"
-msgstr "Rytec: {} kanaloj"
+msgid "• Rytec: {} channels"
+msgstr ""
 
-msgid " Size: {} entries"
-msgstr "Grandeco: {} enskriboj"
+msgid "• Size: {} entries"
+msgstr ""
 
-msgid " Total in import file: {}"
-msgstr "Sumo en importdosiero: {}"
+msgid "• Total in import file: {}"
+msgstr ""
 
-msgid "  Manual DB: {} ({:.1f}%)"
-msgstr "Manlibro DB: {} ({:.1f}%)"
+msgid "• 💾 Manual DB: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  DVB-S: {} ({:.1f}%)"
-msgstr "DVB-S: {} ({:.1f}%)"
+msgid "• 📡 DVB-S: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  DVB-T: {} ({:.1f}%)"
-msgstr "DVB-T: {} ({:.1f}%)"
+msgid "• 📺 DVB-T: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  IPTV Fallback: {} ({:.1f}%)"
-msgstr "IPTV-Returniĝo: {} ({:.1f}%)"
+msgid "• 🔌 IPTV Fallback: {} ({:.1f}%)"
+msgstr ""
 
-msgid "  Rytec: {} ({:.1f}%)"
-msgstr "Rytec: {} ({:.1f}%)"
+msgid "• 🛰️ Rytec: {} ({:.1f}%)"
+msgstr ""
 
-msgid " Conversion type: {}"
-msgstr "Konverta tipo: {}"
+msgid "⏱️ Conversion type: {}"
+msgstr ""
 
-msgid " Status: Completed successfully"
-msgstr "Statuso: Kompletigita sukcese"
+msgid ""
+"✅ CONVERSION COMPLETED SUCCESSFULLY\n"
+"\n"
+"📁 Bouquet: {}\n"
+"🕒 Completed at: {}\n"
+"📍 Location: /etc/enigma2/userbouquet.*.tv\n"
+"\n"
+"Press OK to continue"
+msgstr ""
 
-msgid " Valid channels processed: {}"
-msgstr "Validaj kanaloj procesitaj: {}"
+msgid "✅ Status: Completed successfully"
+msgstr ""
 
-msgid " Edit this mapping"
-msgstr "Redaktu ĉi tiun mapadon"
+msgid "✅ Valid channels processed: {}"
+msgstr ""
 
-msgid " Manual edits applied: {}"
-msgstr "Manaj redaktoj aplikitaj: {}"
+msgid "✏️ Edit this mapping"
+msgstr ""
 
-msgid " Open Database Editor"
-msgstr "Malfermu datumbazredaktilon"
+msgid "✏️ Manual edits applied: {}"
+msgstr ""
 
-msgid " Error generating statistics"
-msgstr "Eraro dum generado de statistikoj"
+msgid "✏️ Open Database Editor"
+msgstr ""
 
-msgid " Merge (keep both)"
-msgstr "Kunfandi (konservu ambaŭ)"
+msgid "❌ Error generating statistics"
+msgstr ""
 
-msgid " New mappings ({}):"
-msgstr "Novaj mapadoj ({}):"
+msgid "➕ Merge (keep both)"
+msgstr ""
 
-msgid " CONVERSION COMPLETE"
-msgstr "KONVERSIO COMPLETA"
+msgid "🆕 New mappings ({}):"
+msgstr ""
 
-msgid " Effective EPG matches: {}"
-msgstr "Efikaj EPG-kongruoj: {}"
+msgid "🎯 CONVERSION COMPLETE"
+msgstr ""
 
-msgid " TOTAL CHANNELS: {}"
-msgstr "TUTO KANALOJ: {}"
+msgid "🎯 Effective EPG matches: {}"
+msgstr ""
 
-msgid " View Manual Database"
-msgstr "Vidu Manlibron-Datumbazon"
+msgid "🎯 TOTAL CHANNELS: {}"
+msgstr ""
 
-msgid " CACHE PERFORMANCE:"
-msgstr "KAŜA RENDECO:"
+msgid "👁️ View Manual Database"
+msgstr ""
 
-msgid " Cache efficiency: {}"
-msgstr "Kaŝefikeco: {}"
+msgid "💾 CACHE PERFORMANCE:"
+msgstr ""
 
-msgid " Create Backup"
-msgstr "Krei Rezervon"
+msgid "💾 Cache efficiency: {}"
+msgstr ""
 
-msgid " Manual DB matches: {}"
-msgstr "Manaj DB kongruoj: {}"
+msgid "💾 Create Backup"
+msgstr ""
 
-msgid " Output file: {}"
-msgstr "Eliga dosiero: {}"
+msgid "💾 Manual DB matches: {}"
+msgstr ""
 
-msgid " File size: {}"
-msgstr "Dosiera grandeco: {}"
+msgid "💾 Output file: {}"
+msgstr ""
 
-msgid " EFFECTIVE EPG coverage: {}"
-msgstr "EFIKA EPG-kovrado: {}"
+msgid "📁 File size: {}"
+msgstr ""
 
-msgid " EPG COVERAGE: {:.1f}%"
-msgstr "EPG-KOVRADO: {:.1f}%"
+msgid "📈 EFFECTIVE EPG coverage: {}"
+msgstr ""
 
-msgid " Statistics:"
-msgstr "Statistiko:"
+msgid "📈 EPG COVERAGE: {:.1f}%"
+msgstr ""
 
-msgid " EPG Cache Statistics"
-msgstr "EPG-Kaŝmemoro-Statistiko"
+msgid "📈 Statistics:"
+msgstr ""
 
-msgid " EPG STATISTICS - {}"
-msgstr "EPG-STATISTIKO - {}"
+msgid "📊 EPG Cache Statistics"
+msgstr ""
 
-msgid " IMPORT PREVIEW"
-msgstr "IMPORTA PREVIEW"
+msgid "📊 EPG STATISTICS - {}"
+msgstr ""
 
-msgid " Preview Changes"
-msgstr "Antaŭrigardi Ŝanĝojn"
+msgid "📊 IMPORT PREVIEW"
+msgstr ""
 
-msgid " Total channels in file: {}"
-msgstr "Totalaj kanaloj en dosiero: {}"
+msgid "📊 Preview Changes"
+msgstr ""
 
-msgid " Plugin Info"
-msgstr "Kromaĵo Informoj"
+msgid "📊 Total channels in file: {}"
+msgstr ""
 
-msgid " Manual Match Editing"
-msgstr "Mana Matĉa Redaktado"
+msgid "📋 Plugin Info"
+msgstr ""
 
-msgid " DVB channels in DB: {}"
-msgstr "DVB-kanaloj en DB: {}"
+msgid "📝 Manual Match Editing"
+msgstr ""
 
-msgid " DVB-T EPG matches: {}"
-msgstr "DVB-T EPG kongruoj: {}"
+msgid "📡 DVB channels in DB: {}"
+msgstr ""
 
-msgid " Export Manual Database"
-msgstr "Eksportu Manlibron-Datumbazon"
+msgid "📡 DVB-T EPG matches: {}"
+msgstr ""
 
-msgid " Import Manual Database"
-msgstr "Importi Manlibron-Datumbazon"
+msgid "📤 Export Manual Database"
+msgstr ""
 
-msgid " DVB EPG matches: {}"
-msgstr "DVB EPG kongruoj: {}"
+msgid "📥 Import Manual Database"
+msgstr ""
 
-msgid " Duplicates ({}):"
-msgstr "Duobloj ({}):"
+msgid "📺 DVB EPG matches: {}"
+msgstr ""
 
-msgid " Reload EPG Database"
-msgstr "Reŝargi EPG-Datumbazon"
+msgid "🔄 Duplicates ({}):"
+msgstr ""
 
-msgid " Reload Services"
-msgstr "Reŝargi Servojn"
+msgid "🔄 Reload EPG Database"
+msgstr ""
 
-msgid " Replace All ({} mappings)"
-msgstr "Anstataŭigi ĉiujn ({} mapadoj)"
+msgid "🔄 Reload Services"
+msgstr ""
 
-msgid " Fallback (no EPG): {}"
-msgstr "Rezervo (sen EPG): {}"
+msgid "🔄 Replace All ({} mappings)"
+msgstr ""
 
-msgid " Cache size: {} entries"
-msgstr "Kaŝmemorgrando: {} enskriboj"
+msgid "🔌 Fallback (no EPG): {}"
+msgstr ""
 
-msgid " Back"
-msgstr "Reen"
+msgid "🔍 Cache size: {} entries"
+msgstr ""
 
-msgid " Back to Tools"
-msgstr "Reen al Iloj"
+msgid "🔙 Back"
+msgstr ""
 
-msgid " Back to locations"
-msgstr "Reen al lokoj"
+msgid "🔙 Back to Tools"
+msgstr ""
 
-msgid " MATCH BREAKDOWN:"
-msgstr "PARTODIVALO:"
+msgid "🔙 Back to locations"
+msgstr ""
 
-msgid " Completed at: {}"
-msgstr "Kompletigita ĉe: {}"
+msgid "🔧 MATCH BREAKDOWN:"
+msgstr ""
 
-msgid " Edited at: {}"
-msgstr "Redaktite ĉe: {}"
+msgid "🕒 Completed at: {}"
+msgstr ""
 
-msgid " === Manual Database Management ==="
-msgstr "=== Mana datumbaza administrado ==="
+msgid "🕒 Edited at: {}"
+msgstr ""
 
-msgid " DATABASE INFO:"
-msgstr "INFORMOJ DE DATUBAZO:"
+msgid "🗃️ === Manual Database Management ==="
+msgstr ""
 
-msgid " Database mode: {}"
-msgstr "Datumbaza reĝimo: {}"
+msgid "🗄️ DATABASE INFO:"
+msgstr ""
 
-msgid " Rytec channels in DB: {}"
-msgstr "Rytec-kanaloj en DB: {}"
+msgid "🗄️ Database mode: {}"
+msgstr ""
 
-msgid " Clear Log File"
-msgstr "Forigi Progan Dosieron"
+msgid "🗄️ Rytec channels in DB: {}"
+msgstr ""
 
-msgid " Delete this mapping"
-msgstr "Forigu ĉi tiun mapadon"
+msgid "🗑️ Clear Log File"
+msgstr ""
 
-msgid " Skipped channels: {}"
-msgstr "Saltitaj kanaloj: {}"
+msgid "🗑️ Delete this mapping"
+msgstr ""
 
-msgid " Rytec EPG matches: {}"
-msgstr "Rytec EPG-kongruoj: {}"
+msgid "🚫 Skipped channels: {}"
+msgstr ""
 
-msgid " Clean Manual Database"
-msgstr "Pura Manlibro-Datumbazo"
+msgid "🛰️ Rytec EPG matches: {}"
+msgstr ""
 
-msgid " Clear EPG Cache"
-msgstr "Forigi EPG-Kaŝmemoron"
+msgid "🧹 Clean Manual Database"
+msgstr ""
+
+msgid "🧹 Clear EPG Cache"
+msgstr ""
+
+#~ msgid "(Based on selected database mode: {})"
+#~ msgstr "(Surbaze de elektita datumbaza reĝimo: {})"
+
+#~ msgid "(Reused previous manual corrections)"
+#~ msgstr "(Reuzitaj antaŭaj manaj korektoj)"
+
+#~ msgid "- {} duplicate groups"
+#~ msgstr "- {} duobligitaj grupoj"
+
+#~ msgid "Enigma2 Bouquets to  Enigma2 Bouquets"
+#~ msgstr "Enigma2 Bukedoj al Enigma2 Bukedoj"
+
+#~ msgid "Enigma2 Bouquets to  M3U"
+#~ msgstr "Enigma2 Bukedoj al M3U"
+
+#~ msgid "JSON to  Enigma2 Bouquets"
+#~ msgstr "JSON al Enigma2 Bukedoj"
+
+#~ msgid "JSON to  M3U"
+#~ msgstr "JSON al M3U"
+
+#~ msgid "M3U to  Enigma2 Bouquets"
+#~ msgstr "M3U al Enigma2 Bukedoj"
+
+#~ msgid "M3U to  JSON"
+#~ msgstr "M3U al JSON"
+
+#~ msgid "XSPF to  M3U Playlist"
+#~ msgstr "XSPF al M3U Ludlisto"
+
+#~ msgid " Current total: {}"
+#~ msgstr "Nuna totalo: {}"
+
+#~ msgid " DVB: {} channels"
+#~ msgstr "DVB: {} kanaloj"
+
+#~ msgid " Duplicate mappings: {}"
+#~ msgstr "Duoblaj mapadoj: {}"
+
+#~ msgid " Hit: {} ({:.1f}%)"
+#~ msgstr "Trafo: {} ({:.1f}%)"
+
+#~ msgid " Miss: {}"
+#~ msgstr "Fraŭlino: {}"
+
+#~ msgid " Mode: {}"
+#~ msgstr "Reĝimo: {}"
+
+#~ msgid " New mappings: {}"
+#~ msgstr "Novaj mapadoj: {}"
+
+#~ msgid " Rytec: {} channels"
+#~ msgstr "Rytec: {} kanaloj"
+
+#~ msgid " Size: {} entries"
+#~ msgstr "Grandeco: {} enskriboj"
+
+#~ msgid " Total in import file: {}"
+#~ msgstr "Sumo en importdosiero: {}"
+
+#~ msgid "  Manual DB: {} ({:.1f}%)"
+#~ msgstr "Manlibro DB: {} ({:.1f}%)"
+
+#~ msgid "  DVB-S: {} ({:.1f}%)"
+#~ msgstr "DVB-S: {} ({:.1f}%)"
+
+#~ msgid "  DVB-T: {} ({:.1f}%)"
+#~ msgstr "DVB-T: {} ({:.1f}%)"
+
+#~ msgid "  IPTV Fallback: {} ({:.1f}%)"
+#~ msgstr "IPTV-Returniĝo: {} ({:.1f}%)"
+
+#~ msgid "  Rytec: {} ({:.1f}%)"
+#~ msgstr "Rytec: {} ({:.1f}%)"
+
+#~ msgid " Conversion type: {}"
+#~ msgstr "Konverta tipo: {}"
+
+#~ msgid " Status: Completed successfully"
+#~ msgstr "Statuso: Kompletigita sukcese"
+
+#~ msgid " Valid channels processed: {}"
+#~ msgstr "Validaj kanaloj procesitaj: {}"
+
+#~ msgid " Edit this mapping"
+#~ msgstr "Redaktu ĉi tiun mapadon"
+
+#~ msgid " Manual edits applied: {}"
+#~ msgstr "Manaj redaktoj aplikitaj: {}"
+
+#~ msgid " Open Database Editor"
+#~ msgstr "Malfermu datumbazredaktilon"
+
+#~ msgid " Error generating statistics"
+#~ msgstr "Eraro dum generado de statistikoj"
+
+#~ msgid " Merge (keep both)"
+#~ msgstr "Kunfandi (konservu ambaŭ)"
+
+#~ msgid " New mappings ({}):"
+#~ msgstr "Novaj mapadoj ({}):"
+
+#~ msgid " CONVERSION COMPLETE"
+#~ msgstr "KONVERSIO COMPLETA"
+
+#~ msgid " Effective EPG matches: {}"
+#~ msgstr "Efikaj EPG-kongruoj: {}"
+
+#~ msgid " TOTAL CHANNELS: {}"
+#~ msgstr "TUTO KANALOJ: {}"
+
+#~ msgid " View Manual Database"
+#~ msgstr "Vidu Manlibron-Datumbazon"
+
+#~ msgid " CACHE PERFORMANCE:"
+#~ msgstr "KAŜA RENDECO:"
+
+#~ msgid " Cache efficiency: {}"
+#~ msgstr "Kaŝefikeco: {}"
+
+#~ msgid " Create Backup"
+#~ msgstr "Krei Rezervon"
+
+#~ msgid " Manual DB matches: {}"
+#~ msgstr "Manaj DB kongruoj: {}"
+
+#~ msgid " Output file: {}"
+#~ msgstr "Eliga dosiero: {}"
+
+#~ msgid " File size: {}"
+#~ msgstr "Dosiera grandeco: {}"
+
+#~ msgid " EFFECTIVE EPG coverage: {}"
+#~ msgstr "EFIKA EPG-kovrado: {}"
+
+#~ msgid " EPG COVERAGE: {:.1f}%"
+#~ msgstr "EPG-KOVRADO: {:.1f}%"
+
+#~ msgid " Statistics:"
+#~ msgstr "Statistiko:"
+
+#~ msgid " EPG Cache Statistics"
+#~ msgstr "EPG-Kaŝmemoro-Statistiko"
+
+#~ msgid " EPG STATISTICS - {}"
+#~ msgstr "EPG-STATISTIKO - {}"
+
+#~ msgid " IMPORT PREVIEW"
+#~ msgstr "IMPORTA PREVIEW"
+
+#~ msgid " Preview Changes"
+#~ msgstr "Antaŭrigardi Ŝanĝojn"
+
+#~ msgid " Total channels in file: {}"
+#~ msgstr "Totalaj kanaloj en dosiero: {}"
+
+#~ msgid " Plugin Info"
+#~ msgstr "Kromaĵo Informoj"
+
+#~ msgid " Manual Match Editing"
+#~ msgstr "Mana Matĉa Redaktado"
+
+#~ msgid " DVB channels in DB: {}"
+#~ msgstr "DVB-kanaloj en DB: {}"
+
+#~ msgid " DVB-T EPG matches: {}"
+#~ msgstr "DVB-T EPG kongruoj: {}"
+
+#~ msgid " Export Manual Database"
+#~ msgstr "Eksportu Manlibron-Datumbazon"
+
+#~ msgid " Import Manual Database"
+#~ msgstr "Importi Manlibron-Datumbazon"
+
+#~ msgid " DVB EPG matches: {}"
+#~ msgstr "DVB EPG kongruoj: {}"
+
+#~ msgid " Duplicates ({}):"
+#~ msgstr "Duobloj ({}):"
+
+#~ msgid " Reload EPG Database"
+#~ msgstr "Reŝargi EPG-Datumbazon"
+
+#~ msgid " Reload Services"
+#~ msgstr "Reŝargi Servojn"
+
+#~ msgid " Replace All ({} mappings)"
+#~ msgstr "Anstataŭigi ĉiujn ({} mapadoj)"
+
+#~ msgid " Fallback (no EPG): {}"
+#~ msgstr "Rezervo (sen EPG): {}"
+
+#~ msgid " Cache size: {} entries"
+#~ msgstr "Kaŝmemorgrando: {} enskriboj"
+
+#~ msgid " Back"
+#~ msgstr "Reen"
+
+#~ msgid " Back to Tools"
+#~ msgstr "Reen al Iloj"
+
+#~ msgid " Back to locations"
+#~ msgstr "Reen al lokoj"
+
+#~ msgid " MATCH BREAKDOWN:"
+#~ msgstr "PARTODIVALO:"
+
+#~ msgid " Completed at: {}"
+#~ msgstr "Kompletigita ĉe: {}"
+
+#~ msgid " Edited at: {}"
+#~ msgstr "Redaktite ĉe: {}"
+
+#~ msgid " === Manual Database Management ==="
+#~ msgstr "=== Mana datumbaza administrado ==="
+
+#~ msgid " DATABASE INFO:"
+#~ msgstr "INFORMOJ DE DATUBAZO:"
+
+#~ msgid " Database mode: {}"
+#~ msgstr "Datumbaza reĝimo: {}"
+
+#~ msgid " Rytec channels in DB: {}"
+#~ msgstr "Rytec-kanaloj en DB: {}"
+
+#~ msgid " Clear Log File"
+#~ msgstr "Forigi Progan Dosieron"
+
+#~ msgid " Delete this mapping"
+#~ msgstr "Forigu ĉi tiun mapadon"
+
+#~ msgid " Skipped channels: {}"
+#~ msgstr "Saltitaj kanaloj: {}"
+
+#~ msgid " Rytec EPG matches: {}"
+#~ msgstr "Rytec EPG-kongruoj: {}"
+
+#~ msgid " Clean Manual Database"
+#~ msgstr "Pura Manlibro-Datumbazo"
+
+#~ msgid " Clear EPG Cache"
+#~ msgstr "Forigi EPG-Kaŝmemoron"
