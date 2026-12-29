@@ -129,7 +129,7 @@ msgid "Channel: {} | {} | Match: {} | Press RIGHT for matches"
 msgstr "Canal: {} | {} | Coincidencia: {} | Presione DERECHA para ver coincidencias"
 
 msgid "Close"
-msgstr "Cerca"
+msgstr "Cerrar"
 
 msgid "Conversion already in progress"
 msgstr "Conversión ya en curso"
